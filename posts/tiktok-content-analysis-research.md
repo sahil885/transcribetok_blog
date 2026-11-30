@@ -2,7 +2,7 @@
 title: "TikTok Content Analysis for Research: Transcribing a Sample"
 description: "How researchers transcribe a TikTok sample for content analysis: Research API vs transcript tools, what each costs, coding the text, and what transcripts miss."
 date: "2026-10-19"
-updated: "2026-11-16"
+updated: "2026-11-30"
 author: "TranscribeTok Team"
 category: "Use Cases"
 readingTime: "8 min read"
@@ -128,6 +128,7 @@ NotebookLM is the most useful of the three for this job because its answers cite
 - [How to get a TikTok transcript](/how-to-get-a-tiktok-transcript) — the complete guide: the fast method, download formats and accuracy limits
 - [TikTok transcript API options, priced](/tiktok-transcript-api) — the programmatic route for samples in the thousands
 - [Apify TikTok transcript alternative](/apify-alternative) — the bulk extractor, priced per thousand videos
+- [StudyTok notes for students](/studytok-notes) — turning study TikToks into revision notes, with an APA 7 citation template
 - [TikTok hooks swipe file](/tiktok-hooks-swipe-file) — the same transcript workflow applied to marketing research
 - [Free vs paid TikTok transcript tools](/free-vs-paid-tiktok-transcript-tools) — which free allowances reset and which run out
 - [TikTok OSINT for journalists and fact-checkers](/tiktok-osint) — verifying spoken claims, tracing sources and reused sounds

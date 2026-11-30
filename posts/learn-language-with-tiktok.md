@@ -120,6 +120,7 @@ Any credit pack saves transcripts to your TranscribeTok library automatically. I
 - [Free TikTok transcript tools compared](/free-vs-paid-tiktok-transcript-tools) — how each tool's free allowance is shaped
 - [How to summarize a TikTok video free](/summarize-tiktok-video-free) — for when you want the gist, not every word
 - [TikTok hooks swipe file](/tiktok-hooks-swipe-file) — the same transcript-first method used by marketers
+- [StudyTok notes](/studytok-notes) — the same method for exam revision: notes, flashcards and APA citations
 
 ## Frequently asked questions
 

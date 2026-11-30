@@ -2,7 +2,7 @@
 title: "Can DeepSeek Watch Videos? How to Summarize a TikTok"
 description: "No: DeepSeek can't watch videos or hear audio, but it reads transcripts well. The free TikTok workflow, what a pasted link gets you, privacy caveats, prompts."
 date: "2026-10-26"
-updated: "2026-11-16"
+updated: "2026-11-30"
 author: "TranscribeTok Team"
 category: "AI Tools"
 readingTime: "7 min read"
@@ -136,6 +136,8 @@ Several governments, including Australia, South Korea, Canada, Texas and the US 
 - [TikTok transcript for NotebookLM](/tiktok-transcript-for-notebooklm) — building a research notebook from many transcripts
 - [TikTok content audit](/tiktok-content-audit) — feeding a brand account's transcripts into an AI-assisted audit
 - [How to get a TikTok transcript](/how-to-get-a-tiktok-transcript) — the complete guide: the fast method, download formats and accuracy limits
+- [Download TikTok captions](/download-tiktok-captions) — why TikTok's own captions can't be pasted into DeepSeek, and what can
+- [Free vs paid TikTok transcript tools](/free-vs-paid-tiktok-transcript-tools) — how many transcripts each free tier gives you before the AI step
 
 ## Frequently asked questions
 

@@ -90,7 +90,39 @@ Sahil asked for YTTranscript's winning patterns to be applied here. In priority 
 
 ---
 
+## Run 2026-11-30 (scheduled) — written and built, NOT PUSHED (push still blocked)
+
+**Sahil: run `publish.ps1`** (commit message and URLs updated for this run). `git push --dry-run` from the desktop VM still returns `remote: Cowork blocked this request: only git clone, git fetch and plain downloads from GitHub work here, not git push` (403, not a token problem). Changed files: 2 new posts, 9 edited posts, `public/llms.txt`, this file.
+
+- `posts/studytok-notes.md` (new — **heavy-user slot: students**). Keyword Planner 30 Nov (All locations): `studytok` **1k–10k** (Low), `tiktok notes` 1k–10k (ambiguous — also TikTok's Notes app, not used as primary); `tiktok study notes`, `cite a tiktok`, `how to cite a tiktok`, `tiktok for students`, `study with tiktok`, `tiktok to notes` returned no data. Angle: collect → transcribe → fact-check → condense → flashcards; APA 7 citation; semester cost table (free / $9 / $16 / $34); what transcripts miss (StudyTok leans on on-screen text). Verified: APA Style TikTok reference page (template + Cook [@chemteacherphil] example); Pew short read 19 Oct 2026 (20% of US adults, 39% of 18–29 regularly get news on TikTok; survey 24–30 Aug 2026, n=5,166); EurekAlert/UChicago release 23 Apr 2024 on Dimitroyannis et al., *Otolaryngology–Head and Neck Surgery* (sinusitis TikToks: ~44% non-factual; ~60% of nonmedical influencers vs 15% of medical professionals). Anki fact reused from the 11-09 verified note. **Left out:** #StudyTok view/post counts (TikTok newsroom gives only "64,000 posts" for Irish exam hashtags), the sinusitis study's sample size (not in the release).
+- `posts/veed-alternative.md` (new — **comparison**). `veed` and `veed io` **100k–1m**, `veed alternative` 100–1k (Low). Tactiq was the queued candidate but has no TikTok transcript tool in search results — dropped. Verified 30 Nov: veed.io TikTok transcript tool (paste link or upload; "limited monthly quota" free; "upgrade to a paid plan to export TXT, SRT, or VTT"; 125+ languages; "up to 99.9% accuracy"); editor opened in the built-in browser with "Import from link" (TikTok, Instagram) — **import not completed, not tested end to end**. veed.io/pricing (shown in **AUD from Australia — USD not visible**): Free = edit/subtitle up to 10 min, 720p, watermark; Creator AU$35/mo or AU$17/mo yearly, 10h subtitles/mo, 1080p no logo; Pro AU$70 / AU$35 yearly, unlimited subtitles (50h fair use per FAQ), 4K; Enterprise custom; free trial only for enterprise with 3+ users; per user; credits don't roll over. Post states prices in AUD with the date. Black Friday code BLACKFRIDAY30 live (not mentioned).
+- **Spare rewrite:** `tokscribe-alternative` title → "TokScribe Review 2026: Free TikTok Transcripts, Public Archive" + new description (104 imp @ 10.0, 0 clicks; query `tokscribe` 65 @ 7.7).
+- Backlinks to new posts: veed ← kapwing-alternative, submagic-alternative; studytok ← learn-language-with-tiktok, tiktok-content-analysis-research, summarize-tiktok-video-free (+ the two new posts link each other).
+- **0d links:** German, Urdu, Filipino ← transcript24-alternative (2,074 imp); Thai, German, Filipino ← tiktok-transcript-with-gemini (484 imp). studytok links Bengali, Arabic, Urdu + hub; veed links Spanish, Indonesian + hub.
+- **0e links:** download-tiktok-captions + free-vs-paid ← tiktok-transcript-with-deepseek (64 imp); both new posts link both.
+- `llms.txt`: VEED entry, StudyTok entry, APA 7 TikTok citation fact.
+- Build: `npx next build` in a cloud clone of GitHub `main` (4a06a33; mounted repo identical apart from CRLF) + this run's files → passes, 83 HTML pages, 0 broken internal links; both categories valid; 5 FAQs each; ~1,550 words each.
+
+### Standing checks — 2026-11-30
+
+- **0a. Still resolved.** WebFetch /pricing meta/og/twitter "One-time credit packs from $9 for 100 transcripts…"; four landing pages correct ($9/100 … $59/4,000; TXT/DOC/PDF; free account to copy/download). No standalone "$5", "150", "$12", "$29", "100+ videos", SRT, VTT, DOCX. Nit unchanged: pricing H1 "Pay once, only when you need bulk".
+- **0b.** Key file 200, body `b86aab1f741ddb317cccfa448f5c2210`, matches filename.
+- **0c.** Done 2026-10-17; dropped.
+- **0d.** Blog GSC last 28 days: **69 clicks, 4.85k imp, CTR 1.4%, avg pos 16.9** (vs 61 / 4.65k / 16.1). Bengali 21 clicks (49 @ 4.6 — now top 5), transcript24 9 (2,074 @ 6.5), Arabic 5 (62 @ 6.8), with-gemini 4 (484 @ 3.9), vexascribe 3 (347 @ 5.4), Urdu 3 (28 @ 5.9), with-claude 3 (14 @ 4.9), Filipino 2 (23 @ 6.3), Thai 2 (17 @ 5.3), Malay 2 (12 @ 6.8), German 1 (19 @ 5.1), Spanish 1 (36 @ 6.9). Queries: `transcript24` 1,676 @ 6.2 (8 clicks), `vexascribe` 298 @ 4.8, `transcript 24` 112 @ 7.0, `tokscribe` 65 @ 7.7, `tiktok transcript arabic` 26 @ 7.5; `wayin free alternative` 71 @ 59.5, `wayin alternatives` 56 @ 53.1. ≤10 / 50+ imp / 0–2 clicks: tokscribe (rewritten), with-deepseek 64 @ 7.9 (rewritten 11-16, left).
+- **0e.** Still **2** "Discovered – currently not indexed": download-tiktok-captions, free-vs-paid-tiktok-transcript-tools. 80 indexed.
+- **0f.** GA4 547959116, last 7 days (23–29 Nov): **78 sessions — chatgpt.com 9** (only AI-assistant source listed), direct 27, blog 22, accounts.google.com 8, yttranscript 6, google 3, bing 1, reddit 1. 0 key events.
+
+### Candidates spotted 2026-11-30
+
+- Heavy-user queue: students done → next: teachers/educators (`#teachersoftiktok`), or podcasters/clip editors. Unmeasured.
+- Second slot: Greek language page (needs `src/lib/languages.ts` — **publish.ps1 doesn't copy src/**, so only do it when push works or extend the script), Tactiq dropped (no TikTok tool), SocialPlug still unresearched, `wayin` queries at position 50+ — wayinvideo-alternative still sinking.
+- VEED: run a real link test when convenient; re-check USD prices from a US view.
+
+---
+
 ## Run 2026-11-23 (scheduled) — STOPPED: push still blocked, no new posts
+
+**PUBLISHED 2026-11-26:** Sahil ran `publish.ps1` (commit 4a06a33); `tiktok-osint` and `downsub-alternative` confirmed live over HTTPS. Until Cowork allows git push, every run must end by telling Sahil to run `publish.ps1` (update its commit message and URL lines each run).
 
 **No posts written.** `git push --dry-run` from the desktop VM still returns `remote: Cowork blocked this request: only git clone, git fetch and plain downloads from GitHub work here, not git push` (403, not a token problem). Per the 11-16 note, the run stopped after building. **The 2026-11-16 work is still unpublished**: GitHub `main` is at c265d8e; `tiktok-osint` and `downsub-alternative` return errors on the live blog. Sahil: run `publish.ps1` (or push from a terminal) to ship it. Next run: re-test push first; if it works, publish the pending 11-16 files along with the 2 new posts (next heavy-user topic: students; second slot: Greek language page or Tactiq comparison).
 
@@ -1121,6 +1153,8 @@ Each of these should be titled and keyworded at `<competitor> alternative` / `<c
 - [x] ~~`toktranscript-alternative`~~ — **WRITTEN 2026-09-07.** `toktranscript` 100–1k. Monthly free cap versus our daily reset, and privacy as a paid feature.
 - [x] ~~`wayinvideo-alternative`~~ — **WRITTEN 2026-08-31.** `wayinvideo` measured 10k–100k / +900% / Low competition — the largest term ever measured on this property. Verified their pricing page directly; the free allowance is still a one-time 200 credits there, but their TikTok landing page now advertises a 60-credit daily bonus and no login. Post names the contradiction.
 - [x] ~~`descript-alternative`~~ — **WRITTEN 2026-09-04 (second run).** `descript alternative` measured 100–1k, commercial workflow intent (desktop video editor). Comparison is about workflow shape (full editing suite vs transcript utility), not feature parity. Category `Comparisons`.
+- [x] ~~`veed-alternative`~~ — **WRITTEN 2026-11-30.** `veed` / `veed io` 100k–1m, `veed alternative` 100–1k. Paid-only TXT/SRT/VTT export is the honest differentiator; VEED better for subtitled video and SRT.
+- [x] ~~`studytok-notes`~~ — **WRITTEN 2026-11-30 (heavy-user: students).** `studytok` 1k–10k.
 
 ### TIER 3 — measured ZERO volume, do NOT write as standalone posts
 

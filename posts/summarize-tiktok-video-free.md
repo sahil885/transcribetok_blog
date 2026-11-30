@@ -2,7 +2,7 @@
 title: "How to Summarize a TikTok Video Free (3 Ways)"
 description: "TikTok has no summary button, and pasting the link into ChatGPT does nothing. Three free ways to summarize a TikTok video, and which one is worth your time."
 date: "2026-08-10"
-updated: "2026-10-30"
+updated: "2026-11-30"
 author: "TranscribeTok Team"
 category: "AI Tools"
 readingTime: "7 min read"
@@ -128,6 +128,7 @@ Accuracy of the underlying transcription sits in the mid-to-high 90s for clear s
 - [Summarize a TikTok with Gemini](/tiktok-transcript-with-gemini), [Claude](/tiktok-transcript-with-claude), [Copilot](/tiktok-transcript-with-copilot) or [Grok](/tiktok-transcript-with-grok) — what each assistant can and can't do with a TikTok
 - [TikTok transcripts for creators](/tiktok-transcript-for-content-creators) — turning one video into five pieces of content
 - [TikTok transcript to Notion](/tiktok-transcript-to-notion) — where to put the summaries once you have them
+- [StudyTok notes](/studytok-notes) — summaries and flashcards from study TikToks, checked before you revise
 - [WayinVideo alternative, compared](/wayinvideo-alternative) — the strongest dedicated summarizer and mind-map tool, priced and verified
 
 Summarizing a video in another language? Transcribe it first with the [Spanish](/spanish-tiktok-transcript), [Arabic](/arabic-tiktok-transcript) or [French](/french-tiktok-transcript) guide, then ask for the summary in whichever language you prefer.

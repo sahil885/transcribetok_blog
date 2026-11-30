@@ -2,7 +2,7 @@
 title: "Kapwing Alternative for TikTok Transcripts (2026)"
 description: "Kapwing's free plan gives 10 minutes of transcription a month inside a video editor. A Kapwing alternative for TikTok transcripts: 2 free a day, $9 per 100."
 date: "2026-11-09"
-updated: "2026-11-16"
+updated: "2026-11-30"
 author: "TranscribeTok Team"
 category: "Comparisons"
 readingTime: "7 min read"
@@ -128,6 +128,7 @@ If you need whole profiles or hundreds of videos in one go, neither tool fits: T
 - [Best TikTok transcript tools 2026](/best-tiktok-transcript-tools-2026) — 16 tools compared, Kapwing included
 - [Submagic alternative](/submagic-alternative) — another editor-first tool compared on the same terms
 - [TikTok transcript with timestamps](/tiktok-transcript-with-timestamps) — timecoded text without a subtitle file
+- [VEED alternative](/veed-alternative) — VEED's TikTok transcript tool, its paid-only text downloads and pricing
 
 ## Frequently asked questions
 

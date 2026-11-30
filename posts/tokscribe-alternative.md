@@ -1,8 +1,8 @@
 ---
-title: "TokScribe Review & Alternative: Free, But Is It Private?"
-description: "TokScribe.com is free and even does bulk import, but free transcripts land in a public, searchable archive. What it does well, and when a private tool wins."
+title: "TokScribe Review 2026: Free TikTok Transcripts, Public Archive"
+description: "TokScribe.com transcribes TikToks free, even in bulk, but free transcripts go into a public archive. What it does well, its limits, and a private option."
 date: "2026-09-07"
-updated: "2026-10-30"
+updated: "2026-11-30"
 author: "TranscribeTok Team"
 category: "Comparisons"
 readingTime: "7 min read"
