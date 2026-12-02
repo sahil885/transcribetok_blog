@@ -2,7 +2,7 @@
 title: "Instagram Reels Transcript: How to Get One in 2026"
 description: "Instagram generates captions for reels but gives you no way to export them. Here is how to get an Instagram Reels transcript as text, and what each one costs."
 date: "2026-09-14"
-updated: "2026-10-30"
+updated: "2026-12-02"
 author: "TranscribeTok Team"
 category: "Guide"
 readingTime: "7 min read"
@@ -110,7 +110,7 @@ Most creators asking this question are cross-posting. The practical setup is two
 
 The transcript itself is the same asset either way — it is what turns one video into a blog post, a newsletter section, a script for the other platform, or a set of quotes. We walk through that pipeline in [TikTok transcripts for content creators](/tiktok-transcript-for-content-creators), and the repurposing steps transfer to Reels unchanged.
 
-If you are subtitling rather than repurposing, [our TikTok subtitle generator guide](/tiktok-subtitle-generator) covers the SRT side, and [translating a transcript](/translate-tiktok-transcript) covers the multi-language case.
+If you are weighing a free tier against a paid one, [free vs paid TikTok transcript tools](/free-vs-paid-tiktok-transcript-tools) compares daily allowances with lifetime totals. If you are subtitling rather than repurposing, [our TikTok subtitle generator guide](/tiktok-subtitle-generator) covers the SRT side, and [translating a transcript](/translate-tiktok-transcript) covers the multi-language case.
 
 ## Related guides
 
@@ -121,7 +121,7 @@ If you are subtitling rather than repurposing, [our TikTok subtitle generator gu
 - [Facebook Reels transcript](/facebook-reels-transcript) — Facebook's version of the same problem, now that every Facebook video is a Reel
 - [YouTube Shorts transcript](/youtube-shorts-transcript) — the third platform with the same problem, and the free URL trick that solves it
 
-Reels are not an English-only format. Portuguese, Spanish and Indonesian are among the largest languages on short-video platforms generally — the [TikTok transcript by language hub](/tiktok-transcript-by-language) covers what changes per language, with [Portuguese](/portuguese-tiktok-transcript) and [Indonesian](/indonesian-tiktok-transcript) as the two clearest examples of where auto-captions and audio transcription diverge.
+Reels are not an English-only format. Portuguese, Spanish and Indonesian are among the largest languages on short-video platforms generally — the [TikTok transcript by language hub](/tiktok-transcript-by-language) covers what changes per language, with [Portuguese](/portuguese-tiktok-transcript), [Spanish](/spanish-tiktok-transcript), [Thai](/thai-tiktok-transcript) and [Indonesian](/indonesian-tiktok-transcript) as the clearest examples of where auto-captions and audio transcription diverge.
 
 ## Frequently asked questions
 

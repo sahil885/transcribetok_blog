@@ -2,7 +2,7 @@
 title: "VexaScribe Review: Pricing, Free Trial and Limits (2026)"
 description: "VexaScribe plans cost $2 to $20 a month for 200 to 6,000 minutes, the free trial is 30 minutes once, and files round up to whole minutes. Our tested review."
 date: "2026-09-21"
-updated: "2026-11-16"
+updated: "2026-12-02"
 author: "TranscribeTok Team"
 category: "Comparisons"
 readingTime: "8 min read"
@@ -135,7 +135,7 @@ If bulk is what brought you here, we do not do it and will not pretend otherwise
 - [Download TikTok subtitles and captions as text](/download-tiktok-captions) — what TikTok lets you export (nothing) and which tools make an SRT
 - [Kapwing alternative](/kapwing-alternative) — a video editor whose Pro plan exports SRT and VTT, compared on TikTok transcripts
 
-Transcribing outside English? The busiest language guides are [Bengali](/bengali-tiktok-transcript), [Nepali](/nepali-tiktok-transcript), [Chinese](/chinese-tiktok-transcript) and [Arabic](/arabic-tiktok-transcript). For European audio, the [Dutch](/dutch-tiktok-transcript) and [Romanian](/romanian-tiktok-transcript) guides cover where Flemish accents, English loanwords and dropped diacritics trip up transcription.
+Transcribing outside English? The busiest language guides are [Bengali](/bengali-tiktok-transcript), [Nepali](/nepali-tiktok-transcript), [Chinese](/chinese-tiktok-transcript), [Arabic](/arabic-tiktok-transcript), [Thai](/thai-tiktok-transcript), [Urdu](/urdu-tiktok-transcript) and [Filipino](/filipino-tiktok-transcript). For European audio, the [Dutch](/dutch-tiktok-transcript) and [Romanian](/romanian-tiktok-transcript) guides cover where Flemish accents, English loanwords and dropped diacritics trip up transcription.
 
 VexaScribe's 99-language support is its strongest single feature, and language is where most transcript tools quietly fall over. If you are working in a language other than English, the [TikTok transcript by language hub](/tiktok-transcript-by-language) covers what changes per language — [Russian](/russian-tiktok-transcript) and [German](/german-tiktok-transcript) are two worked examples of where auto-captions and audio transcription give different answers.
 

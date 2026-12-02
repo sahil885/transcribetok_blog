@@ -251,6 +251,14 @@ export const LANGUAGES: Language[] = [
       "Hungarian is spoken by around 13 million people, mostly in Hungary and its neighbouring countries, and it is unrelated to the languages around it — which makes Hungarian TikTok audio very hard to follow for non-speakers. A transcript turns it into text you can read, search or run through a translator.",
     note: "Hungarian builds grammar by stacking suffixes onto words, so single words run long and one misheard suffix changes the meaning. It also marks long vowels with accents, including the double acute ő and ű; check those in names and quotes before relying on them, because a missing accent can produce a different word.",
   },
+  {
+    slug: "greek",
+    name: "Greek",
+    native: "Ελληνικά",
+    intro:
+      "Greek TikTok comes from Greece, Cyprus and Greek communities abroad, and it is busy: cooking, comedy, island travel, exam tips and political commentary, mostly in fast colloquial speech. A transcript turns that audio into Greek text you can read at your own pace, quote exactly or paste into a translator.",
+    note: "Greek uses its own alphabet, an accent mark (the tonos) on almost every word of more than one syllable, and a semicolon (;) as its question mark. Online, many people also write Greek in Latin letters, known as Greeklish, so a creator's caption and the spoken-word transcript can look quite different.",
+  },
 ];
 
 const SUFFIX = "-tiktok-transcript";

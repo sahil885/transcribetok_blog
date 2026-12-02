@@ -2,7 +2,7 @@
 title: "TikTok Script Extractor: Get Any Video's Script Free"
 description: "A TikTok script extractor pulls the spoken words out of a video as text. How to extract any public TikTok script free in seconds, and what it cannot capture."
 date: "2026-08-17"
-updated: "2026-10-30"
+updated: "2026-12-02"
 author: "TranscribeTok Team"
 category: "How-To"
 readingTime: "7 min read"
@@ -106,6 +106,7 @@ TikTok's largest markets are not English-speaking, so this matters more than it 
 - [How to get a TikTok transcript](/how-to-get-a-tiktok-transcript) — the complete guide: the fast method, download formats and accuracy limits
 - [TikTok transcript on iPhone and Android](/tiktok-transcript-on-mobile) — the mobile workflow, no app required
 - [SRT to VTT conversion](/srt-to-vtt-converter) — if you already have an SRT from a subtitle tool and need VTT for web video
+- [TikTok scripts library](/tiktok-scripts) — collecting 20 to 50 real scripts per format and turning their structure into a template
 
 ## Frequently asked questions
 

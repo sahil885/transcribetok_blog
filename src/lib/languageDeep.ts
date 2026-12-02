@@ -279,4 +279,53 @@ export const LANGUAGE_DEEP: Record<string, LanguageDeep> = {
       },
     ],
   },
+  greek: {
+    htmlLang: "el",
+    title: "Greek TikTok Transcript: Ελληνικά Text From Any Video, Free",
+    description:
+      "Get the Greek (Ελληνικά) text of any public TikTok free. Who makes Greek TikTok, and how accents, Greeklish and the Greek question mark show up in a transcript.",
+    contextHeading: "Greek TikTok in Greece, Cyprus and abroad",
+    context: [
+      "Greek TikTok is mostly Greek-made. DataReportal's Digital 2026 report counted 4.60 million TikTok users aged 18 and over in Greece in late 2025, equal to 55.3 percent of adults, and TikTok's ad reach there grew by 628,000 (15.8 percent) over the year. Those are advertising-audience figures, not monthly active users.",
+      "Greek is also the main language of Cyprus, and Greek communities in Australia, the United States and Germany post in Greek, English or a mix of both. Cypriot Greek sounds noticeably different from the Athens standard, and a transcript records the dialect that was actually spoken.",
+    ],
+    examples: [
+      {
+        line: "Σήμερα θα σας δείξω μια καινούργια συνταγή",
+        english: "Today I'll show you a new recipe",
+        watch:
+          "Common words have more than one accepted spelling, such as καινούργια and καινούρια. Search a transcript for both before deciding a word isn't there.",
+      },
+      {
+        line: "Πόσο κάνει; Μόνο 15 ευρώ",
+        english: "How much is it? Only 15 euros",
+        watch:
+          "The semicolon (;) is the Greek question mark. Keep it when quoting in Greek, and expect a translator to turn it into an English question mark.",
+      },
+      {
+        line: "Ρε φίλε, αυτό το hack είναι τέλειο",
+        english: "Mate, this hack is perfect",
+        watch:
+          "English loanwords such as hack, vlog or outfit may come back in Latin letters or in Greek letters, depending on how they were pronounced.",
+      },
+    ],
+    tips: [
+      "Check the tonos (the accent mark) in names and quotes; a missing or misplaced accent can change the word.",
+      "A creator's own caption may be in Greeklish (Greek in Latin letters); the transcript is a separate record of the speech.",
+      "Normalise lower-case σ and final ς before searching, since some search tools treat them as different letters.",
+      "For an English version, translate the transcript; text translation handles colloquial Greek better than audio does.",
+    ],
+    faq: [
+      {
+        question: "How many people use TikTok in Greece?",
+        answer:
+          "DataReportal's Digital 2026 report counted 4.60 million TikTok users aged 18 and over in Greece in late 2025, equal to 55.3 percent of the adult population. The figure comes from TikTok's advertising tools, so it measures ad reach rather than monthly active users.",
+      },
+      {
+        question: "Why is there a semicolon at the end of a question in my Greek TikTok transcript?",
+        answer:
+          "In Greek, the semicolon (;) is the question mark, so a question ending in ; is correct Greek punctuation, not a transcription error. Translation tools usually convert it to an English question mark.",
+      },
+    ],
+  },
 };

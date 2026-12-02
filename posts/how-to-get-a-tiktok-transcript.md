@@ -2,7 +2,7 @@
 title: "How to Get a TikTok Transcript: Free, Any Public Video"
 description: "Get the transcript of any public TikTok free: paste the link, read the text in seconds, then copy or download TXT, DOC or PDF. Plus accuracy limits and formats."
 date: "2026-07-20"
-updated: "2026-10-30"
+updated: "2026-12-02"
 author: "TranscribeTok Team"
 category: "How-To"
 readingTime: "9 min read"
@@ -122,7 +122,7 @@ If a transcript comes back mostly empty, the video almost certainly has little o
 
 Read any line back against the video before you publish it as a quote. That applies to every automatic transcription tool.
 
-Accuracy also shifts by language. The [TikTok transcript by language hub](/tiktok-transcript-by-language) covers 27 languages, with guides such as [Bengali](/bengali-tiktok-transcript), [Thai](/thai-tiktok-transcript), [Russian](/russian-tiktok-transcript) and [German](/german-tiktok-transcript) explaining where each one trips up.
+Accuracy also shifts by language. The [TikTok transcript by language hub](/tiktok-transcript-by-language) covers 28 languages, with guides such as [Bengali](/bengali-tiktok-transcript), [Thai](/thai-tiktok-transcript), [Russian](/russian-tiktok-transcript), [German](/german-tiktok-transcript) and [Greek](/greek-tiktok-transcript) explaining where each one trips up.
 
 ## Getting transcripts of many videos
 
@@ -145,7 +145,7 @@ That suits one person working through 10 to 100 videos, such as a [TikTok conten
 - [TikTok script extractor](/tiktok-script-extractor) — the five things people mean by "TikTok script"
 - [Free vs paid TikTok transcript tools](/free-vs-paid-tiktok-transcript-tools) — how each tool's free allowance is shaped
 - [Best TikTok transcript tools](/best-tiktok-transcript-tools-2026) — including the bulk tools we point people to
-- [TikTok transcript by language](/tiktok-transcript-by-language) — 27 language guides
+- [TikTok transcript by language](/tiktok-transcript-by-language) — 28 language guides
 
 ## Frequently asked questions
 

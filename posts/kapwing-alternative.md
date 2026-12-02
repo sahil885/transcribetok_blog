@@ -114,7 +114,7 @@ If you need whole profiles or hundreds of videos in one go, neither tool fits: T
 - **You only want a TikTok's existing captions as a file:** [DownSub](/downsub-alternative) downloads them free as SRT, VTT or TXT, but finds nothing on TikToks without captions.
 - **You cut long videos into short clips:** [Choppity](/choppity-alternative) is an AI clipper that exports transcripts as SRT, VTT or TXT.
 - **You only need a few free transcripts:** [our free TikTok transcript tools comparison](/free-vs-paid-tiktok-transcript-tools) lists every tool's real limit.
-- **The TikTok isn't in English:** TranscribeTok returns the transcript in the language spoken; the [TikTok transcript by language hub](/tiktok-transcript-by-language) has guides for 27 languages, including [Spanish](/spanish-tiktok-transcript) and [Indonesian](/indonesian-tiktok-transcript).
+- **The TikTok isn't in English:** TranscribeTok returns the transcript in the language spoken; the [TikTok transcript by language hub](/tiktok-transcript-by-language) has guides for 28 languages, including [Spanish](/spanish-tiktok-transcript) and [Indonesian](/indonesian-tiktok-transcript).
 
 ## Verdict
 

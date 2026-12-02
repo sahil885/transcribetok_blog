@@ -90,6 +90,40 @@ Sahil asked for YTTranscript's winning patterns to be applied here. In priority 
 
 ---
 
+## Run 2026-12-02 (scheduled) — written and built, NOT PUSHED (push still blocked)
+
+**Sahil: run `publish.ps1`.** `git push --dry-run` from the desktop VM still returns `remote: Cowork blocked this request: only git clone, git fetch and plain downloads from GitHub work here, not git push` (403, not a token problem). **`publish.ps1` now also copies `src/lib/languages.ts`, `src/lib/languageDeep.ts` and `src/app/tiktok-transcript-by-language/page.tsx`** (needed for the Greek page) and its safety net allows exactly those three paths. Commit message and URLs updated. Changed files: 1 new post, 13 edited posts, `public/llms.txt`, the 3 src files, this file. The 11-30 batch was published as 0bccf5c (confirmed on GitHub `main`).
+
+- `posts/tiktok-scripts.md` (new — **heavy-user slot: creators / social media managers building a script library**). Keyword Planner 2 Dec (All locations): `tiktok scripts` **10k–100k, +900% YoY, Low**; `tiktok video analysis` 100–1k; `teachertok` 100–1k; `tiktok creative center` 10k–100k; `socialplug` 10k–100k (−90%). No data: `teachers of tiktok`, `tiktok for teachers`, `tiktok in the classroom`, `tiktok podcast clips`, `tiktok competitor analysis`, `tiktok competitor research`, `analyze tiktok videos`, `tiktok greek`, `greek tiktok`, `tiktok trend research`, `tiktok ad scripts`. GSC (90 days) also shows `tiktok script` 48 imp @ 80, `tiktok to script` 33 @ 68, `tittok video scripts`, `script tiktok`, `download tiktok script` — all landing on script-extractor at 70–80. Angle: library of 20–50 transcribed scripts per format → mark hook/setup/payoff/CTA with word counts → one-page template; sources table (templates, AI drafts, TranscribeTok, bulk tools). Verified: QuillBot "aim for scripts that are around 50–150 words" for under one minute; transcribetok.com/llms.txt (library needs a credit pack; "needs a link to an individual public video, not a creator profile"; **library search/folders not mentioned, so not claimed**). Differentiated from `tiktok-script-extractor` (one script, tool intent) and `tiktok-hooks-swipe-file` (openings only, competitor research); they cross-link.
+- **Greek language page** (`/greek-tiktok-transcript`, language cluster): entry in `languages.ts` + `languageDeep.ts` (`greek`), added to the hub's Europe list; hub title/description/body now say 28. Sourced: DataReportal Digital 2026 Greece — 4.60M TikTok users 18+ late 2025, 55.3% of adults, ad reach +628k (+15.8%) YoY, ad-audience not MAU. Illustrative lines labelled as such (semicolon question mark, tonos/spelling variants, English loanwords). **Left out:** any claim about which punctuation or script TranscribeTok actually outputs for Greek (untested; FAQ says a `;` question is correct Greek, not that we output it); Cyprus/diaspora user numbers.
+- "27 languages" → "28" in downsub, how-to-get (×2), kapwing, submagic, content-analysis-research, osint, transclipper, transcript-you.
+- Backlinks to new pages: tiktok-scripts ← tiktok-hooks-swipe-file, tiktok-script-extractor (related guides); greek ← how-to-get-a-tiktok-transcript (pillar), tiktok-scripts, hub.
+- **0d links:** Thai, Urdu, Filipino ← vexascribe-alternative (348 imp); Spanish, Thai ← instagram-reels-transcript (173 imp).
+- **0e links:** download-tiktok-captions ← wayinvideo-alternative (205 imp) and tiktok-scripts; free-vs-paid ← instagram-reels-transcript and tiktok-scripts.
+- `updated: 2026-12-02` on pillar, hooks-swipe-file, script-extractor, vexascribe, instagram-reels, wayinvideo (count-only edits left without a bump).
+- `llms.txt`: tiktok-scripts entry, greek in the language list, Greek fact line.
+- Build: `npx next build` on a cloud clone of GitHub `main` (0bccf5c; the 17 touched files on the mounted repo were byte-identical to `main` apart from CRLF) + this run's files → passes, 87 static pages, 86 HTML pages, 0 broken internal links; Content Creation category valid; 5 FAQs; tiktok-scripts body ~1,735 words, description 160 chars.
+
+### Standing checks — 2026-12-02
+
+- **0a. Still resolved.** WebFetch /pricing meta/og/twitter "One-time credit packs from $9 for 100 transcripts. No subscription, credits never expire, 30-day money-back guarantee." Four landing pages correct ($9/100 … $59/4,000; TXT/DOC/PDF; free account to copy/download; 2/day without signup). No "$5", "150", "$12", "$29", "100+ videos", SRT, VTT, DOCX. Nit unchanged: pricing heading "Pay once, only when you need bulk"; unlabelled $18/$32/$68/$118 "was" prices.
+- **0b.** Key file 200, body `b86aab1f741ddb317cccfa448f5c2210`, matches filename.
+- **0c.** Done 2026-10-17; dropped.
+- **0d.** Blog GSC last 28 days (to 29 Nov): **69 clicks, 4.87k imp, CTR 1.4%, avg pos 16.9** (flat vs 11-30). Bengali 21 (52 @ 4.7), transcript24 10 (2,111 @ 6.5), Arabic 5 (61 @ 7.0), with-gemini 4 (477 @ 3.9), vexascribe 3 (348 @ 5.4), Urdu 3 (29 @ 5.9), with-claude 3 (14 @ 4.9), instagram-reels 2 (173 @ 68.7), for-chatgpt 2 (26 @ 8.0), Filipino 2 (23 @ 6.3), Thai 2 (17 @ 5.3), Malay 2 (12 @ 6.8). Near top 5: Thai 5.3, Dutch 5.4 (8 imp), Urdu 5.9, Filipino 6.3. Queries: `transcript24` 1,712 @ 6.1 (9 clicks), `vexascribe` 300 @ 4.8, `transcript 24` 113 @ 7.0, `tokscribe` 62 @ 7.6, `wayin free alternative` 71 @ 59.5, `wayin alternatives` 56 @ 53.1, `wayin vs` 49 @ 37.7. ≤10 / 50+ imp / 0–2 clicks: tokscribe (99 @ 10.1, retitled 11-30, just shipped — leave), with-deepseek (61 @ 8.2, retitled 11-16 — leave). No new rewrite this run.
+- **0e.** Still **2** "Discovered – currently not indexed": download-tiktok-captions, free-vs-paid-tiktok-transcript-tools. 80 indexed. No language pages unindexed.
+- **0f.** GA4 547959116, last 7 days (25 Nov–1 Dec): **71 sessions — chatgpt.com 9** (6 engaged), blog 24, direct 18, yttranscript 9, accounts.google.com 5, google 3, agent.spot 1, bing 1, reddit 1. 28 days (4 Nov–1 Dec): AI Assistant channel 23 sessions (69.6% engaged) of 265. 0 key events.
+
+### Candidates spotted 2026-12-02
+
+- `tiktok creative center` 10k–100k (Low): marketer heavy-user post. Not written — Creative Center's help page (2 Dec) lists Top Ads, Trends and Symphony tools only, no Keyword Insights; need to test whether a Top Ads card yields a public tiktok.com link TranscribeTok can take before claiming any workflow.
+- `teachertok` 100–1k: teachers/educators heavy-user post (next in queue).
+- `tiktok video analysis` 100–1k: possible angle for a "analyse a creator's last 20 videos with ChatGPT/Claude" workflow post.
+- SocialPlug: search turned up no SocialPlug TikTok transcript tool (2 Dec). Drop unless someone shows the page.
+- `wayin` queries still at 38–60; wayinvideo-alternative keeps sinking (205 imp @ 47.0).
+- Next language candidates: Hebrew, Hausa (and a `languageDeep` entry for Dutch, now at 5.4).
+
+---
+
 ## Run 2026-11-30 (scheduled) — written and built, NOT PUSHED (push still blocked)
 
 **Sahil: run `publish.ps1`** (commit message and URLs updated for this run). `git push --dry-run` from the desktop VM still returns `remote: Cowork blocked this request: only git clone, git fetch and plain downloads from GitHub work here, not git push` (403, not a token problem). Changed files: 2 new posts, 9 edited posts, `public/llms.txt`, this file.
@@ -1155,6 +1189,8 @@ Each of these should be titled and keyworded at `<competitor> alternative` / `<c
 - [x] ~~`descript-alternative`~~ — **WRITTEN 2026-09-04 (second run).** `descript alternative` measured 100–1k, commercial workflow intent (desktop video editor). Comparison is about workflow shape (full editing suite vs transcript utility), not feature parity. Category `Comparisons`.
 - [x] ~~`veed-alternative`~~ — **WRITTEN 2026-11-30.** `veed` / `veed io` 100k–1m, `veed alternative` 100–1k. Paid-only TXT/SRT/VTT export is the honest differentiator; VEED better for subtitled video and SRT.
 - [x] ~~`studytok-notes`~~ — **WRITTEN 2026-11-30 (heavy-user: students).** `studytok` 1k–10k.
+- [x] ~~`tiktok-scripts`~~ — **WRITTEN 2026-12-02 (heavy-user: script library for creators / social media managers).** `tiktok scripts` 10k–100k, +900% YoY.
+- [x] ~~`greek-tiktok-transcript`~~ — **ADDED 2026-12-02 (language page + languageDeep entry).** Keyword Planner no data for `greek tiktok` / `tiktok greek`; justified by the language-page click share.
 
 ### TIER 3 — measured ZERO volume, do NOT write as standalone posts
 

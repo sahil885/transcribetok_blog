@@ -2,7 +2,7 @@
 title: "TikTok Hooks Swipe File: Competitor Research From Transcripts"
 description: "Build a TikTok hooks swipe file from competitor transcripts: the research workflow marketers use, what it costs per video, and where transcripts fall short."
 date: "2026-10-17"
-updated: "2026-11-02"
+updated: "2026-12-02"
 author: "TranscribeTok Team"
 category: "Use Cases"
 readingTime: "8 min read"
@@ -120,6 +120,7 @@ The [TikTok transcript by language hub](/tiktok-transcript-by-language) lists ev
 - [Summarize a TikTok video free](/summarize-tiktok-video-free) — when a summary is enough and when it loses the hook
 - [Free vs paid TikTok transcript tools](/free-vs-paid-tiktok-transcript-tools) — free-tier shapes compared
 - [TikTok content audit](/tiktok-content-audit) — the same transcript method turned on your own brand account's top and bottom videos
+- [TikTok scripts: build a library from videos that worked](/tiktok-scripts) — the same method kept to whole scripts, with word counts per part and a one-page template
 - [TikTok influencer vetting](/tiktok-influencer-vetting) — searching a creator's last 20 videos for disclosures, competitor mentions and risky claims before a brand deal
 
 ## Frequently asked questions

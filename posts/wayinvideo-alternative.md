@@ -2,7 +2,7 @@
 title: "Wayin (WayinVideo) Alternative: Free Tier and Pricing Compared"
 description: "Looking for a free Wayin or WayinVideo alternative for TikTok transcripts? Credits, $13.99+ plans and refunds compared honestly, including where Wayin wins."
 date: "2026-08-31"
-updated: "2026-11-16"
+updated: "2026-12-02"
 author: "TranscribeTok Team"
 category: "Comparisons"
 readingTime: "8 min read"
@@ -83,7 +83,7 @@ Read that table honestly and WayinVideo wins most rows. That is what a platform 
 
 ## Where WayinVideo is clearly better
 
-**It edits video; we do not.** If you need the clip itself — reframed, subtitled, filler removed, scheduled to post — WayinVideo does the whole job and we do none of it. We do not even produce a subtitle file: no SRT, no VTT. Our output is the words as a text transcript, not a finished video or a caption file.
+**It edits video; we do not.** If you need the clip itself — reframed, subtitled, filler removed, scheduled to post — WayinVideo does the whole job and we do none of it. We do not even produce a subtitle file: no SRT, no VTT. (If all you need is a TikTok's captions as text, [downloading TikTok subtitles and captions](/download-tiktok-captions) covers the free route.) Our output is the words as a text transcript, not a finished video or a caption file.
 
 **Speaker labels and in-app search.** WayinVideo separates speakers and lets you search the transcript by keyword and jump to the timestamp. On a multi-speaker TikTok or a long-form upload, that is genuinely better than a flat block of text.
 

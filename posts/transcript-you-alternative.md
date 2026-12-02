@@ -131,7 +131,7 @@ If bulk is the deciding factor, also look at [TokScript](/transcribetok-vs-toksc
 - [TikTok transcript with timestamps](/tiktok-transcript-with-timestamps): when you need times but not a subtitle file
 - [How to get a TikTok transcript](/how-to-get-a-tiktok-transcript): the complete guide, every method compared
 
-For TikToks in other languages, the [TikTok transcript by language hub](/tiktok-transcript-by-language) covers 27 languages, from [Arabic](/arabic-tiktok-transcript) to [Thai](/thai-tiktok-transcript). And if you transcribe for creator due diligence, our guide to [TikTok influencer vetting](/tiktok-influencer-vetting) shows the workflow and what it costs.
+For TikToks in other languages, the [TikTok transcript by language hub](/tiktok-transcript-by-language) covers 28 languages, from [Arabic](/arabic-tiktok-transcript) to [Thai](/thai-tiktok-transcript). And if you transcribe for creator due diligence, our guide to [TikTok influencer vetting](/tiktok-influencer-vetting) shows the workflow and what it costs.
 
 ## Frequently asked questions
 

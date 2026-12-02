@@ -124,7 +124,7 @@ If you need batch processing and TransClipper is not the right fit, [TokScript](
 
 Whichever you pick, a transcript only covers what is spoken. On-screen text overlays are rendered graphics, not data, and no audio-based tool captures them. Private and friends-only videos are inaccessible to every tool.
 
-If the TikToks you study are not in English, accuracy varies by language. Our [TikTok transcript by language hub](/tiktok-transcript-by-language) covers the quirks of 27 languages, including [Portuguese](/portuguese-tiktok-transcript), [Japanese](/japanese-tiktok-transcript) and [Arabic](/arabic-tiktok-transcript).
+If the TikToks you study are not in English, accuracy varies by language. Our [TikTok transcript by language hub](/tiktok-transcript-by-language) covers the quirks of 28 languages, including [Portuguese](/portuguese-tiktok-transcript), [Japanese](/japanese-tiktok-transcript) and [Arabic](/arabic-tiktok-transcript).
 
 ## Related guides
 

@@ -119,7 +119,7 @@ Neither tool imports a whole TikTok profile at once. For that, see [the best Tik
 - **You need an SRT and the TikTok has no captions:** the [TikTok subtitle generator guide](/tiktok-subtitle-generator) covers subtitle-making tools, and [SRT to VTT conversion](/srt-to-vtt-converter) handles the format step.
 - **You want a video editor that transcribes:** [Kapwing](/kapwing-alternative) and [Submagic](/submagic-alternative) are compared on the same terms.
 - **It's a YouTube Short, not a TikTok:** the [YouTube Shorts transcript guide](/youtube-shorts-transcript) points to a YouTube-specific tool.
-- **The TikTok isn't in English:** TranscribeTok returns the language spoken. The [TikTok transcript by language hub](/tiktok-transcript-by-language) has guides for 27 languages, including [Spanish](/spanish-tiktok-transcript) and [Indonesian](/indonesian-tiktok-transcript).
+- **The TikTok isn't in English:** TranscribeTok returns the language spoken. The [TikTok transcript by language hub](/tiktok-transcript-by-language) has guides for 28 languages, including [Spanish](/spanish-tiktok-transcript) and [Indonesian](/indonesian-tiktok-transcript).
 
 ## Verdict
 

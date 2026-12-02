@@ -126,7 +126,7 @@ Credits never expire, and any pack saves every transcript to a library you can r
 
 **Transcribe in the original language, then translate the text.** TranscribeTok returns the transcript in the language spoken, and a machine translation of clean text is far more reliable than translating audio by ear.
 
-That matters for conflict and election coverage, where the claims often start outside English. The [TikTok transcript by language hub](/tiktok-transcript-by-language) has guides for 27 languages, including [Arabic](/arabic-tiktok-transcript), [Russian](/russian-tiktok-transcript) and [Ukrainian](/ukrainian-tiktok-transcript). The [guide to translating TikTok transcripts](/translate-tiktok-transcript) covers the translation step.
+That matters for conflict and election coverage, where the claims often start outside English. The [TikTok transcript by language hub](/tiktok-transcript-by-language) has guides for 28 languages, including [Arabic](/arabic-tiktok-transcript), [Russian](/russian-tiktok-transcript) and [Ukrainian](/ukrainian-tiktok-transcript). The [guide to translating TikTok transcripts](/translate-tiktok-transcript) covers the translation step.
 
 ## TikTok's own fact-checking, briefly
 

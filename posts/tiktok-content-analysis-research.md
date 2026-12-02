@@ -115,7 +115,7 @@ Accuracy also varies. Clear speech transcribes in the mid-to-high 90s, but loud 
 
 TranscribeTok returns each transcript in the language that was spoken, and it does not translate. For comparative studies, translate as a separate, documented step; [translating a TikTok transcript](/translate-tiktok-transcript) covers the two-step method.
 
-The [TikTok transcript by language hub](/tiktok-transcript-by-language) has notes for 27 languages. For regional studies, the [Malay](/malay-tiktok-transcript), [Urdu](/urdu-tiktok-transcript), [Ukrainian](/ukrainian-tiktok-transcript) and [Arabic](/arabic-tiktok-transcript) guides cover the accuracy issues specific to each.
+The [TikTok transcript by language hub](/tiktok-transcript-by-language) has notes for 28 languages. For regional studies, the [Malay](/malay-tiktok-transcript), [Urdu](/urdu-tiktok-transcript), [Ukrainian](/ukrainian-tiktok-transcript) and [Arabic](/arabic-tiktok-transcript) guides cover the accuracy issues specific to each.
 
 ## Using AI tools on a transcript corpus
 
