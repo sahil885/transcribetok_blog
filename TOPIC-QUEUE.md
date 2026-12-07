@@ -90,7 +90,38 @@ Sahil asked for YTTranscript's winning patterns to be applied here. In priority 
 
 ---
 
+## Run 2026-12-07 (scheduled) — written and built, NOT PUSHED (push still blocked)
+
+**Sahil: run `publish.ps1`** (commit message and URLs updated). `git push --dry-run` from the desktop VM still returns `remote: Cowork blocked this request: only git clone, git fetch and plain downloads from GitHub work here, not git push` (403, not a token problem). Changed files: 1 new post, 12 edited posts, `public/llms.txt`, the 3 language src files (`languages.ts`, `languageDeep.ts`, by-language hub `page.tsx`), this file, `publish.ps1`. A build patch `.changed.patch` was left in the repo root (no delete permission) — it is not copied by `publish.ps1`; delete it whenever.
+
+- `posts/teachertok.md` (new — **heavy-user slot: teachers / educators**). Keyed on `teachertok` (100–1k, measured 2 Dec; Keyword Planner not re-run this run — no signed-in browser). Angle: save links by unit → transcribe → pull out the routine → adapt with ChatGPT/Claude → credit and file; use transcripts as text where schools block TikTok; cost table (free ~14/week, $9 summer planning, $16 year bank, $34 department bank). Verified: EdWeek on Carpenter et al. 2024, *Teaching and Teacher Education* (415 current/preservice educators; 94% use TikTok for education ideas, 90% informed practice, ~2 hours/day; social-media-recruited sample); Nochumson 2025, *CITE Journal* 25(1) (101 K-12 teachers; 74% implemented a TikTok idea; 68% daily); Florida Senate bill summary CS/HB 379 (2023): districts must prohibit TikTok on district-provided internet and as a school communication platform, effective 1 Jul 2023. **Left out:** other states' school TikTok rules, TikTok STEM feed status, TikTok Favorites "collections" (not confirmed on a TikTok help page), any claim that transcripts satisfy accessibility law.
+- **Hebrew language page** (`/hebrew-tiktok-transcript`, language cluster): entry in `languages.ts` + `languageDeep.ts` (`hebrew`, htmlLang `he`), added to the hub's "South Asia & the Middle East" list; hub title/description/body now say 29. Sourced: DataReportal Digital 2026 Israel — 4.49M TikTok users 18+ late 2025, 69.2% of adults, +174k (+4.0%) YoY; DataReportal flags a −1.13M (−20.1%) swing Jul–Oct 2025, so the page says the figure moved sharply and should be read with caution. Illustrative lines labelled as such (no niqqud, attached prefixes ו/ה/ב/ל, English loanwords). **Left out:** what script/vowel output TranscribeTok actually produces for Hebrew (untested; page says everyday Hebrew has no vowel points); any conflict/political content; diaspora user numbers. Note: template has no `dir="rtl"` on example cells — Unicode bidi renders the Hebrew lines correctly, but cell alignment is left; consider `dir="auto"` in `LanguageArticle.tsx` (not in publish.ps1's allow-list, so not done).
+- "27/28 languages" → "29" in downsub, how-to-get, kapwing, studytok, submagic, content-analysis-research, osint, transclipper, transcript-you, transcript24.
+- Backlinks to new pages: teachertok ← studytok-notes, learn-language-with-tiktok (related guides); hebrew ← how-to-get-a-tiktok-transcript (pillar), transcript24-alternative, hub.
+- **0d links (from 12-02 positions, GSC unread):** Dutch ← transcript24-alternative (2,111 imp); Urdu ← instagram-reels-transcript (173 imp). **0e link:** download-tiktok-captions ← instagram-reels-transcript; teachertok links download-tiktok-captions and free-vs-paid.
+- `updated: 2026-12-07` on how-to-get, transcript24, instagram-reels, studytok, learn-language (count-only edits left without a bump).
+- `llms.txt`: teachertok entry, hebrew in the language list, Hebrew fact line.
+- Build: `npx next build` on a cloud clone of GitHub `main` (9825dbf; mounted repo identical apart from this run's files, CRLF ignored) + this run's patch → passes, 89 static pages, 87 HTML pages, 0 broken internal links; Use Cases category valid; 5 FAQs; teachertok description 157 chars, Hebrew 156.
+
+### Standing checks — 2026-12-07
+
+- **0a. Still resolved.** WebFetch /pricing meta/og/twitter "One-time credit packs from $9 for 100 transcripts. No subscription, credits never expire, 30-day money-back guarantee." Four landing pages correct ($9/100 … $59/4,000; TXT/DOC/PDF; free account to copy/download; 2/day without signup; "one video at a time"). No "$5", "150", "$12", "$29", "100+ videos", SRT, VTT, DOCX. Nit unchanged: heading "Pay once, only when you need bulk"; unlabelled $18/$32/$68/$118 figures. (The download-tiktok-transcript fetch came from a 9 Nov cached copy.)
+- **0b.** Key file 200, body `b86aab1f741ddb317cccfa448f5c2210`, matches filename.
+- **0c.** Done 2026-10-17; dropped.
+- **0d / 0e / 0f. NOT RUN.** Claude in Chrome reports two connected browsers ("Browser 1" macOS, "Browser 2" Windows) with none selected for this session, and an unattended run may not pick one; the built-in browser is not signed in to Google. Keyword Planner also unreachable. 0e list carried forward from 12-02 (download-tiktok-captions, free-vs-paid-tiktok-transcript-tools).
+
+### Candidates spotted 2026-12-07
+
+- Heavy-user queue: teachers done → next: `tiktok video analysis` (100–1k) as "analyse a creator's last 20 videos with ChatGPT/Claude", or podcasters/clip editors. `tiktok creative center` still needs a Top Ads link test.
+- Language: Hausa remains; `languageDeep` entry for Dutch (5.4 on 12-02).
+- Comparisons still open: TokCaption, TubeText, Submagic's free tool (Submagic done), Ziztu, TokConnect, Vook.ai — volume-check brand terms first.
+- Sahil: in Claude in Chrome, pick one browser for scheduled runs (or sign the built-in browser in to Google) so GSC/GA4/Keyword Planner checks can run unattended.
+
+---
+
 ## Run 2026-12-02 (scheduled) — written and built, NOT PUSHED (push still blocked)
+
+**PUBLISHED 2026-12-02:** Sahil ran `publish.ps1` (commit 9825dbf, including the 3 src files). Confirmed over HTTPS ~3 min later: `/tiktok-scripts` and `/greek-tiktok-transcript` return 200 with the right titles, the hub says 28 languages and lists Greek, and sitemap and llms.txt include both pages.
 
 **Sahil: run `publish.ps1`.** `git push --dry-run` from the desktop VM still returns `remote: Cowork blocked this request: only git clone, git fetch and plain downloads from GitHub work here, not git push` (403, not a token problem). **`publish.ps1` now also copies `src/lib/languages.ts`, `src/lib/languageDeep.ts` and `src/app/tiktok-transcript-by-language/page.tsx`** (needed for the Greek page) and its safety net allows exactly those three paths. Commit message and URLs updated. Changed files: 1 new post, 13 edited posts, `public/llms.txt`, the 3 src files, this file. The 11-30 batch was published as 0bccf5c (confirmed on GitHub `main`).
 
@@ -1160,6 +1191,8 @@ Standing checks now live in **STEP 0 of the scheduled task itself**, not here �
 - [x] transcript-you-alternative — 2026-11-02 — comparison. `transcript you` 100–1k, +900% YoY.
 - [x] tiktok-osint — 2026-11-16 — heavy-user (journalists/fact-checkers). `tiktok osint` 1k–10k, `tiktok journalism` 100–1k.
 - [x] downsub-alternative — 2026-11-16 — comparison. `downsub` 100k–1m; tested on TikTok: caption reader on free tier.
+- [x] teachertok — 2026-12-07 — heavy-user (teachers). `teachertok` 100–1k.
+- [x] hebrew-tiktok-transcript — 2026-12-07 — language page (29th). DataReportal Israel 2026.
 - [x] instagram-reels-transcript — 2026-09-14 — **`instagram reels transcript` 1k–10k, +900% YoY, Low, bid A$0.36–2.03.** Zero existing coverage and zero cannibalisation. Written in the honest-gap shape established by the API post: TranscribeTok does not do Reels, so the post names the tools that do. First non-TikTok-platform post on the property.
 
 ---

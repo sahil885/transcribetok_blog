@@ -2,6 +2,7 @@
 title: "Learn a Language With TikTok: Mine Sentences From Transcripts"
 description: "Learn a language with TikTok by mining sentences from transcripts of native-speaker videos into Anki. The workflow, the free limit and what 100 videos cost."
 date: "2026-11-09"
+updated: "2026-12-07"
 author: "TranscribeTok Team"
 category: "Use Cases"
 readingTime: "8 min read"
@@ -121,6 +122,7 @@ Any credit pack saves transcripts to your TranscribeTok library automatically. I
 - [How to summarize a TikTok video free](/summarize-tiktok-video-free) — for when you want the gist, not every word
 - [TikTok hooks swipe file](/tiktok-hooks-swipe-file) — the same transcript-first method used by marketers
 - [StudyTok notes](/studytok-notes) — the same method for exam revision: notes, flashcards and APA citations
+- [TeacherTok lesson plans](/teachertok) — how language teachers turn native-speaker TikToks into classroom reading texts
 
 ## Frequently asked questions
 

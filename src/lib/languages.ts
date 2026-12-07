@@ -259,6 +259,14 @@ export const LANGUAGES: Language[] = [
       "Greek TikTok comes from Greece, Cyprus and Greek communities abroad, and it is busy: cooking, comedy, island travel, exam tips and political commentary, mostly in fast colloquial speech. A transcript turns that audio into Greek text you can read at your own pace, quote exactly or paste into a translator.",
     note: "Greek uses its own alphabet, an accent mark (the tonos) on almost every word of more than one syllable, and a semicolon (;) as its question mark. Online, many people also write Greek in Latin letters, known as Greeklish, so a creator's caption and the spoken-word transcript can look quite different.",
   },
+  {
+    slug: "hebrew",
+    name: "Hebrew",
+    native: "עברית",
+    intro:
+      "Hebrew TikTok is overwhelmingly Israeli: comedy, cooking, army and student life, tech and consumer reviews, mostly in fast, slang-heavy speech. A transcript turns that audio into Hebrew text you can read at your own pace, search, quote exactly or paste into a translator.",
+    note: "Hebrew is written right to left, has no capital letters, and in everyday text leaves out most vowels, so one written word can stand for more than one spoken word. Short words such as \"and\", \"the\", \"in\" and \"to\" attach to the front of the next word, which changes how you search a transcript.",
+  },
 ];
 
 const SUFFIX = "-tiktok-transcript";

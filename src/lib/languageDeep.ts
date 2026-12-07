@@ -328,4 +328,53 @@ export const LANGUAGE_DEEP: Record<string, LanguageDeep> = {
       },
     ],
   },
+  hebrew: {
+    htmlLang: "he",
+    title: "Hebrew TikTok Transcript: עברית Text From Any Video, Free",
+    description:
+      "Get the Hebrew (עברית) text of any public TikTok free. Who makes Hebrew TikTok, and how missing vowels, attached prefixes and slang show up in a transcript.",
+    contextHeading: "Hebrew TikTok is Israeli TikTok",
+    context: [
+      "Almost all Hebrew TikTok comes from Israel. DataReportal's Digital 2026 report counted 4.49 million TikTok users aged 18 and over in Israel in late 2025, equal to 69.2 percent of adults. Those are advertising-audience figures, not monthly active users, and DataReportal itself advises caution: TikTok's reported reach in Israel swung by more than 20 percent within a few months of 2025.",
+      "Outside Israel, Hebrew appears in Jewish communities in the United States, the UK and elsewhere, often mixed with English. Israeli speech also borrows heavily from English and Arabic slang, and a transcript records the words that were actually spoken, borrowings included.",
+    ],
+    examples: [
+      {
+        line: "היום אני אראה לכם מתכון חדש",
+        english: "Today I'll show you a new recipe",
+        watch:
+          "Everyday Hebrew is written without vowel points, so a transcript will usually have none. Read each word in context; the same letters can spell more than one word.",
+      },
+      {
+        line: "וזה עולה רק 30 שקל",
+        english: "And it costs only 30 shekels",
+        watch:
+          "Small words attach to the next word: ו (and) plus זה (this) becomes וזה. Search for the root word without its prefix, or you will miss matches.",
+      },
+      {
+        line: "אחי, הלייף האק הזה סבבה לגמרי",
+        english: "Bro, this life hack is totally great",
+        watch:
+          "English loanwords such as life hack may come back in Hebrew letters or in Latin letters, depending on how they were pronounced. Search for both.",
+      },
+    ],
+    tips: [
+      "Search for the root word without a prefix such as ו, ה, ב, ל, מ or ש, which attach to the front of words.",
+      "Expect no vowel points; check names and unusual words against the video, because the same letters can be read more than one way.",
+      "When pasting into a left-to-right document, numbers and English words inside a Hebrew sentence can appear to jump position; that is display, not a transcript error.",
+      "For an English version, translate the transcript; text translation handles colloquial Hebrew better than audio does.",
+    ],
+    faq: [
+      {
+        question: "How many people use TikTok in Israel?",
+        answer:
+          "DataReportal's Digital 2026 report counted 4.49 million TikTok users aged 18 and over in Israel in late 2025, equal to 69.2 percent of adults. The figure comes from TikTok's advertising tools, so it measures ad reach rather than monthly active users, and it has moved sharply between quarters.",
+      },
+      {
+        question: "Why does my Hebrew TikTok transcript have no vowels?",
+        answer:
+          "Everyday written Hebrew leaves out vowel points (niqqud), so a transcript without them is normal Hebrew, not an error. Vowel points mostly appear in children's books, poetry, religious texts and learner materials.",
+      },
+    ],
+  },
 };

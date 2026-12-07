@@ -2,6 +2,7 @@
 title: "StudyTok Notes: Turn Study TikToks Into Notes and Flashcards"
 description: "Turn StudyTok videos into revision notes: transcribe each TikTok, fact-check it, build flashcards, cite it in APA 7, and what a semester of transcripts costs."
 date: "2026-11-30"
+updated: "2026-12-07"
 author: "TranscribeTok Team"
 category: "Use Cases"
 readingTime: "8 min read"
@@ -116,7 +117,7 @@ Credits never expire, so a pack bought for one exam season carries into the next
 
 ## Studying in another language
 
-**TranscribeTok detects the spoken language automatically, so the same workflow works for StudyTok in any language.** Language students can go further with our guide to [learning a language with TikTok](/learn-language-with-tiktok), and anyone studying from non-English videos can [translate a TikTok transcript](/translate-tiktok-transcript). The [TikTok transcript by language hub](/tiktok-transcript-by-language) lists 27 languages, including [Bengali](/bengali-tiktok-transcript), [Arabic](/arabic-tiktok-transcript) and [Urdu](/urdu-tiktok-transcript).
+**TranscribeTok detects the spoken language automatically, so the same workflow works for StudyTok in any language.** Language students can go further with our guide to [learning a language with TikTok](/learn-language-with-tiktok), and anyone studying from non-English videos can [translate a TikTok transcript](/translate-tiktok-transcript). The [TikTok transcript by language hub](/tiktok-transcript-by-language) lists 29 languages, including [Bengali](/bengali-tiktok-transcript), [Arabic](/arabic-tiktok-transcript) and [Urdu](/urdu-tiktok-transcript).
 
 ## Verdict
 
@@ -128,6 +129,7 @@ Credits never expire, so a pack bought for one exam season carries into the next
 - [TikTok content analysis for research](/tiktok-content-analysis-research) — the same method scaled up for a dissertation sample
 - [Free vs paid TikTok transcript tools](/free-vs-paid-tiktok-transcript-tools) — which free allowances reset and which run out
 - [Download TikTok captions](/download-tiktok-captions) — why TikTok's own captions cannot be copied, and what can
+- [TeacherTok lesson plans](/teachertok) — the same workflow from the teacher's side: turning teacher TikToks into lesson plans
 - [VEED alternative](/veed-alternative) — when a video editor's transcript tool is more than the job needs
 
 ## Frequently asked questions
