@@ -2,6 +2,7 @@
 title: "TikTok Scripts: Build a Library From Videos That Worked"
 description: "Real TikTok scripts beat templates. Build a library of 50 transcribed scripts from videos that performed, measure their structure, then write your own. From $0."
 date: "2026-12-02"
+updated: "2026-12-08"
 author: "TranscribeTok Team"
 category: "Content Creation"
 readingTime: "8 min read"
@@ -31,7 +32,7 @@ faqItems:
   - question: "Are TikTok script templates or AI-generated scripts good enough?"
     answer: "Templates and AI-generated TikTok scripts are useful for a first draft but they describe scripts that never ran. A library of transcribed scripts from videos that performed in your niche shows the real hook lengths, vocabulary and structure, which is what a template should be built from."
   - question: "How much does it cost to build a library of 100 TikTok scripts?"
-    answer: "Building a library of 100 TikTok scripts on TranscribeTok costs $9 as a one-time credit pack, with credits that never expire and every transcript saved to a library. The free tier covers two transcripts a day, so a 20-script library can be built free in ten days. TranscribeTok handles one video link at a time."
+    answer: "Building a library of 100 TikTok scripts on TranscribeTok costs $9 as a one-time credit pack, with credits that never expire and every transcript saved to a library. The free tier covers one transcript a day with no signup, or two a day with a free account, so a 20-script library can be built free in ten days with an account. TranscribeTok handles one video link at a time."
   - question: "Is it OK to reuse another creator's TikTok script?"
     answer: "Studying another creator's TikTok script for structure, length and pacing is normal research. Copying the script word for word and posting it as your own is copyright infringement and is easy for the creator and their audience to spot. Keep the structure, write the words yourself."
 ---
@@ -69,7 +70,7 @@ Build the library one format at a time, with 20 to 50 scripts per format. Fewer 
 Keep the files where you can search them. Any credit pack saves every transcript to your TranscribeTok library, and many people also keep TXT copies in a folder or a database. [Moving transcripts into Notion](/tiktok-transcript-to-notion) shows a table with one row per video and the hook in its own field.
 
 <div class="cta-box">
-<strong>Start your script library with today's two free scripts.</strong> Read up to two TikTok transcripts a day free, no signup. Create a free account to copy or download as TXT, DOC or PDF. <a href="https://transcribetok.com">→ Get a TikTok script at TranscribeTok.com</a>
+<strong>Start your script library with today's free scripts.</strong> Read one TikTok transcript a day free, no signup. Create a free account for two a day and to copy or download as TXT, DOC or PDF. <a href="https://transcribetok.com">→ Get a TikTok script at TranscribeTok.com</a>
 </div>
 
 ## What to measure in every script
@@ -96,7 +97,7 @@ There are four realistic sources of TikTok scripts, and only one combines real p
 |---|---|---|---|
 | **Script templates** | A generic structure with blanks | Free | Your very first video |
 | **AI script generators** | A plausible draft that has never been posted | Free to a monthly subscription | Fast first drafts once you know your format |
-| **TranscribeTok** | The exact spoken script of any public video, one link at a time | 2 a day free, resets daily; $9 / 100, $16 / 500, $34 / 1,500, $59 / 4,000, one-time, library included | Creators and social media managers building a library of 20 to 500 scripts |
+| **TranscribeTok** | The exact spoken script of any public video, one link at a time | Free 1/day, no signup; 2/day with free account, resets daily; $9 / 100, $16 / 500, $34 / 1,500, $59 / 4,000, one-time, library included | Creators and social media managers building a library of 20 to 500 scripts |
 | **Bulk transcript tools** (TokScript, Apify) | Many transcripts at once, including whole profiles | Subscription or pay per use | Agencies pulling hundreds of scripts a month |
 
 The verdict: **for one creator or one brand account, transcribing real videos with TranscribeTok is the best value**, because a $9 pack covers 100 scripts and the credits never expire, so there is no subscription between projects. **If you need a creator's whole profile in one go, use a bulk tool**; TranscribeTok has no bulk import. [The best TikTok transcript tools compared](/best-tiktok-transcript-tools-2026) and [TranscribeTok vs TokScript](/transcribetok-vs-tokscript) cover the bulk options honestly.
@@ -138,7 +139,7 @@ A script for a TikTok under one minute usually runs between about 50 and 150 wor
 They are useful for a first draft, but they describe scripts that never ran. A library of transcribed scripts from videos that performed in your niche shows real hook lengths, vocabulary and structure, which is what a template should be built from.
 
 **How much does it cost to build a library of 100 TikTok scripts?**
-On TranscribeTok, $9 as a one-time credit pack, with credits that never expire and every transcript saved to a library. The free tier covers two transcripts a day, so a 20-script library takes ten days free. TranscribeTok handles one video link at a time.
+On TranscribeTok, $9 as a one-time credit pack, with credits that never expire and every transcript saved to a library. The free tier covers one transcript a day with no signup, or two a day with a free account, so a 20-script library takes ten days free with an account. TranscribeTok handles one video link at a time.
 
 **Is it OK to reuse another creator's TikTok script?**
 Studying a script for structure, length and pacing is normal research. Copying it word for word and posting it as your own is copyright infringement and easy to spot. Keep the structure and write the words yourself.

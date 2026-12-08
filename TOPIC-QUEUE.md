@@ -11,6 +11,19 @@ Never write a post that duplicates an existing one's primary keyword. Check `pos
 
 ---
 
+## ⚠️ Status update 2026-12-08 — FREE TIER CHANGED (read before writing anything)
+
+TranscribeTok's free tier changed on 8 December 2026 (verified on transcribetok.com /pricing and /tiktok-to-text the same day):
+
+- **Without an account: 1 free transcript a day.** Reading it needs no signup.
+- **With a free account: 2 free transcripts a day**, plus copying or downloading as TXT, DOC or PDF.
+- Resets daily; no card for either. Paid packs unchanged ($9 / 100, $16 / 500, $34 / 1,500, $59 / 4,000, one-time, never expire, library included).
+
+The old "2 a day, no account" wording was replaced across all posts, the templates, `llms.txt` and `CONTENT-PLAYBOOK.md` on 2026-12-08. **Use the new wording in every post from now on.** Never write "2 a day" or "two a day" without "with a free account". CTA box: "Read one TikTok transcript a day free, no signup. Create a free account for two a day and to copy or download as TXT, DOC or PDF." Comparison-table cell: "1/day, no signup; 2/day with free account". Sums: ~365 a year without an account, ~730 with one; "up to 14 a week with a free account". Older run notes below still quote the old model; they are history, not guidance. The scheduled task's stored prompt still quotes the old CTA wording; this note overrides it.
+
+---
+
+
 ## ⚠️ MANDATORY: volume-check every candidate before writing — added 2026-08-17
 
 **Do not write a post until its primary keyword has been checked in Google Keyword Planner.** This rule exists because on 2026-08-17 two posts were written and nearly published against keywords with *zero measurable search volume*, and a check found most of the roadmap queue was in the same state.
@@ -91,6 +104,8 @@ Sahil asked for YTTranscript's winning patterns to be applied here. In priority 
 ---
 
 ## Run 2026-12-07 (scheduled) — written and built, NOT PUSHED (push still blocked)
+
+**PUBLISHED 2026-12-07:** Sahil ran `publish.ps1` (commit 19eb4c7). Vercel deployment dpl_WxKfNFnsHWSzsNuxhj1WeKVjZYG1 READY on blog.transcribetok.com. Confirmed over HTTPS in the built-in browser: `/teachertok` and `/hebrew-tiktok-transcript` return 200 with the right titles (CTA box, FAQ and Hebrew example lines render); the hub says 29 languages and links Hebrew; sitemap includes both; llms.txt includes teachertok and hebrew; studytok-notes links teachertok.
 
 **Sahil: run `publish.ps1`** (commit message and URLs updated). `git push --dry-run` from the desktop VM still returns `remote: Cowork blocked this request: only git clone, git fetch and plain downloads from GitHub work here, not git push` (403, not a token problem). Changed files: 1 new post, 12 edited posts, `public/llms.txt`, the 3 language src files (`languages.ts`, `languageDeep.ts`, by-language hub `page.tsx`), this file, `publish.ps1`. A build patch `.changed.patch` was left in the repo root (no delete permission) — it is not copied by `publish.ps1`; delete it whenever.
 

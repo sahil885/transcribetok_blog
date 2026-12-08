@@ -2,7 +2,7 @@
 title: "TikTok Transcript for NotebookLM (Gemini Notebook)"
 description: "NotebookLM, now Gemini Notebook, imports YouTube links but not TikTok. How to add TikToks as text sources, build a research notebook, and what it costs."
 date: "2026-10-05"
-updated: "2026-10-30"
+updated: "2026-12-08"
 author: "TranscribeTok Team"
 category: "AI Tools"
 readingTime: "7 min read"
@@ -17,7 +17,7 @@ howToSteps:
   - name: "Copy the TikTok link"
     text: "Tap Share on the video, then Copy link. The video must be public."
   - name: "Get the transcript"
-    text: "Paste the link into transcribetok.com and click Get Transcript. Two a day are free with no signup."
+    text: "Paste the link into transcribetok.com and click Get Transcript. One a day is free with no signup, or two a day with a free account."
   - name: "Add it as a Copied text source"
     text: "In your notebook, choose Add sources, then Copied text, paste the transcript and give the source a title that names the creator and topic."
   - name: "Repeat for each video"
@@ -34,7 +34,7 @@ faqItems:
   - question: "How many TikToks can I add to one NotebookLM notebook?"
     answer: "On the free plan, up to 50 sources per notebook, and each source can hold up to 500,000 words. Adding one TikTok transcript per source therefore allows 50 videos per free notebook, with citations that point to the specific video. Paid Google AI plans raise the source limit."
   - question: "Is it free to use TikTok transcripts in NotebookLM?"
-    answer: "Yes. NotebookLM's free plan accepts pasted text sources, and TranscribeTok gives two free TikTok transcripts every day with no account. Building a large notebook faster than two videos a day requires a one-time TranscribeTok credit pack, from $9 for 100 transcripts."
+    answer: "Yes. NotebookLM's free plan accepts pasted text sources, and TranscribeTok gives one free TikTok transcript a day with no account, or two a day with a free account. Building a large notebook faster than two videos a day (the free-account limit) requires a one-time TranscribeTok credit pack, from $9 for 100 transcripts."
 ---
 
 NotebookLM can read a YouTube video from its link. It cannot read a TikTok. Add a TikTok URL as a source and NotebookLM treats it as a web page, which means it never hears a word the creator said.
@@ -55,7 +55,7 @@ That matters more in NotebookLM than in a chatbot. NotebookLM answers strictly f
 |---|---|---|---|---|
 | Add the TikTok link as a web URL | Yes, but useless | **No** | No | Free |
 | Upload the video file (MP4) | Only if you can download it | Yes | No | Free |
-| Paste the transcript as Copied text | Yes | Yes | No | Two free transcripts a day |
+| Paste the transcript as Copied text | Yes | Yes | No | 1/day free, no signup; 2/day with free account |
 
 **Upload the file when you already have it.** NotebookLM's audio import accepts MP4 among its listed file types and transcribes the speech at import, then saves the text as the source. That works well for your own TikToks, which you can save from the app. For anyone else's video it depends on the creator allowing downloads, and many do not.
 
@@ -65,7 +65,7 @@ That matters more in NotebookLM than in a chatbot. NotebookLM answers strictly f
 
 **Step 1: Copy the TikTok link.** Tap **Share**, then **Copy link**. The video has to be public; private and friends-only videos cannot be transcribed by any tool.
 
-**Step 2: Get the transcript.** Paste the link into [TranscribeTok](https://transcribetok.com) and click **Get Transcript**. It transcribes the audio track itself, so it works whether or not the creator turned on TikTok's captions. Two transcripts a day are free, with no account.
+**Step 2: Get the transcript.** Paste the link into [TranscribeTok](https://transcribetok.com) and click **Get Transcript**. It transcribes the audio track itself, so it works whether or not the creator turned on TikTok's captions. One transcript a day is free with no account, or two a day with a free account.
 
 **Step 3: Add it as a Copied text source.** In your notebook choose **Add sources → Copied text**, paste, and title the source clearly: `@creator – topic – date` is enough. NotebookLM lets you set the title when you create a pasted-text source, and good titles make its citations readable.
 
@@ -74,7 +74,7 @@ That matters more in NotebookLM than in a chatbot. NotebookLM answers strictly f
 **Step 5: Ask, or generate.** Chat with the sources, or use the Studio panel to generate an Audio Overview, a mind map, flashcards, a quiz or a report.
 
 <div class="cta-box">
-<strong>Turn TikToks into NotebookLM sources:</strong> paste any public TikTok link and get the full spoken transcript in seconds. Two free every day, no signup, no card. <a href="https://transcribetok.com">→ Get a free TikTok transcript at TranscribeTok.com</a>
+<strong>Turn TikToks into NotebookLM sources:</strong> paste any public TikTok link and get the full spoken transcript in seconds. One free a day with no signup, or two a day with a free account. No card. <a href="https://transcribetok.com">→ Get a free TikTok transcript at TranscribeTok.com</a>
 </div>
 
 ## What NotebookLM is good for with TikTok transcripts
@@ -101,7 +101,7 @@ Generate an Audio Overview across a set of TikToks on one topic and you get a po
 
 - **50 sources per notebook on the free plan**, each up to 500,000 words. A TikTok transcript is a few hundred words, so the source count, not the size, is what you will hit. Paid Google AI plans raise it.
 - **Transcripts are speech only.** Text overlays, stickers and burned-in captions are rendered graphics, not data, and no transcript includes them. Ask NotebookLM about what a video *showed* and it has nothing to cite.
-- **TranscribeTok is one video at a time.** Building a 50-source notebook takes 50 transcripts. At two free a day that is most of a month; a one-time pack ($9 for 100, credits never expire) makes it an afternoon. If you need hundreds of videos at once, a batch tool such as [TokScript](/transcribetok-vs-tokscript) is the better fit.
+- **TranscribeTok is one video at a time.** Building a 50-source notebook takes 50 transcripts. At two free a day with a free account that is most of a month; a one-time pack ($9 for 100, credits never expire) makes it an afternoon. If you need hundreds of videos at once, a batch tool such as [TokScript](/transcribetok-vs-tokscript) is the better fit.
 - **Fix garbled names before adding a source.** NotebookLM reasons faithfully from what you give it, including a misheard brand name.
 
 ## NotebookLM or a chatbot?
@@ -137,10 +137,10 @@ Yes, if you have the file. NotebookLM's audio import accepts MP4 among its suppo
 On the free plan, up to 50 sources per notebook, and each source can hold up to 500,000 words. Adding one TikTok transcript per source therefore allows 50 videos per free notebook, with citations that point to the specific video. Paid Google AI plans raise the source limit.
 
 **Is it free to use TikTok transcripts in NotebookLM?**
-Yes. NotebookLM's free plan accepts pasted text sources, and TranscribeTok gives two free TikTok transcripts every day with no account. Building a large notebook faster than two videos a day requires a one-time TranscribeTok credit pack, from $9 for 100 transcripts.
+Yes. NotebookLM's free plan accepts pasted text sources, and TranscribeTok gives one free TikTok transcript a day with no account, or two a day with a free account. Building a large notebook faster than two videos a day (the free-account limit) requires a one-time TranscribeTok credit pack, from $9 for 100 transcripts.
 
 ## Give NotebookLM the words, not the link
 
 NotebookLM is built to reason over text with citations. TikTok keeps its words in the audio. One step bridges the two.
 
-**[Get a free TikTok transcript at TranscribeTok.com](https://transcribetok.com)** — two a day, no signup, no card.
+**[Get a free TikTok transcript at TranscribeTok.com](https://transcribetok.com)** — one a day with no signup, or two a day with a free account. No card.

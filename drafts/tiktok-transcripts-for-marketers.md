@@ -67,7 +67,7 @@ Work through the list in one sitting. TranscribeTok processes one video at a tim
 Then split the document twice: once into a hooks file (opening two sentences of each), once into a claims-and-objections file. Finally, paste the full set into an AI tool and ask a structural question rather than a summarising one. "Summarise these ten videos" wastes the exercise. "What structure do these ten scripts share, and which two break it?" does not. [Working with TikTok transcripts in ChatGPT, Claude and Gemini](/tiktok-transcript-for-chatgpt) covers why pasting a TikTok URL into a model does not work and what to paste instead.
 
 <div class="cta-box">
-<strong>Start your hook library with one video.</strong> Paste any public TikTok link and get the full spoken transcript in seconds. Two free every day, no signup, no card. <a href="https://transcribetok.com">→ Get a TikTok transcript at TranscribeTok.com</a>
+<strong>Start your hook library with one video.</strong> Paste any public TikTok link and get the full spoken transcript in seconds. One free a day with no signup, or two a day with a free account. No card. <a href="https://transcribetok.com">→ Get a TikTok transcript at TranscribeTok.com</a>
 </div>
 
 ## Where a transcript is the wrong tool
@@ -92,7 +92,7 @@ The performance limit matters just as much. A transcript tells you what was said
 
 If your job is auditing hundreds of videos a month across several client accounts, a single-video tool is the wrong shape and no free tier fixes that. Batch and bulk-oriented tools exist for exactly this — [the best TikTok transcript tools compared](/best-tiktok-transcript-tools-2026) covers who does volume properly, and [TranscribeTok vs TokScript](/transcribetok-vs-tokscript) is the head-to-head against a bulk research suite specifically. We handle one video at a time, and for an agency workload that is a real constraint rather than a quirk.
 
-Where we fit is the middle of the market: an in-house marketer running a quarterly audit, a founder studying ten competitors before a launch, a social lead building a hook library over a few weeks. Two free transcripts a day, resetting daily with no account, covers a surprising amount of that. When it does not, the paid packs are one-time — $9 for 100 transcripts up to $59 for 4,000, with credits that never expire and no subscription — and every pack saves transcripts to a library, which is what turns a pile of one-off exports into something you can search next quarter.
+Where we fit is the middle of the market: an in-house marketer running a quarterly audit, a founder studying ten competitors before a launch, a social lead building a hook library over a few weeks. One free transcript a day with no account, or two a day with a free account, resetting daily, covers a surprising amount of that. When it does not, the paid packs are one-time — $9 for 100 transcripts up to $59 for 4,000, with credits that never expire and no subscription — and every pack saves transcripts to a library, which is what turns a pile of one-off exports into something you can search next quarter.
 
 ## Researching a market that is not English-speaking
 

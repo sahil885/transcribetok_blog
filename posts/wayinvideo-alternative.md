@@ -2,7 +2,7 @@
 title: "Wayin (WayinVideo) Alternative: Free Tier and Pricing Compared"
 description: "Looking for a free Wayin or WayinVideo alternative for TikTok transcripts? Credits, $13.99+ plans and refunds compared honestly, including where Wayin wins."
 date: "2026-08-31"
-updated: "2026-12-02"
+updated: "2026-12-08"
 author: "TranscribeTok Team"
 category: "Comparisons"
 readingTime: "8 min read"
@@ -17,9 +17,9 @@ howToSteps:
   - name: "Decide whether you need the video or just the words"
     text: "WayinVideo edits, clips, reframes and publishes video. TranscribeTok returns text and nothing else. If the deliverable is a finished clip, WayinVideo is the right shape of tool."
   - name: "Count how many transcripts you need per week"
-    text: "WayinVideo's free tier is 200 credits granted once at signup, roughly 400 minutes of transcription. TranscribeTok gives two transcripts every day that reset, which is about 730 a year."
+    text: "WayinVideo's free tier is 200 credits granted once at signup, roughly 400 minutes of transcription. TranscribeTok gives one transcript a day with no signup (about 365 a year), or two a day with a free account (about 730 a year), and they reset daily."
   - name: "Check whether you want an account"
-    text: "WayinVideo's pricing page frames its free credits as a signup benefit. TranscribeTok requires no account, no email and no card for its free tier."
+    text: "WayinVideo's pricing page frames its free credits as a signup benefit. TranscribeTok requires no account, no email and no card for one free transcript a day; a free account, still with no card, makes it two."
   - name: "Check the refund and expiry terms before paying"
     text: "WayinVideo sells auto-renewing subscriptions, its credits reset monthly with no rollover, and its FAQ states payments are nonrefundable. TranscribeTok sells one-time packs whose credits never expire, with a 30-day money-back guarantee under 20 transcripts used."
   - name: "Run the same video through both"
@@ -47,7 +47,7 @@ WayinVideo (wayin.ai) markets itself as an AI video platform, not a transcriptio
 
 It accepts links from YouTube, Vimeo, TikTok, Instagram, Facebook, Twitch, Dailymotion, Rumble, Kick, Zoom and Google Drive, plus uploads from your device. It advertises 100+ languages and ships a Chrome extension.
 
-TranscribeTok takes one public TikTok link and returns the words that were spoken. No uploads, no other platforms, no batch, no API, no extension, no editing, no translation. Two transcripts a day, free, with no account. That is the entire product.
+TranscribeTok takes one public TikTok link and returns the words that were spoken. No uploads, no other platforms, no batch, no API, no extension, no editing, no translation. One transcript a day free with no account, or two a day with a free account. That is the entire product.
 
 ## Side by side
 
@@ -57,7 +57,7 @@ Verified against wayin.ai's own pages on 31 August 2026.
 |---|---|---|
 | Sources | TikTok links only | 11 platforms plus device and Drive uploads |
 | Videos per run | One at a time | One at a time; bulk URL import on paid plans |
-| Free tier | 2 per day, resets daily, forever | 200 credits once at signup (≈400 transcript minutes) |
+| Free tier | 1/day, no signup; 2/day with free account; resets daily, forever | 200 credits once at signup (≈400 transcript minutes) |
 | Account for free tier | Not required | Signup benefit per pricing page; TikTok page says no login |
 | Paid model | One-time credit packs | Auto-renewing monthly or yearly subscription |
 | Paid prices | $9 / 100, $16 / 500, $34 / 1,500, $59 / 4,000 | $13.99, $26.99, $139.99 per month list |
@@ -78,7 +78,7 @@ Verified against wayin.ai's own pages on 31 August 2026.
 Read that table honestly and WayinVideo wins most rows. That is what a platform looks like next to a utility.
 
 <div class="cta-box">
-<strong>Try the free tier right now.</strong> Paste any public TikTok link and get the full spoken transcript in seconds. Two free every day, resets daily, no signup and no card. <a href="https://transcribetok.com">→ Get a free TikTok transcript at TranscribeTok.com</a>
+<strong>Try the free tier right now.</strong> Paste any public TikTok link and get the full spoken transcript in seconds. One free a day with no signup, or two a day with a free account. Resets daily, no card. <a href="https://transcribetok.com">→ Get a free TikTok transcript at TranscribeTok.com</a>
 </div>
 
 ## Where WayinVideo is clearly better
@@ -89,15 +89,15 @@ Read that table honestly and WayinVideo wins most rows. That is what a platform 
 
 **Coverage.** Eleven platforms plus uploads against our one. If half your sources are YouTube or Instagram, a TikTok-only tool means running two workflows.
 
-**Raw free capacity, in one burst.** 200 credits is roughly 400 minutes of transcription. If you have forty videos to get through this week, that beats two a day comfortably.
+**Raw free capacity, in one burst.** 200 credits is roughly 400 minutes of transcription. If you have forty videos to get through this week, that beats our two a day with a free account comfortably.
 
 **Mind maps, summaries and chat.** We do none of this. A transcript plus a model you already pay for gets you there — see [how to summarise a TikTok video free](/summarize-tiktok-video-free) — but that is one more step, not zero.
 
 ## Where we are better, and where we are only different
 
-**Recurring capacity beats a one-time grant, over time.** WayinVideo's free 400 minutes are granted once. Two transcripts a day is about 730 a year, indefinitely, and it never runs out. The right question is not which number is bigger but whether your need is a burst or a habit. This is the single most useful distinction in the category, and we broke it down in [free vs paid TikTok transcript tools](/free-vs-paid-tiktok-transcript-tools).
+**Recurring capacity beats a one-time grant, over time.** WayinVideo's free 400 minutes are granted once. Two transcripts a day with a free account is about 730 a year (one a day with no signup is about 365), indefinitely, and it never runs out. The right question is not which number is bigger but whether your need is a burst or a habit. This is the single most useful distinction in the category, and we broke it down in [free vs paid TikTok transcript tools](/free-vs-paid-tiktok-transcript-tools).
 
-**No account at all.** TranscribeTok's free tier needs no email, no password and no card. That is our narrowest and most durable advantage — several competitors now match or beat our free volume, but they all want a signup first.
+**No account at all.** TranscribeTok's free tier needs no email, no password and no card for one transcript a day; a free account makes it two. That is our narrowest and most durable advantage — several competitors now match or beat our free volume, but they all want a signup first.
 
 **Purchase terms.** WayinVideo sells auto-renewing subscriptions whose credits reset monthly with no rollover, and its FAQ states plainly that payments are nonrefundable. We sell one-time packs, credits never expire, and there is a 30-day money-back guarantee for accounts under 20 transcripts used. If a video turns out to have no spoken audio, no credit is charged. For occasional use, a pack you can walk away from is worth more than a discounted subscription.
 
@@ -119,7 +119,7 @@ Marketing pages and billing pages drift apart on fast-moving products, ours incl
 
 **Choose WayinVideo if** you are producing video or need a subtitle file. Clipping, reframing, burned-in animated subtitles, scheduling, multi-platform sources, speaker labels, an API — it does all of it and we do none of it. Accept the subscription, the monthly credit reset and the no-refund policy as the price of that.
 
-**Choose TranscribeTok if** the thing you want is the words. Two a day forever, readable with no account (a free account to copy or download TXT, DOC or PDF), no subscription, done in about ten seconds. If you need more than two on a given day, $9 buys 100 transcripts that never expire.
+**Choose TranscribeTok if** the thing you want is the words. One a day forever, readable with no account (a free account for two a day and to copy or download TXT, DOC or PDF), no subscription, done in about ten seconds. If you need more than two on a given day, $9 buys 100 transcripts that never expire.
 
 **Choose neither if** you need volume through code. Neither of us is the cheapest route for a few thousand videos — that is an API question, and we covered the real options and prices in the [TikTok transcript API guide](/tiktok-transcript-api), including the part where we admit we do not have one.
 
@@ -152,4 +152,4 @@ WayinVideo. Its pricing table lists TXT and SRT as its subtitle export formats o
 
 ---
 
-If what you need is the words out of a TikTok and nothing else, [TranscribeTok](https://transcribetok.com) does that in about ten seconds. Two free every day, no signup, no card.
+If what you need is the words out of a TikTok and nothing else, [TranscribeTok](https://transcribetok.com) does that in about ten seconds. One free a day with no signup, or two a day with a free account. No card.

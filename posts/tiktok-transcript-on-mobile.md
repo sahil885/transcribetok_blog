@@ -2,7 +2,7 @@
 title: "Get TikTok Video Text on iPhone & Android (Free, No App)"
 description: "Copy the words from any TikTok on your phone: share the link, paste it into Safari or Chrome, read the text in seconds. Where files save on iPhone and Android."
 date: "2026-07-16"
-updated: "2026-10-30"
+updated: "2026-12-08"
 author: "TranscribeTok Team"
 category: "How-To"
 readingTime: "6 min read"
@@ -25,7 +25,7 @@ howToSteps:
     text: "Long-press the input box, tap Paste, then tap Get Transcript. The text appears in a few seconds."
 faqItems:
   - question: "Do I need an app to get a TikTok transcript on my phone?"
-    answer: "No. The whole process runs in your mobile browser — Safari on iPhone, Chrome on Android. There is nothing to install and no account needed for two transcripts a day."
+    answer: "No. The whole process runs in your mobile browser — Safari on iPhone, Chrome on Android. There is nothing to install and no account needed for one transcript a day (two a day with a free account)."
   - question: "Where does the downloaded file go on iPhone?"
     answer: "Into the Files app, under Downloads by default. You can then move it to Notes, iCloud Drive, or share it into any other app."
   - question: "Where does it go on Android?"
@@ -53,7 +53,7 @@ You don't need to be. The whole thing works in a mobile browser, takes about fif
 **Step 5: Copy or download.** Tap Copy to put the whole text on your clipboard, or download it as TXT, DOC or PDF, with or without timestamps. Downloads land in the **Files** app under Downloads.
 
 <div class="cta-box">
-<strong>Try it on your phone:</strong> Copy any TikTok link, paste it in, and get the full text in seconds — two free every day, no account. <a href="https://transcribetok.com">→ Open TranscribeTok.com</a>
+<strong>Try it on your phone:</strong> Copy any TikTok link, paste it in, and get the full text in seconds — one free a day with no signup, or two a day with a free account. <a href="https://transcribetok.com">→ Open TranscribeTok.com</a>
 </div>
 
 ## On Android
@@ -82,7 +82,7 @@ A few small things cut the number of taps:
 
 ## If you're saving transcripts regularly
 
-The free tier covers two transcripts a day without an account, which suits most people who occasionally want the text from something they've watched.
+The free tier covers one transcript a day without an account, or two a day with a free account, which suits most people who occasionally want the text from something they've watched.
 
 If you're pulling transcripts more often — repurposing your own videos, or keeping notes on a niche — the practical annoyance isn't the daily limit, it's losing track of what you already transcribed. Paid plans save every transcript to your library, so a script you pulled three weeks ago is still there rather than something you re-do.
 

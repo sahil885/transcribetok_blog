@@ -2,7 +2,7 @@
 title: "TikTok Transcript with Copilot: The Free Workflow"
 description: "Microsoft Copilot can't open TikTok links or take video uploads. Here is how to get any TikTok into Copilot as text, and the prompts that make it useful."
 date: "2026-09-30"
-updated: "2026-10-30"
+updated: "2026-12-08"
 author: "TranscribeTok Team"
 category: "AI Tools"
 readingTime: "7 min read"
@@ -17,7 +17,7 @@ howToSteps:
   - name: "Copy the TikTok link"
     text: "Tap Share on the video, then Copy link. The video must be public."
   - name: "Get the transcript"
-    text: "Paste the link into transcribetok.com and click Get Transcript. Two a day are free with no signup."
+    text: "Paste the link into transcribetok.com and click Get Transcript. One a day is free with no signup, or two a day with a free account."
   - name: "Paste the text into Copilot or upload it as a .txt file"
     text: "Copilot accepts pasted text and TXT uploads of up to 50 MB, with up to 20 files per conversation."
   - name: "Give Copilot a specific instruction"
@@ -32,7 +32,7 @@ faqItems:
   - question: "What file types can I upload to Copilot?"
     answer: "Microsoft lists PDF, DOCX, XLSX and PPTX documents, PNG and JPEG images, and TXT, JSON, CSV and MD text files. Uploads are limited to 50 MB per file and 20 files per conversation. A TikTok transcript saved as a .txt file is well within those limits."
   - question: "Is it free to summarize a TikTok with Copilot?"
-    answer: "Yes. Microsoft Copilot has a free tier that accepts pasted text and file uploads, and TranscribeTok gives two free TikTok transcripts every day with no account. Occasional use costs nothing."
+    answer: "Yes. Microsoft Copilot has a free tier that accepts pasted text and file uploads, and TranscribeTok gives one free TikTok transcript a day with no account, or two a day with a free account. Occasional use costs nothing."
   - question: "Can Copilot translate a TikTok transcript?"
     answer: "Yes. Paste the transcript and tell Copilot which language you want the result in. Translation of text is far more reliable than trying to translate from audio, so getting the transcript first gives better results for non-English TikToks."
 ---
@@ -53,14 +53,14 @@ So the only way a TikTok's content reaches Copilot is as text.
 
 **Step 1: Copy the TikTok link.** **Share**, then **Copy link**. The video must be public; private and friends-only videos cannot be transcribed by any tool.
 
-**Step 2: Get the transcript.** Paste the link into [TranscribeTok](https://transcribetok.com) and click **Get Transcript**. It transcribes the audio track directly, so it works whether or not the creator switched on TikTok's captions. Two free every day, no account.
+**Step 2: Get the transcript.** Paste the link into [TranscribeTok](https://transcribetok.com) and click **Get Transcript**. It transcribes the audio track directly, so it works whether or not the creator switched on TikTok's captions. One free a day with no signup, or two a day with a free account.
 
 **Step 3: Give it to Copilot.** Paste the text into the chat. For several videos, save each transcript as a `.txt` file and upload them — Copilot takes up to 20 files per conversation, each up to 50 MB.
 
 **Step 4: Ask for something specific.** Say what the video is and what you want back, and in what format.
 
 <div class="cta-box">
-<strong>Get the text Copilot needs:</strong> paste any public TikTok link and get the full spoken transcript in seconds. Two free every day, no signup, no card. <a href="https://transcribetok.com">→ Get a free TikTok transcript at TranscribeTok.com</a>
+<strong>Get the text Copilot needs:</strong> paste any public TikTok link and get the full spoken transcript in seconds. One free a day with no signup, or two a day with a free account. No card. <a href="https://transcribetok.com">→ Get a free TikTok transcript at TranscribeTok.com</a>
 </div>
 
 ## What Copilot accepts, at a glance
@@ -136,7 +136,7 @@ Copilot's video summaries in Edge rely on the transcript YouTube already publish
 Microsoft lists PDF, DOCX, XLSX and PPTX documents, PNG and JPEG images, and TXT, JSON, CSV and MD text files. Uploads are limited to 50 MB per file and 20 files per conversation. A TikTok transcript saved as a .txt file is well within those limits.
 
 **Is it free to summarize a TikTok with Copilot?**
-Yes. Microsoft Copilot has a free tier that accepts pasted text and file uploads, and TranscribeTok gives two free TikTok transcripts every day with no account. Occasional use costs nothing.
+Yes. Microsoft Copilot has a free tier that accepts pasted text and file uploads, and TranscribeTok gives one free TikTok transcript a day with no account, or two a day with a free account. Occasional use costs nothing.
 
 **Can Copilot translate a TikTok transcript?**
 Yes. Paste the transcript and tell Copilot which language you want the result in. Translation of text is far more reliable than trying to translate from audio, so getting the transcript first gives better results for non-English TikToks.
@@ -145,4 +145,4 @@ Yes. Paste the transcript and tell Copilot which language you want the result in
 
 Copilot is built for text, and TikTok keeps its words in the audio. One step bridges the gap.
 
-**[Get a free TikTok transcript at TranscribeTok.com](https://transcribetok.com)** — two a day, no signup, no card.
+**[Get a free TikTok transcript at TranscribeTok.com](https://transcribetok.com)** — one a day with no signup, or two a day with a free account. No card.

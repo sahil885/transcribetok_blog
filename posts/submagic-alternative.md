@@ -2,7 +2,7 @@
 title: "Submagic Alternative for TikTok Transcripts (2026)"
 description: "Submagic adds captions to your own videos; it doesn't pull text from someone else's TikTok. An honest Submagic alternative for TikTok transcripts, with prices."
 date: "2026-10-17"
-updated: "2026-11-30"
+updated: "2026-12-08"
 author: "TranscribeTok Team"
 category: "Comparisons"
 readingTime: "7 min read"
@@ -21,10 +21,10 @@ howToSteps:
   - name: "Count your videos per month"
     text: "Submagic's Starter plan covers 15 videos a month. Transcript work at volume is cheaper on one-time credit packs."
   - name: "Try the free option first"
-    text: "Read two TikTok transcripts a day free on TranscribeTok with no signup, or start Submagic's no-card trial if you need the editor."
+    text: "Read one TikTok transcript a day free on TranscribeTok with no signup (two with a free account), or start Submagic's no-card trial if you need the editor."
 faqItems:
   - question: "Is Submagic's TikTok transcript generator free?"
-    answer: "Submagic's 'Free Online TikTok Transcript Generator' page has no input box of its own; when checked in October 2026 its buttons led to Submagic's sign-up page for a free trial. Submagic has no free plan, and its cheapest paid plan is Starter at $19 a month or $12 a month billed yearly. For a free TikTok transcript without an account, TranscribeTok shows two transcripts a day with no signup."
+    answer: "Submagic's 'Free Online TikTok Transcript Generator' page has no input box of its own; when checked in October 2026 its buttons led to Submagic's sign-up page for a free trial. Submagic has no free plan, and its cheapest paid plan is Starter at $19 a month or $12 a month billed yearly. For a free TikTok transcript without an account, TranscribeTok shows one transcript a day with no signup, or two a day with a free account."
   - question: "What is the best Submagic alternative for TikTok transcripts?"
     answer: "For pulling the spoken text out of a public TikTok, TranscribeTok is a better fit than Submagic: paste the link, read the transcript in seconds, and copy or download it as TXT, DOC or PDF with a free account. For adding animated captions to your own videos, Submagic remains the stronger tool and TranscribeTok does not compete."
   - question: "How much does Submagic cost in 2026?"
@@ -48,7 +48,7 @@ Submagic edits and captions videos you upload; TranscribeTok extracts the spoken
 | What it is | AI video editor for short-form captions, B-roll and zooms | TikTok link-to-text tool |
 | Input | Upload a video, or paste a YouTube link | Paste one public TikTok link at a time |
 | Output | Edited video with burned-in captions; SRT subtitle files | Plain transcript: copy, or download TXT, DOC or PDF, with or without timestamps |
-| Free option | No free plan; no-card free trial | 2 transcripts a day, resets daily. Reading needs no account; copying or downloading needs a free account |
+| Free option | No free plan; no-card free trial | 1/day, no signup; 2/day with free account; resets daily. Copying or downloading needs a free account |
 | Cheapest paid | Starter: $19/month or $12/month yearly, 15 videos, 2-minute max | $9 one-time for 100 transcripts, credits never expire |
 | Top tier | Business: $69/month or $41/month yearly, 100 videos, 30-minute max, 4K | $59 one-time for 4,000 transcripts |
 | Teams and API | 1, 3 or unlimited seats; API minutes on every plan | No teams, no API |
@@ -84,7 +84,7 @@ TranscribeTok does one thing. You paste a public TikTok link, it transcribes the
 It works whether or not the creator turned captions on, because it reads the audio rather than TikTok's caption track. It does not capture text typed onto the screen, and private or deleted videos are out of reach. [How to get a TikTok transcript](/how-to-get-a-tiktok-transcript) walks through the same steps with screenshots of where TikTok hides the link.
 
 <div class="cta-box">
-<strong>Need the words from a TikTok, not a captioned video?</strong> Read up to two TikTok transcripts a day free, no signup. Create a free account to copy or download as TXT, DOC or PDF. <a href="https://transcribetok.com">→ Get a TikTok transcript at TranscribeTok.com</a>
+<strong>Need the words from a TikTok, not a captioned video?</strong> Read one TikTok transcript a day free, no signup. Create a free account for two a day and to copy or download as TXT, DOC or PDF. <a href="https://transcribetok.com">→ Get a TikTok transcript at TranscribeTok.com</a>
 </div>
 
 ## Cost if you need many transcripts
@@ -113,7 +113,7 @@ If your research runs to whole profiles or hundreds of videos at once, neither t
 
 **Choose Submagic** if you make short-form videos and want them captioned, styled and exported, with SRT files and a team on one account. It is the better product for that, and TranscribeTok does not compete.
 
-**Choose TranscribeTok** if you want the words from a public TikTok, yours or anyone else's, as plain text. It costs nothing for two a day, $9 for 100 after that, and needs no editor, upload or subscription.
+**Choose TranscribeTok** if you want the words from a public TikTok, yours or anyone else's, as plain text. It costs nothing for one a day with no signup or two a day with a free account, $9 for 100 after that, and needs no editor, upload or subscription.
 
 ## Related guides
 
@@ -127,7 +127,7 @@ If your research runs to whole profiles or hundreds of videos at once, neither t
 ## Frequently asked questions
 
 **Is Submagic's TikTok transcript generator free?**
-Submagic's "Free Online TikTok Transcript Generator" page has no input box of its own; in October 2026 its buttons led to Submagic's sign-up page for a free trial. Submagic has no free plan, and its cheapest plan is $19 a month or $12 a month billed yearly. TranscribeTok shows two TikTok transcripts a day with no signup.
+Submagic's "Free Online TikTok Transcript Generator" page has no input box of its own; in October 2026 its buttons led to Submagic's sign-up page for a free trial. Submagic has no free plan, and its cheapest plan is $19 a month or $12 a month billed yearly. TranscribeTok shows one TikTok transcript a day with no signup, or two a day with a free account.
 
 **What is the best Submagic alternative for TikTok transcripts?**
 For pulling the spoken text out of a public TikTok, TranscribeTok: paste the link, read the transcript in seconds, and copy or download it as TXT, DOC or PDF with a free account. For captioning your own videos, Submagic remains the stronger tool.

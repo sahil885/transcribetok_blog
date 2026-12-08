@@ -63,7 +63,7 @@ Read these in the repo. They are the source of truth:
 - `TOPIC-QUEUE.md` — what's been written, what's next
 - `CHANNEL-ANALYSIS.md` — where traffic actually comes from and why
 
-**The product facts section of the playbook is non-negotiable.** TranscribeTok does ONE video at a time — no bulk, no batch, no "100+ videos". Free tier is 2 transcripts/day with no signup. Paid tiers are one-time credit packs that also save transcripts to a library (see 0c — the playbook's wording is known stale). If tempted to state a capability not listed there, either verify it by loading transcribetok.com or leave it out. **A previous version of this blog invented a bulk feature and needed 20 files rewritten.**
+**The product facts section of the playbook is non-negotiable.** TranscribeTok does ONE video at a time — no bulk, no batch, no "100+ videos". Free tier is 1 transcript/day with no signup, or 2/day with a free account (changed 8 Dec 2026). Paid tiers are one-time credit packs that also save transcripts to a library (see 0c — the playbook's wording is known stale). If tempted to state a capability not listed there, either verify it by loading transcribetok.com or leave it out. **A previous version of this blog invented a bulk feature and needed 20 files rewritten.**
 
 Also list `posts/` so you know exactly what exists.
 

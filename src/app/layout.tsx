@@ -111,7 +111,7 @@ export default function RootLayout({
           <div className="max-w-4xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-gray-500">
             <p>
               © {new Date().getFullYear()} TranscribeTok. Free TikTok transcript
-              tool — 2 transcripts a day, no signup.
+              tool — 1 transcript a day with no signup, 2 with a free account.
             </p>
             <div className="flex items-center gap-6">
               <a href="https://transcribetok.com" className="hover:text-gray-900 transition-colors">

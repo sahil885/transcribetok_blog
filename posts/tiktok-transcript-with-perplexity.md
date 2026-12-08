@@ -2,7 +2,7 @@
 title: "TikTok Transcript with Perplexity: Fact-Check Any TikTok"
 description: "Perplexity can't hear a TikTok from its link. Get the transcript, paste it in, and Perplexity checks every claim against cited sources. Free, step by step."
 date: "2026-10-09"
-updated: "2026-10-30"
+updated: "2026-12-08"
 author: "TranscribeTok Team"
 category: "AI Tools"
 readingTime: "7 min read"
@@ -17,7 +17,7 @@ howToSteps:
   - name: "Copy the TikTok link"
     text: "Tap Share on the video, then Copy link. The video must be public."
   - name: "Get the transcript"
-    text: "Paste the link into transcribetok.com and click Get Transcript. Two a day are free with no signup."
+    text: "Paste the link into transcribetok.com and click Get Transcript. One a day is free with no signup, or two a day with a free account."
   - name: "Copy the plain text"
     text: "Copy the transcript in one tap, with timestamps turned off unless you need them."
   - name: "Paste it into Perplexity with a fact-check instruction"
@@ -34,7 +34,7 @@ faqItems:
   - question: "Is Perplexity better than ChatGPT for TikTok transcripts?"
     answer: "For fact-checking, yes, because Perplexity searches the web and cites a source for each answer by default. For rewriting, summarising or turning a TikTok into a script, ChatGPT, Claude and Gemini work equally well. The input is the same in every case: the TikTok's transcript as text."
   - question: "Is it free to use TikTok transcripts in Perplexity?"
-    answer: "Yes. Perplexity's free plan accepts pasted text, and TranscribeTok gives two free TikTok transcripts every day with no account. Occasional fact-checking costs nothing at all."
+    answer: "Yes. Perplexity's free plan accepts pasted text, and TranscribeTok gives one free TikTok transcript a day with no account, or two a day with a free account. Occasional fact-checking costs nothing at all."
 ---
 
 Perplexity is a search engine that answers with citations. It cannot hear a TikTok. Paste a TikTok link into Perplexity and it has no access to what the creator said, only to whatever text sits around the video on the web.
@@ -53,7 +53,7 @@ The fix is to hand Perplexity the transcript.
 
 **Step 1: Copy the TikTok link.** Tap **Share**, then **Copy link**. The video has to be public; private and friends-only videos cannot be transcribed by any tool.
 
-**Step 2: Get the transcript.** Paste the link into [TranscribeTok](https://transcribetok.com) and click **Get Transcript**. It transcribes the audio itself, so it works even when the creator never turned on TikTok's captions. Two transcripts a day are free, with no account.
+**Step 2: Get the transcript.** Paste the link into [TranscribeTok](https://transcribetok.com) and click **Get Transcript**. It transcribes the audio itself, so it works even when the creator never turned on TikTok's captions. One transcript a day is free with no account, or two a day with a free account.
 
 **Step 3: Copy the plain text.** Copy it in one tap with timestamps turned off. Timestamps add noise unless you want Perplexity to point at a moment in the video.
 
@@ -62,7 +62,7 @@ The fix is to hand Perplexity the transcript.
 **Step 5: Open the citations.** Perplexity's value is that every answer links to its sources. Read them. A citation is a lead, not a verdict.
 
 <div class="cta-box">
-<strong>Get the words Perplexity needs:</strong> paste any public TikTok link and get the full spoken transcript in seconds. Copy it, or download it as TXT, DOC or PDF. Read two free every day with no signup; a free account lets you copy or download. <a href="https://transcribetok.com">→ Get a free TikTok transcript at TranscribeTok.com</a>
+<strong>Get the words Perplexity needs:</strong> paste any public TikTok link and get the full spoken transcript in seconds. Copy it, or download it as TXT, DOC or PDF. Read one free a day with no signup; a free account gives you two a day and lets you copy or download. <a href="https://transcribetok.com">→ Get a free TikTok transcript at TranscribeTok.com</a>
 </div>
 
 ## When uploading the video to Perplexity works instead
@@ -82,7 +82,7 @@ That route works well for your own TikToks, which you can save from the app. For
 |---|---|---|---|---|
 | Paste the TikTok link | Yes, but no audio | **No** | No | Free |
 | Upload the video file | Only if you can download it | Yes, with speaker labels | No | Counts toward weekly upload allowance |
-| Paste the transcript | Yes | Yes | No | Two free transcripts a day |
+| Paste the transcript | Yes | Yes | No | 1/day free, no signup; 2/day with free account |
 
 ## Perplexity prompts that work on TikTok transcripts
 
@@ -147,10 +147,10 @@ Get the TikTok's transcript, paste it into Perplexity and ask it to list every f
 For fact-checking, yes, because Perplexity searches the web and cites a source for each answer by default. For rewriting, summarising or turning a TikTok into a script, ChatGPT, Claude and Gemini work equally well. The input is the same in every case: the TikTok's transcript as text.
 
 **Is it free to use TikTok transcripts in Perplexity?**
-Yes. Perplexity's free plan accepts pasted text, and TranscribeTok gives two free TikTok transcripts every day with no account. Occasional fact-checking costs nothing at all.
+Yes. Perplexity's free plan accepts pasted text, and TranscribeTok gives one free TikTok transcript a day with no account, or two a day with a free account. Occasional fact-checking costs nothing at all.
 
 ## Check what TikTok says, not what it shows
 
 Perplexity is built to check claims against sources. TikTok keeps its claims in the audio. One step connects them.
 
-**[Get a free TikTok transcript at TranscribeTok.com](https://transcribetok.com)** — two a day, no signup, no card.
+**[Get a free TikTok transcript at TranscribeTok.com](https://transcribetok.com)** — one a day with no signup, or two a day with a free account. No card.

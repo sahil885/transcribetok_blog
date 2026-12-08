@@ -2,7 +2,7 @@
 title: "VexaScribe Review: Pricing, Free Trial and Limits (2026)"
 description: "VexaScribe plans cost $2 to $20 a month for 200 to 6,000 minutes, the free trial is 30 minutes once, and files round up to whole minutes. Our tested review."
 date: "2026-09-21"
-updated: "2026-12-02"
+updated: "2026-12-08"
 author: "TranscribeTok Team"
 category: "Comparisons"
 readingTime: "8 min read"
@@ -21,7 +21,7 @@ howToSteps:
   - name: "Decide between minutes that expire and credits that do not"
     text: "VexaScribe sells monthly minute allowances that reset when the subscription renews. TranscribeTok sells one-time credit packs that never expire."
   - name: "Compare the free tiers by shape, not size"
-    text: "VexaScribe gives 30 minutes once. TranscribeTok gives two transcripts every day, forever, with no account. Over a year those are very different offers."
+    text: "VexaScribe gives 30 minutes once. TranscribeTok gives one transcript every day with no account, or two with a free account, forever. Over a year those are very different offers."
   - name: "Try both on the same video before paying"
     text: "Neither tool requires a card to start, so run one real video through each and compare the transcript quality on your own audio."
 faqItems:
@@ -30,7 +30,7 @@ faqItems:
   - question: "How much does VexaScribe cost?"
     answer: "VexaScribe is a monthly subscription with four tiers: Starter at $2 a month for 200 minutes, Basic at $5 for 1,000 minutes, Pro at $10 for 2,500 minutes and Studio at $20 for 6,000 minutes. Minutes are rounded up to the next whole minute and reset each time the subscription renews. A free trial gives 30 minutes with no credit card required."
   - question: "Is VexaScribe better than TranscribeTok?"
-    answer: "For most transcription work, yes. VexaScribe supports more languages, labels speakers, exports more formats, accepts file uploads, transcribes live meetings and processes up to 50 files at once. TranscribeTok does none of that. TranscribeTok is better only for the narrow case of pulling text out of public TikTok links quickly and occasionally, where its two-free-per-day allowance with no signup costs nothing at all."
+    answer: "For most transcription work, yes. VexaScribe supports more languages, labels speakers, exports more formats, accepts file uploads, transcribes live meetings and processes up to 50 files at once. TranscribeTok does none of that. TranscribeTok is better only for the narrow case of pulling text out of public TikTok links quickly and occasionally, where its free allowance (one a day with no signup, two with a free account) costs nothing at all."
   - question: "Does VexaScribe work with TikTok videos?"
     answer: "Yes. VexaScribe accepts a pasted YouTube, TikTok, Instagram or direct media link in addition to file uploads, so a public TikTok URL will transcribe. It charges the video's duration against your monthly minute allowance the same way an uploaded file does."
   - question: "Do VexaScribe minutes roll over?"
@@ -77,14 +77,14 @@ Every plan includes the full feature set — speaker labels, 99 languages, expor
 
 Two places, and only two. Everywhere else VexaScribe wins.
 
-**The free tier has a different shape.** VexaScribe's free trial is 30 minutes, granted once. TranscribeTok's free tier is two transcripts every day, resetting daily, forever, with no account and no card. On a typical 30–90 second TikTok, two a day is roughly 730 transcripts a year against VexaScribe's 30 one-time minutes. If your actual need is "a couple of TikToks most days," the free tier covers it permanently and you never pay anyone.
+**The free tier has a different shape.** VexaScribe's free trial is 30 minutes, granted once. TranscribeTok's free tier is one transcript every day with no account and no card, or two with a free account, resetting daily, forever. On a typical 30–90 second TikTok, two a day with a free account is roughly 730 transcripts a year (one a day with no signup is about 365) against VexaScribe's 30 one-time minutes. If your actual need is "a couple of TikToks most days," the free tier covers it permanently and you never pay anyone.
 
 This is the pattern across the whole category, and it is worth internalising before you compare any two tools on price: most free tiers are lifetime grants, a few reset. We laid the full set out in [free vs paid TikTok transcript tools](/free-vs-paid-tiktok-transcript-tools).
 
 **Credits do not expire.** TranscribeTok's paid tiers are one-time credit packs, not a subscription — $9 for 100 transcripts, $16 for 500, $34 for 1,500, $59 for 4,000. Credits never expire, there is a 30-day money-back guarantee while you have used fewer than 20 transcripts, and no credit is charged when a video turns out to have no spoken audio. If your TikTok transcription is bursty — a research project, a content audit, then nothing for four months — a pack you bought once beats a subscription you forget to cancel.
 
 <div class="cta-box">
-<strong>Just need the text from a TikTok?</strong> Paste the link, get the full spoken transcript in seconds. Two free every day, resets daily, no signup and no card. <a href="https://transcribetok.com">→ Get a free TikTok transcript at TranscribeTok.com</a>
+<strong>Just need the text from a TikTok?</strong> Paste the link, get the full spoken transcript in seconds. One free a day with no signup, or two a day with a free account. Resets daily, no card. <a href="https://transcribetok.com">→ Get a free TikTok transcript at TranscribeTok.com</a>
 </div>
 
 ## Side by side
@@ -102,7 +102,7 @@ This is the pattern across the whole category, and it is worth internalising bef
 | **AI summaries** | Yes, six types | No |
 | **Translation** | 133 languages, built in | No |
 | **Meeting transcription** | Yes, Zoom / Meet / Teams | No |
-| **Free tier** | 30 minutes, one time | 2 per day, forever, no account |
+| **Free tier** | 30 minutes, one time | 1/day, no signup; 2/day with free account; forever |
 | **Signup to start** | Required | Not required |
 | **Paid model** | Subscription, $2–$20/month | One-time packs, $9–$59 |
 | **Unused allowance** | Expires monthly | Credits never expire |
@@ -148,7 +148,7 @@ VexaScribe is an AI transcription service that converts uploaded audio and video
 VexaScribe is a monthly subscription with four tiers: Starter at $2 a month for 200 minutes, Basic at $5 for 1,000 minutes, Pro at $10 for 2,500 minutes and Studio at $20 for 6,000 minutes. Minutes are rounded up to the next whole minute and reset each time the subscription renews. A free trial gives 30 minutes with no credit card required.
 
 **Is VexaScribe better than TranscribeTok?**
-For most transcription work, yes. VexaScribe supports more languages, labels speakers, exports more formats, accepts file uploads, transcribes live meetings and processes up to 50 files at once. TranscribeTok does none of that. TranscribeTok is better only for the narrow case of pulling text out of public TikTok links quickly and occasionally, where its two-free-per-day allowance with no signup costs nothing at all.
+For most transcription work, yes. VexaScribe supports more languages, labels speakers, exports more formats, accepts file uploads, transcribes live meetings and processes up to 50 files at once. TranscribeTok does none of that. TranscribeTok is better only for the narrow case of pulling text out of public TikTok links quickly and occasionally, where its free allowance (one a day with no signup, two with a free account) costs nothing at all.
 
 **Does VexaScribe work with TikTok videos?**
 Yes. VexaScribe accepts a pasted YouTube, TikTok, Instagram or direct media link in addition to file uploads, so a public TikTok URL will transcribe. It charges the video's duration against your monthly minute allowance the same way an uploaded file does.
@@ -160,4 +160,4 @@ No. VexaScribe's pricing page states that minutes reset monthly when the subscri
 
 TranscribeTok does one thing: turns a public TikTok link into clean text. No account, no subscription, no minutes to spend. If that is the whole job, it is free and it stays free.
 
-**[Get a free TikTok transcript at TranscribeTok.com](https://transcribetok.com)** — two a day, no signup, no card.
+**[Get a free TikTok transcript at TranscribeTok.com](https://transcribetok.com)** — one a day with no signup, or two a day with a free account. No card.

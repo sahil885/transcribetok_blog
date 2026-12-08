@@ -2,7 +2,7 @@
 title: "Learn a Language With TikTok: Mine Sentences From Transcripts"
 description: "Learn a language with TikTok by mining sentences from transcripts of native-speaker videos into Anki. The workflow, the free limit and what 100 videos cost."
 date: "2026-11-09"
-updated: "2026-12-07"
+updated: "2026-12-08"
 author: "TranscribeTok Team"
 category: "Use Cases"
 readingTime: "8 min read"
@@ -33,7 +33,7 @@ faqItems:
   - question: "Does TranscribeTok translate TikTok transcripts?"
     answer: "No. TranscribeTok returns the transcript in the original language of the video, which is what a language learner wants for reading along. To translate a line or a whole transcript, paste it into a translator or an AI assistant afterwards."
   - question: "How many free TikTok transcripts can a language learner get?"
-    answer: "TranscribeTok gives two free transcripts a day, which is up to about 60 a month. Reading them needs no account; copying the text into a flashcard app or downloading TXT, DOC or PDF needs a free account. A one-time $9 pack adds 100 more and saves every transcript to a library."
+    answer: "TranscribeTok gives one free transcript a day with no signup, or two a day with a free account, which is up to about 60 a month. Reading them needs no account; copying the text into a flashcard app or downloading TXT, DOC or PDF needs a free account. A one-time $9 pack adds 100 more and saves every transcript to a library."
   - question: "What is sentence mining?"
     answer: "Sentence mining is collecting real sentences from content you are watching or reading and adding them to a spaced-repetition flashcard app such as Anki. The common rule is to mine only sentences where you understand everything except one new word or grammar point, so each card teaches one thing in context."
 ---
@@ -65,12 +65,12 @@ TikTok does not give you that text. Its auto-captions play on screen but cannot 
 **Each step is one video at a time.** TranscribeTok has no bulk import, so a 20-video study session is 20 pastes. That suits the way most learners study, one video per sitting, but it is worth knowing up front.
 
 <div class="cta-box">
-<strong>Turn one TikTok into a reading passage.</strong> Read up to two TikTok transcripts a day free, no signup. Create a free account to copy or download as TXT, DOC or PDF. <a href="https://transcribetok.com">→ Get a TikTok transcript at TranscribeTok.com</a>
+<strong>Turn one TikTok into a reading passage.</strong> Read one TikTok transcript a day free, no signup. Create a free account for two a day and to copy or download as TXT, DOC or PDF. <a href="https://transcribetok.com">→ Get a TikTok transcript at TranscribeTok.com</a>
 </div>
 
 ## What it costs to study from TikTok transcripts
 
-**Two transcripts a day is free, which is enough for most learners; a $9 pack covers 100 more for intensive weeks.** If you mine 5–10 sentences a day, one or two videos is usually plenty, and the free tier resets every day.
+**One transcript a day is free with no signup, or two a day with a free account, which is enough for most learners; a $9 pack covers 100 more for intensive weeks.** If you mine 5–10 sentences a day, one or two videos is usually plenty, and the free tier resets every day.
 
 | Method | Cost | What you get | Best for |
 |---|---|---|---|
@@ -78,7 +78,7 @@ TikTok does not give you that text. Its auto-captions play on screen but cannot 
 | Dictation by ear | Free, 20–40 minutes a video | Your own transcript, with mistakes you can't see | Advanced learners training listening |
 | Language Reactor | Browser extension | Dual subtitles and a word-saving workflow on Netflix and YouTube; its help pages don't list TikTok | Learners who study from series and YouTube |
 | LingQ importer | LingQ account | LingQ's blog describes importing a TikTok as a lesson with its browser extension | Learners already paying for LingQ |
-| TranscribeTok free | Free, 2 transcripts a day (about 60 a month) | Full transcript in the original language; reading needs no account, copying needs a free account | Daily study, one or two videos a day |
+| TranscribeTok free | Free: 1/day, no signup; 2/day with free account (about 60 a month) | Full transcript in the original language; reading needs no account, copying needs a free account | Daily study, one or two videos a day |
 | TranscribeTok credit pack | $9 one-time for 100; $16 for 500; credits never expire | Same transcripts, plus a library that saves every one | Intensive weeks, teachers, exam prep |
 
 **The verdict:** a learner studying one or two videos a day should stay on the free tier. Buy a $9 pack when you want to binge a creator's last 30 videos before a trip or an exam, or when you want every transcript saved in a library you can come back to. Because credits never expire, a pack bought in January still works in July.
@@ -136,7 +136,7 @@ Paste the video's link into a transcript tool such as TranscribeTok, which trans
 No. TranscribeTok returns the transcript in the original language of the video, which is what a language learner wants for reading along. To translate a line or a whole transcript, paste it into a translator or an AI assistant afterwards.
 
 **How many free TikTok transcripts can a language learner get?**
-TranscribeTok gives two free transcripts a day, which is up to about 60 a month. Reading them needs no account; copying the text into a flashcard app or downloading TXT, DOC or PDF needs a free account. A one-time $9 pack adds 100 more and saves every transcript to a library.
+TranscribeTok gives one free transcript a day with no signup, or two a day with a free account, which is up to about 60 a month. Reading them needs no account; copying the text into a flashcard app or downloading TXT, DOC or PDF needs a free account. A one-time $9 pack adds 100 more and saves every transcript to a library.
 
 **What is sentence mining?**
 Sentence mining is collecting real sentences from content you are watching or reading and adding them to a spaced-repetition flashcard app such as Anki. The common rule is to mine only sentences where you understand everything except one new word or grammar point, so each card teaches one thing in context.
@@ -145,4 +145,4 @@ Sentence mining is collecting real sentences from content you are watching or re
 
 Pick a TikTok in your target language that you follow about 80% of. Get the transcript, read along twice, and mine three sentences. That is a better study session than an hour of scrolling.
 
-**[Get a TikTok transcript at TranscribeTok.com](https://transcribetok.com)** — read two a day free with no signup; a free account lets you copy or download; $9 covers 100 more, with a library included.
+**[Get a TikTok transcript at TranscribeTok.com](https://transcribetok.com)** — read one a day free with no signup; a free account gives you two a day and lets you copy or download; $9 covers 100 more, with a library included.

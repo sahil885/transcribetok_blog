@@ -2,7 +2,7 @@
 title: "How to Get a TikTok Transcript: Free, Any Public Video"
 description: "Get the transcript of any public TikTok free: paste the link, read the text in seconds, then copy or download TXT, DOC or PDF. Plus accuracy limits and formats."
 date: "2026-07-20"
-updated: "2026-12-07"
+updated: "2026-12-08"
 author: "TranscribeTok Team"
 category: "How-To"
 readingTime: "9 min read"
@@ -18,7 +18,7 @@ howToSteps:
   - name: "Copy the TikTok video link"
     text: "Open the video, tap the Share arrow and choose Copy link. On desktop, copy the URL from the address bar."
   - name: "Open TranscribeTok"
-    text: "Go to transcribetok.com in any browser. Nothing to install, and reading two transcripts a day needs no account."
+    text: "Go to transcribetok.com in any browser. Nothing to install, and reading one transcript a day needs no account; a free account gives you two a day."
   - name: "Paste the link and click Get Transcript"
     text: "The full spoken text appears within a few seconds for a typical short video."
   - name: "Review the names and slang"
@@ -27,18 +27,18 @@ howToSteps:
     text: "With a free account, copy the text in one tap or download it as TXT, DOC or PDF, with or without timestamps."
 faqItems:
   - question: "How do I get the text from a TikTok video?"
-    answer: "Copy the video's link from TikTok's Share menu, paste it into a transcript tool such as TranscribeTok, and the spoken text appears in a few seconds. Reading up to two transcripts a day is free with no account; copying or downloading the text needs a free account. TikTok itself has no copy or export option for a video's spoken words."
+    answer: "Copy the video's link from TikTok's Share menu, paste it into a transcript tool such as TranscribeTok, and the spoken text appears in a few seconds. Reading one transcript a day is free with no account; a free account gives you two a day and lets you copy or download the text. TikTok itself has no copy or export option for a video's spoken words."
   - question: "Does TikTok have a built-in transcript feature?"
     answer: "No. TikTok shows auto-captions on screen while a video plays, but there is no way to select, copy, export or download that text anywhere in the app or on the web. Getting the words as text requires a transcription tool that works from the video's audio."
   - question: "Do I need an account to get a TikTok transcript?"
-    answer: "Not to read one. TranscribeTok shows up to two transcripts a day with no account. Copying or downloading a transcript as TXT, DOC or PDF needs a free account, which does not raise the two-a-day limit; one-time credit packs from $9 for 100 add more transcripts and a saved library."
+    answer: "Not to read one. TranscribeTok shows one transcript a day with no account. A free account raises that to two a day and is needed to copy or download a transcript as TXT, DOC or PDF; one-time credit packs from $9 for 100 add more transcripts and a saved library."
   - question: "Can I get a transcript from a private TikTok?"
     answer: "No. Only public videos can be transcribed. Private accounts, friends-only posts and deleted videos are not accessible to any transcript tool."
   - question: "Does a TikTok transcript include the text written on screen?"
     answer: "No. A TikTok transcript captures the spoken audio only. Text overlays typed onto the video are rendered graphics, not text data, so a video whose message is entirely on-screen text returns an empty or near-empty transcript."
 ---
 
-**The short answer:** copy the TikTok's link, paste it into a transcript tool such as [TranscribeTok](https://transcribetok.com), and the spoken text appears in a few seconds. Reading two transcripts a day is free with no account; copying or downloading the text needs a free account. TikTok itself has no way to copy or export what was said.
+**The short answer:** copy the TikTok's link, paste it into a transcript tool such as [TranscribeTok](https://transcribetok.com), and the spoken text appears in a few seconds. Reading one transcript a day is free with no account; a free account gives you two a day and lets you copy or download the text. TikTok itself has no way to copy or export what was said.
 
 This is the complete guide: the fast method, what a transcript does and does not capture, which download format to pick, the alternatives, and where accuracy breaks down.
 
@@ -48,7 +48,7 @@ This is the complete guide: the fast method, what a transcript does and does not
 
 **Step 1: Copy the link.** In the TikTok app, tap the **Share** arrow on the right of the video, then **Copy link**. On desktop, copy the URL from the address bar. Both the long `tiktok.com/@user/video/...` form and the short `vm.tiktok.com/...` share link work.
 
-**Step 2: Open [TranscribeTok](https://transcribetok.com).** It runs in the browser: no app, no extension, no install. Reading two transcripts a day needs no account.
+**Step 2: Open [TranscribeTok](https://transcribetok.com).** It runs in the browser: no app, no extension, no install. Reading one transcript a day needs no account; a free account gives you two.
 
 **Step 3: Paste and click Get Transcript.** A typical short clip comes back in a few seconds. You only need the link; the video is never downloaded to your device.
 
@@ -57,7 +57,7 @@ This is the complete guide: the fast method, what a transcript does and does not
 It works on any public video, whether or not the creator ever turned captions on, because TranscribeTok transcribes the audio track rather than reading TikTok's caption data. On a phone the steps are identical; [the iPhone and Android walkthrough](/tiktok-transcript-on-mobile) covers where files save.
 
 <div class="cta-box">
-<strong>Get your first transcript free.</strong> Read up to two TikTok transcripts a day free, no signup. Create a free account to copy or download as TXT, DOC or PDF. <a href="https://transcribetok.com">→ Get a TikTok transcript at TranscribeTok.com</a>
+<strong>Get your first transcript free.</strong> Read one TikTok transcript a day free, no signup. Create a free account for two a day and to copy or download as TXT, DOC or PDF. <a href="https://transcribetok.com">→ Get a TikTok transcript at TranscribeTok.com</a>
 </div>
 
 ## Why TikTok's own captions don't solve it
@@ -103,7 +103,7 @@ If a transcript comes back mostly empty, the video almost certainly has little o
 
 | Method | Time per video | Cost | Gives you text you can keep |
 |---|---|---|---|
-| Transcript tool from the link | Seconds | 2 free a day; $9 for 100 | Yes |
+| Transcript tool from the link | Seconds | 1 free a day, 2 with a free account; $9 for 100 | Yes |
 | TikTok's on-screen captions | Instant | Free | No |
 | OpenAI Whisper on your own computer | Minutes, after 10–30 min setup | Free | Yes |
 | Paid human transcription | Hours to days | Per minute | Yes |
@@ -126,7 +126,7 @@ Accuracy also shifts by language. The [TikTok transcript by language hub](/tikto
 
 ## Getting transcripts of many videos
 
-**TranscribeTok handles one video at a time; there is no bulk or batch import.** Two a day are free. One-time credit packs cost $9 for 100, $16 for 500, $34 for 1,500 or $59 for 4,000; credits never expire and every pack saves your transcripts to a library, so a script you pulled last month is still there.
+**TranscribeTok handles one video at a time; there is no bulk or batch import.** One a day is free with no signup, or two a day with a free account. One-time credit packs cost $9 for 100, $16 for 500, $34 for 1,500 or $59 for 4,000; credits never expire and every pack saves your transcripts to a library, so a script you pulled last month is still there.
 
 That suits one person working through 10 to 100 videos, such as a [TikTok content audit](/tiktok-content-audit) or a [hooks swipe file](/tiktok-hooks-swipe-file). If you need a whole profile in one pass, use a bulk tool: TokScript, GetTranscribe and the Apify TikTok transcript actors are built for it, and [the best TikTok transcript tools roundup](/best-tiktok-transcript-tools-2026) compares them.
 
@@ -150,13 +150,13 @@ That suits one person working through 10 to 100 videos, such as a [TikTok conten
 ## Frequently asked questions
 
 **How do I get the text from a TikTok video?**
-Copy the video's link from TikTok's Share menu, paste it into a transcript tool such as TranscribeTok, and the spoken text appears in a few seconds. Reading up to two transcripts a day is free with no account; copying or downloading the text needs a free account. TikTok itself has no copy or export option for a video's spoken words.
+Copy the video's link from TikTok's Share menu, paste it into a transcript tool such as TranscribeTok, and the spoken text appears in a few seconds. Reading one transcript a day is free with no account; a free account gives you two a day and lets you copy or download the text. TikTok itself has no copy or export option for a video's spoken words.
 
 **Does TikTok have a built-in transcript feature?**
 No. TikTok shows auto-captions on screen while a video plays, but there is no way to select, copy, export or download that text anywhere in the app or on the web. Getting the words as text requires a transcription tool that works from the video's audio.
 
 **Do I need an account to get a TikTok transcript?**
-Not to read one. TranscribeTok shows up to two transcripts a day with no account. Copying or downloading a transcript as TXT, DOC or PDF needs a free account, which does not raise the two-a-day limit; one-time credit packs from $9 for 100 add more transcripts and a saved library.
+Not to read one. TranscribeTok shows one transcript a day with no account. A free account raises that to two a day and is needed to copy or download a transcript as TXT, DOC or PDF; one-time credit packs from $9 for 100 add more transcripts and a saved library.
 
 **Can I get a transcript from a private TikTok?**
 No. Only public videos can be transcribed. Private accounts, friends-only posts and deleted videos are not accessible to any transcript tool.
@@ -168,4 +168,4 @@ No. A TikTok transcript captures the spoken audio only. Text overlays typed onto
 
 TikTok never built an export button. A transcript closes that gap in about ten seconds.
 
-**[Get a TikTok transcript at TranscribeTok.com](https://transcribetok.com)** — read two a day free with no signup; a free account lets you copy or download as TXT, DOC or PDF.
+**[Get a TikTok transcript at TranscribeTok.com](https://transcribetok.com)** — read one a day free with no signup; a free account gives you two a day and lets you copy or download as TXT, DOC or PDF.

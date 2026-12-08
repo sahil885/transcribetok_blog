@@ -2,7 +2,7 @@
 title: "TikTok Subtitle Generator: Add Subtitles to Your Video"
 description: "TikTok has two built-in subtitle systems and neither exports a file. Here's how each one works, when to use an external generator, and how to get a usable SRT."
 date: "2026-08-31"
-updated: "2026-10-30"
+updated: "2026-12-08"
 author: "TranscribeTok Team"
 category: "How-To"
 readingTime: "7 min read"
@@ -61,7 +61,7 @@ TikTok documents these separately in its help centre, and the difference matters
 Practical rule: **use creator captions when the look matters, auto-generated captions when accessibility matters.** Both are transcription, so both need the same manual pass over names, numbers and brand terms.
 
 <div class="cta-box">
-<strong>Need the actual text, not just captions on screen?</strong> Paste any public TikTok link and get the full spoken transcript in seconds — copy it in one tap or download it as TXT, DOC or PDF. Read two free every day with no signup; a free account lets you copy or download. <a href="https://transcribetok.com">→ Get a free TikTok transcript at TranscribeTok.com</a>
+<strong>Need the actual text, not just captions on screen?</strong> Paste any public TikTok link and get the full spoken transcript in seconds — copy it in one tap or download it as TXT, DOC or PDF. Read one free a day with no signup; a free account gives you two a day and lets you copy or download. <a href="https://transcribetok.com">→ Get a free TikTok transcript at TranscribeTok.com</a>
 </div>
 
 ## What TikTok will not do
@@ -93,7 +93,7 @@ The route that works for any public TikTok, including videos you did not post:
 4. Correct names, numbers and brand terms. Do this once, in the file, before it reaches an editor.
 5. Load the SRT into your editor and burn it in, or upload it to a platform that accepts subtitle files.
 
-TranscribeTok does not make subtitle files. It covers steps 1 and 2: paste a public TikTok link and get the spoken transcript in about ten seconds, then copy it in one tap or download it as TXT, DOC or PDF, with or without timestamps. That is the right output for correcting, translating or reusing the words, but a timestamped TXT is not an SRT and an editor will not read it as one. For step 3, use a tool that exports subtitle files: VexaScribe exports SRT, VTT and JSON, with a one-time 30-minute free trial and no card; WayinVideo exports SRT and VTT on credits, with signup; TokScribe exports TXT, SRT, VTT and JSON and is free at the time of writing. TranscribeTok gives you two transcripts a day free with no account. It transcribes one video at a time, works from the audio so captions are not required, and cannot read typed on-screen text overlays, which are rendered graphics rather than data.
+TranscribeTok does not make subtitle files. It covers steps 1 and 2: paste a public TikTok link and get the spoken transcript in about ten seconds, then copy it in one tap or download it as TXT, DOC or PDF, with or without timestamps. That is the right output for correcting, translating or reusing the words, but a timestamped TXT is not an SRT and an editor will not read it as one. For step 3, use a tool that exports subtitle files: VexaScribe exports SRT, VTT and JSON, with a one-time 30-minute free trial and no card; WayinVideo exports SRT and VTT on credits, with signup; TokScribe exports TXT, SRT, VTT and JSON and is free at the time of writing. TranscribeTok gives you one transcript a day free with no account, or two a day with a free account. It transcribes one video at a time, works from the audio so captions are not required, and cannot read typed on-screen text overlays, which are rendered graphics rather than data.
 
 ## Format notes that save an hour
 
@@ -137,4 +137,4 @@ Usually not. A caption generator normally writes the post text and hashtags that
 
 ---
 
-Need the transcript itself — to correct, translate or reuse? [TranscribeTok](https://transcribetok.com) takes a public TikTok link and returns the spoken text in about ten seconds, as TXT, DOC or PDF. It does not make subtitle files. Two free every day, no signup, no card.
+Need the transcript itself — to correct, translate or reuse? [TranscribeTok](https://transcribetok.com) takes a public TikTok link and returns the spoken text in about ten seconds, as TXT, DOC or PDF. It does not make subtitle files. One free a day with no signup, or two a day with a free account. No card.

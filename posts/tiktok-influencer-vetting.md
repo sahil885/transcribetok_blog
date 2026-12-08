@@ -2,7 +2,7 @@
 title: "TikTok Influencer Vetting: Check What Creators Actually Say"
 description: "Vet TikTok influencers on what they say, not just stats: transcribe a creator's last 20 videos and search for disclosures, claims and competitors. $9 per 100."
 date: "2026-11-02"
-updated: "2026-11-16"
+updated: "2026-12-08"
 author: "TranscribeTok Team"
 category: "Use Cases"
 readingTime: "8 min read"
@@ -32,7 +32,7 @@ faqItems:
   - question: "How do you check if a TikTok creator discloses sponsorships?"
     answer: "Check two things on each past sponsored video: whether TikTok's Paid partnership or Commercial content label is shown, and whether the creator says the relationship out loud. The FTC says a video disclosure should be in the video itself, not just the description, and that viewers are more likely to notice disclosures made in both audio and video. A transcript shows the spoken part in seconds."
   - question: "How much does it cost to transcribe TikTok videos for influencer vetting?"
-    answer: "On TranscribeTok, 100 TikTok transcripts cost $9 as a one-time credit pack, which covers 20 videos each for five creators. 500 transcripts cost $16. Credits never expire, every pack saves transcripts to a library, and the free tier allows two transcripts a day for spot checks."
+    answer: "On TranscribeTok, 100 TikTok transcripts cost $9 as a one-time credit pack, which covers 20 videos each for five creators. 500 transcripts cost $16. Credits never expire, every pack saves transcripts to a library, and the free tier allows one transcript a day with no signup, or two a day with a free account, for spot checks."
   - question: "Can I transcribe a creator's whole TikTok profile at once?"
     answer: "Not with TranscribeTok, which processes one public video link at a time and has no bulk import. Tools such as TokScript and Transcript.you accept batches of up to 50 links on paid plans, and Apify's TikTok transcript actors take lists of URLs, which suits agencies vetting dozens of creators a month."
 ---
@@ -62,7 +62,7 @@ Every one of those checks depends on what was spoken. TikTok shows captions duri
 On any credit pack, each transcript is also saved to your TranscribeTok library, so when the same creator comes up for another client next quarter, their earlier scripts are already filed.
 
 <div class="cta-box">
-<strong>Vet your first creator today.</strong> Read up to two TikTok transcripts a day free, no signup. Create a free account to copy or download as TXT, DOC or PDF. Vetting five creators at 20 videos each is 100 transcripts: $9, one-time. <a href="https://transcribetok.com">→ Get a TikTok transcript at TranscribeTok.com</a>
+<strong>Vet your first creator today.</strong> Read one TikTok transcript a day free, no signup. Create a free account for two a day and to copy or download as TXT, DOC or PDF. Vetting five creators at 20 videos each is 100 transcripts: $9, one-time. <a href="https://transcribetok.com">→ Get a TikTok transcript at TranscribeTok.com</a>
 </div>
 
 ## What to search for in a creator's transcripts
@@ -86,7 +86,7 @@ To judge delivery as well as risk, read each creator's opening lines the way our
 | Method | Cost to review 100 videos | How videos go in | Best for |
 |---|---|---|---|
 | **Watch every video** | Free, most of a working day | Manually | Vetting one or two creators |
-| **TranscribeTok free tier** | Free, but 2 a day means 50 days | One link at a time | Spot-checking a single creator |
+| **TranscribeTok free tier** | Free, but 2 a day with a free account means 50 days | One link at a time | Spot-checking a single creator |
 | **TranscribeTok credit pack** | $9 one-time for 100, $16 for 500; credits never expire; library included | One link at a time | Agencies and brand teams vetting a few creators per campaign |
 | **TokScript** | Free 5 a day; $10 a month or $39 a year | Bulk import of up to 50 links, plus public collections and playlists | Teams vetting many creators every week |
 | **Transcript.you** | Free 1 TikTok a day; Creator plan $9.99 a month | Batches of up to 50 links on paid plans | Teams that also need SRT subtitles or translation |
@@ -137,7 +137,7 @@ Agency checklists commonly review a creator's last 15 to 30 videos for content a
 Check two things on each past sponsored video: whether TikTok's Paid partnership or Commercial content label is shown, and whether the creator says the relationship out loud. The FTC says a video disclosure should be in the video itself, not just the description, and that viewers are more likely to notice disclosures made in both audio and video. A transcript shows the spoken part in seconds.
 
 **How much does it cost to transcribe TikTok videos for influencer vetting?**
-On TranscribeTok, 100 TikTok transcripts cost $9 as a one-time credit pack, which covers 20 videos each for five creators. 500 transcripts cost $16. Credits never expire, every pack saves transcripts to a library, and the free tier allows two transcripts a day for spot checks.
+On TranscribeTok, 100 TikTok transcripts cost $9 as a one-time credit pack, which covers 20 videos each for five creators. 500 transcripts cost $16. Credits never expire, every pack saves transcripts to a library, and the free tier allows one transcript a day with no signup, or two a day with a free account, for spot checks.
 
 **Can I transcribe a creator's whole TikTok profile at once?**
 Not with TranscribeTok, which processes one public video link at a time and has no bulk import. Tools such as TokScript and Transcript.you accept batches of up to 50 links on paid plans, and Apify's TikTok transcript actors take lists of URLs, which suits agencies vetting dozens of creators a month.
@@ -146,4 +146,4 @@ Not with TranscribeTok, which processes one public video link at a time and has 
 
 Stats tell you whether the audience is real. Transcripts tell you what the creator will say to it about your client.
 
-**[Get a TikTok transcript at TranscribeTok.com](https://transcribetok.com)**: read two a day free with no signup; a free account lets you copy or download; $9 covers 100 videos.
+**[Get a TikTok transcript at TranscribeTok.com](https://transcribetok.com)**: read one a day free with no signup; a free account gives you two a day and lets you copy or download; $9 covers 100 videos.

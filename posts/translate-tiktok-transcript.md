@@ -2,7 +2,7 @@
 title: "How to Translate a TikTok Transcript (Free, Any Language)"
 description: "TikTok translates captions but never the spoken audio. Here's how to get any TikTok's transcript and translate it into any language, free — in two steps."
 date: "2026-08-03"
-updated: "2026-11-16"
+updated: "2026-12-08"
 author: "TranscribeTok Team"
 category: "How-To"
 readingTime: "7 min read"
@@ -28,7 +28,7 @@ faqItems:
   - question: "Can TikTok translate a video's spoken audio?"
     answer: "No. TikTok's See Translation feature applies to written text attached to a post — the caption, description and text stickers — not to the spoken audio track. Nothing in the app translates what the creator actually says."
   - question: "How do I translate a TikTok video into English for free?"
-    answer: "Transcribe the video's audio into text first, then translate that text. TranscribeTok gives you two free transcripts a day with no signup, and DeepL, Google Translate or any AI chat tool will translate the result at no cost."
+    answer: "Transcribe the video's audio into text first, then translate that text. TranscribeTok gives you one free transcript a day with no signup, or two a day with a free account, and DeepL, Google Translate or any AI chat tool will translate the result at no cost."
   - question: "Does TranscribeTok translate transcripts?"
     answer: "No. TranscribeTok returns the transcript in the language that was spoken in the video. Translation is a separate step you do in a translation or AI tool afterwards."
   - question: "Is an AI tool better than Google Translate for TikTok transcripts?"
@@ -55,7 +55,7 @@ So translating what's *said* in a TikTok is always two steps: get the words into
 
 **Step 1: Get the transcript in the original language.**
 
-Copy the video's share link, paste it into [TranscribeTok](https://transcribetok.com), click **Get Transcript**. Two free every day; reading needs no account, copying the text out needs a free one. The transcript comes back in whatever language was spoken — it transcribes the audio, it doesn't translate it.
+Copy the video's share link, paste it into [TranscribeTok](https://transcribetok.com), click **Get Transcript**. One free a day with no signup; a free account gives you two a day and lets you copy the text out. The transcript comes back in whatever language was spoken — it transcribes the audio, it doesn't translate it.
 
 This works whether or not the creator enabled captions, because it reads the audio track rather than TikTok's caption data.
 
@@ -68,7 +68,7 @@ Copy the **plain text** (or download it as TXT) with timestamps turned off. Time
 - **ChatGPT, Claude, Gemini or Perplexity** — the best option for TikTok specifically, for reasons below.
 
 <div class="cta-box">
-<strong>Get the transcript to translate:</strong> Paste any TikTok link and get the full spoken text in seconds. Two free every day, no signup. <a href="https://transcribetok.com">→ Get a TikTok transcript at TranscribeTok.com</a>
+<strong>Get the transcript to translate:</strong> Paste any TikTok link and get the full spoken text in seconds. One free a day with no signup, or two a day with a free account. <a href="https://transcribetok.com">→ Get a TikTok transcript at TranscribeTok.com</a>
 </div>
 
 ## Why AI tools usually beat literal translators here
@@ -112,7 +112,7 @@ Being clear about the limits: TranscribeTok produces **text**. It doesn't transl
 
 | What you need | Right tool | Notes |
 |---|---|---|
-| Translated text you can read, quote or edit | TranscribeTok + DeepL or an AI tool | Free, two videos a day, no signup |
+| Translated text you can read, quote or edit | TranscribeTok + DeepL or an AI tool | Free: 1/day with no signup, 2/day with a free account |
 | Translated transcript in one step | WayinVideo, Dokitscript | Fewer steps; signup required |
 | Translated subtitles rendered onto the video | VEED, VMEG | Video editors, not transcript tools |
 | Dubbed audio in another language | VMEG, Vozo | Voice cloning and lip sync; paid |

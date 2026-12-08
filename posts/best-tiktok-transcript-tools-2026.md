@@ -2,7 +2,7 @@
 title: "Best Free TikTok Transcript Tools in 2026 (Compared)"
 description: "Free TikTok transcript tools compared on daily limits, signup, SRT/VTT and whether they work on videos with no captions. All checked on 8 November 2026."
 date: "2026-07-10"
-updated: "2026-11-16"
+updated: "2026-12-08"
 author: "TranscribeTok Team"
 category: "Comparisons"
 readingTime: "10 min read"
@@ -16,11 +16,11 @@ keywords:
   - free tiktok transcript no signup
 faqItems:
   - question: "What is the best free TikTok transcript tool?"
-    answer: "It depends on whether the video has captions and how many you need. For occasional videos, an audio transcriber such as TranscribeTok (two free a day) works with or without captions. For SRT or VTT files, tokscript.org and TokCaption export both, and for dozens of videos at once, use a batch tool such as TokScript, TokCaption or GetTranscribe."
+    answer: "It depends on whether the video has captions and how many you need. For occasional videos, an audio transcriber such as TranscribeTok (one free a day with no signup, two with a free account) works with or without captions. For SRT or VTT files, tokscript.org and TokCaption export both, and for dozens of videos at once, use a batch tool such as TokScript, TokCaption or GetTranscribe."
   - question: "Which TikTok transcript tools work on videos without captions?"
     answer: "The tools that transcribe the audio: TranscribeTok, Vook.ai, Kapwing, Choppity, Transcript.you and WayinVideo, with Supadata as a fallback. Caption readers such as TokConnect and TokCaption return nothing when a video has no caption track, and Ziztu charges credits to transcribe the audio."
   - question: "What is the best free TikTok transcript tool with no signup?"
-    answer: "TranscribeTok reads two transcripts a day with no account and works on videos without captions; copying or downloading needs a free account. tokscript.org needs no account for videos up to five minutes and exports SRT and VTT. TokConnect gives ten free searches with no signup, but only on videos that already have captions."
+    answer: "TranscribeTok gives one transcript a day with no account and works on videos without captions; a free account gives two a day and lets you copy or download. tokscript.org needs no account for videos up to five minutes and exports SRT and VTT. TokConnect gives ten free searches with no signup, but only on videos that already have captions."
   - question: "Is TokScript free?"
     answer: "There are two sites called TokScript. tokscript.com gives free accounts five transcripts a day and charges $10 a month or $39 a year for unlimited use and bulk imports. tokscript.org is a separate site that transcribes videos up to five minutes free with no signup and sells one-time packs from $9."
   - question: "Which TikTok transcript tools export SRT or VTT?"
@@ -56,7 +56,7 @@ If a caption reader comes back empty, the video has no caption track. Run it thr
 
 Good for: grabbing the script from a video you just watched.
 
-**TranscribeTok** *(ours)* — Transcribes the audio, so it works on videos with or without captions. Two transcripts a day free, readable with no account. A free account unlocks one-tap copy and downloads as TXT, DOC or PDF, with or without timestamps — no SRT or VTT file. Paid credit packs are one-time (from $9 for 100 transcripts, credits never expire) and also save transcripts to a library. One video at a time.
+**TranscribeTok** *(ours)* — Transcribes the audio, so it works on videos with or without captions. One transcript a day free, readable with no account. A free account raises that to two a day and unlocks one-tap copy and downloads as TXT, DOC or PDF, with or without timestamps — no SRT or VTT file. Paid credit packs are one-time (from $9 for 100 transcripts, credits never expire) and also save transcripts to a library. One video at a time.
 
 **tokscript.org** — A separate site from TokScript at tokscript.com, despite the name. Free with no signup for videos up to five minutes, and exports SRT, VTT and TXT that keep the original timing. Longer videos, up to two hours, need a paid account; one-time packs start at $9 for 600 minutes. One task at a time.
 
@@ -108,7 +108,7 @@ If you're transcribing fifty videos, use one of these. A single-video tool makes
 
 | Tool | Works without captions | Free use | Account for free use | SRT / VTT | Batch |
 |---|---|---|---|---|---|
-| TranscribeTok | Yes | 2 a day | No to read; free account to copy or download | No | No |
+| TranscribeTok | Yes | 1/day, no signup; 2/day with free account | No for 1/day; free account for 2/day and to copy or download | No | No |
 | TokScript (.com) | Not stated | 5 a day | Yes, free | No (TXT, XML, JSON, CSV) | Yes, paid |
 | tokscript.org | Not stated | Videos up to 5 min | No | Yes | No |
 | TokCaption | No, captions only | 5 a day | Free plan | Yes | Yes (5 free, 50 paid) |
@@ -133,7 +133,7 @@ If you're transcribing fifty videos, use one of these. A single-video tool makes
 
 | Tool | Free allowance without an account | Works without captions |
 |---|---|---|
-| **TranscribeTok** | 2 a day to read (copy or download needs a free account) | Yes |
+| **TranscribeTok** | 1 a day to read (a free account gives 2 a day and copy or download) | Yes |
 | **tokscript.org** | Videos up to 5 minutes | Not stated |
 | **TokConnect** | 10 searches in total | No, captions only |
 | **TransClipper** | 3 a day, videos up to 60 seconds only | Yes (stated) |
@@ -141,11 +141,11 @@ If you're transcribing fifty videos, use one of these. A single-video tool makes
 | **Saveto AI** | Advertised as unlimited; no pricing page | Not stated |
 | **TokTranscript** | 10 a month; free transcripts are public | Not stated for TikTok |
 
-**Our verdict, with the obvious bias declared:** for a few TikToks a week with no account, TranscribeTok is the simplest option that transcribes the audio, so it also works on videos without captions; you need a free account to copy or download. If you need an SRT or VTT file from a video under five minutes, tokscript.org exports both without an account. If the video already has captions and you only need a handful, TokConnect's ten free searches will do. If you need more than two a day for free, TransClipper (videos under 60 seconds) and Saveto AI's advertised unlimited tier are the larger offers. Detailed comparisons: [TransClipper](/transclipper-alternative), [Saveto AI](/transcribetok-vs-saveto-ai), [TokTranscript](/toktranscript-alternative), [WayinVideo](/wayinvideo-alternative), [VexaScribe](/vexascribe-alternative) and [GetTranscribe](/transcribetok-vs-gettranscribe).
+**Our verdict, with the obvious bias declared:** for a few TikToks a week with no account, TranscribeTok is the simplest option that transcribes the audio, so it also works on videos without captions; you need a free account to copy or download. If you need an SRT or VTT file from a video under five minutes, tokscript.org exports both without an account. If the video already has captions and you only need a handful, TokConnect's ten free searches will do. If you need more than the two a day TranscribeTok allows with a free account, TransClipper (videos under 60 seconds) and Saveto AI's advertised unlimited tier are the larger offers. Detailed comparisons: [TransClipper](/transclipper-alternative), [Saveto AI](/transcribetok-vs-saveto-ai), [TokTranscript](/toktranscript-alternative), [WayinVideo](/wayinvideo-alternative), [VexaScribe](/vexascribe-alternative) and [GetTranscribe](/transcribetok-vs-gettranscribe).
 
 ## What "free" usually means
 
-Almost nothing here is unlimited and free. The common models are a daily cap (ours is two a day), a lifetime or monthly allowance (TokConnect's ten searches, Kapwing's ten minutes a month), a free tier that only covers captions (Ziztu), or a trial that converts. All of these are reasonable — transcription costs real compute — but "free TikTok transcript tool" should always be read as "free up to a limit."
+Almost nothing here is unlimited and free. The common models are a daily cap (ours is one a day with no signup, or two a day with a free account), a lifetime or monthly allowance (TokConnect's ten searches, Kapwing's ten minutes a month), a free tier that only covers captions (Ziztu), or a trial that converts. All of these are reasonable — transcription costs real compute — but "free TikTok transcript tool" should always be read as "free up to a limit."
 
 The practical advice: work out your actual volume first. A couple of videos a week and any free tier works, so pick on convenience. Fifty videos a month and you're choosing a paid tool whether you like it or not, so pick on workflow instead.
 
@@ -195,7 +195,7 @@ Caption readers inherit the accuracy of TikTok's own captions, which are auto-ge
 - [VexaScribe alternative](/vexascribe-alternative) — the general transcription subscription in this field, with speaker labels and 50-file bulk upload
 - [YouTube Shorts transcript](/youtube-shorts-transcript) — which of these tools cross over to Shorts, and the free URL trick that beats all of them
 - [TokScribe alternative, compared](/tokscribe-alternative) — everything free, including bulk and JSON, but transcripts are published to a public archive
-- [TokTranscript alternative, compared](/toktranscript-alternative) — 10 free transcripts a month against 2 a day, and why free-plan content is public there
+- [TokTranscript alternative, compared](/toktranscript-alternative) — 10 free transcripts a month against 1 a day, or 2 a day with a free account, and why free-plan content is public there
 - [TikTok subtitle generator](/tiktok-subtitle-generator) — TikTok's two built-in caption systems, and why neither exports a file
 - [TikTok transcript API options, priced](/tiktok-transcript-api) — the developer route, and why we do not offer one
 - [SRT to VTT conversion](/srt-to-vtt-converter) — which tools export VTT directly, and the ten-second manual fix
@@ -206,13 +206,13 @@ Caption readers inherit the accuracy of TikTok's own captions, which are auto-ge
 ## Frequently asked questions
 
 **What is the best free TikTok transcript tool?**
-It depends on whether the video has captions and how many you need. For occasional videos, an audio transcriber such as TranscribeTok (two free a day) works with or without captions. For SRT or VTT files, tokscript.org and TokCaption export both, and for dozens of videos at once, use a batch tool such as TokScript, TokCaption or GetTranscribe.
+It depends on whether the video has captions and how many you need. For occasional videos, an audio transcriber such as TranscribeTok (one free a day with no signup, two with a free account) works with or without captions. For SRT or VTT files, tokscript.org and TokCaption export both, and for dozens of videos at once, use a batch tool such as TokScript, TokCaption or GetTranscribe.
 
 **Which TikTok transcript tools work on videos without captions?**
 The tools that transcribe the audio: TranscribeTok, Vook.ai, Kapwing, Choppity, Transcript.you and WayinVideo, with Supadata as a fallback. Caption readers such as TokConnect and TokCaption return nothing when a video has no caption track, and Ziztu charges credits to transcribe the audio.
 
 **What is the best free TikTok transcript tool with no signup?**
-TranscribeTok reads two transcripts a day with no account and works on videos without captions; copying or downloading needs a free account. tokscript.org needs no account for videos up to five minutes and exports SRT and VTT. TokConnect gives ten free searches with no signup, but only on videos that already have captions.
+TranscribeTok gives one transcript a day with no account and works on videos without captions; a free account gives two a day and lets you copy or download. tokscript.org needs no account for videos up to five minutes and exports SRT and VTT. TokConnect gives ten free searches with no signup, but only on videos that already have captions.
 
 **Is TokScript free?**
 There are two sites called TokScript. tokscript.com gives free accounts five transcripts a day and charges $10 a month or $39 a year for unlimited use and bulk imports. tokscript.org is a separate site that transcribes videos up to five minutes free with no signup and sells one-time packs from $9.
@@ -227,4 +227,4 @@ TokScript (up to 50 links at once, or a whole profile, on paid plans), TokCaptio
 
 Most people overthink this. If you want one transcript, use whichever free tool handles your video without demanding an account, and if it comes back empty, switch to one that transcribes the audio. If you're doing research across dozens of videos, you're shopping in a different aisle — and we've named the tools that belong there.
 
-**[→ Try TranscribeTok free — two transcripts a day, no signup](https://transcribetok.com)**
+**[→ Try TranscribeTok free — one transcript a day, no signup](https://transcribetok.com)**

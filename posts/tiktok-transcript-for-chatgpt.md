@@ -2,7 +2,7 @@
 title: "How to Use a TikTok Transcript with ChatGPT (Free Method)"
 description: "ChatGPT can't watch a TikTok — but paste in the transcript and it becomes genuinely useful. The exact workflow for summaries, hook analysis and repurposing, with prompts."
 date: "2026-07-14"
-updated: "2026-10-17"
+updated: "2026-12-08"
 author: "TranscribeTok Team"
 category: "AI Tools"
 readingTime: "7 min read"
@@ -50,7 +50,7 @@ Transcripts remove the guesswork entirely. The model works from exactly what was
 
 ## The workflow
 
-**Step 1: Get the transcript.** Copy the TikTok share link, paste it into [TranscribeTok](https://transcribetok.com), click **Get Transcript**. Two free every day; reading needs no account, copying needs a free one.
+**Step 1: Get the transcript.** Copy the TikTok share link, paste it into [TranscribeTok](https://transcribetok.com), click **Get Transcript**. One free a day with no signup; a free account gives you two a day and lets you copy.
 
 **Step 2: Copy the text.** Copy it without timestamps. Timestamps eat context and add nothing unless you specifically want the model to reference timings.
 
@@ -59,7 +59,7 @@ Transcripts remove the guesswork entirely. The model works from exactly what was
 **Step 4: Follow up.** The transcript stays in context, so ask several questions about the same video without re-pasting.
 
 <div class="cta-box">
-<strong>Get a transcript to paste:</strong> Two free TikTok transcripts every day, no signup. <a href="https://transcribetok.com">→ Get a TikTok transcript at TranscribeTok.com</a>
+<strong>Get a transcript to paste:</strong> One free TikTok transcript a day with no signup, or two a day with a free account. <a href="https://transcribetok.com">→ Get a TikTok transcript at TranscribeTok.com</a>
 </div>
 
 ## Prompts that actually earn their keep

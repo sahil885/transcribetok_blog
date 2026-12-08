@@ -2,7 +2,7 @@
 title: "How to Summarize a TikTok Video Free (3 Ways)"
 description: "TikTok has no summary button, and pasting the link into ChatGPT does nothing. Three free ways to summarize a TikTok video, and which one is worth your time."
 date: "2026-08-10"
-updated: "2026-11-30"
+updated: "2026-12-08"
 author: "TranscribeTok Team"
 category: "AI Tools"
 readingTime: "7 min read"
@@ -17,7 +17,7 @@ howToSteps:
   - name: "Copy the TikTok video link"
     text: "Tap the Share arrow on the video and choose Copy link."
   - name: "Turn the video into text"
-    text: "Paste the link into transcribetok.com and click Get Transcript. Two a day are free with no account."
+    text: "Paste the link into transcribetok.com and click Get Transcript. One a day is free with no account, or two a day with a free account."
   - name: "Copy the plain text transcript"
     text: "Copy the plain text with timestamps turned off — timecodes waste space and confuse the summary."
   - name: "Paste it into any AI tool with a summary prompt"
@@ -62,13 +62,13 @@ Give the model the transcript and everything works. That is the whole trick.
 The reliable route, and the one that stays free.
 
 1. **Copy the video's link.** Tap Share, then Copy link.
-2. **Paste it into [TranscribeTok](https://transcribetok.com).** You get the full spoken transcript in a few seconds. Two a day are free and no account is required.
+2. **Paste it into [TranscribeTok](https://transcribetok.com).** You get the full spoken transcript in a few seconds. One a day is free with no account required, or two a day with a free account.
 3. **Copy the plain text.** Copy it with timestamps turned off. Timecodes eat context and make summaries worse, not better.
 4. **Paste it into ChatGPT, Claude, Gemini or Perplexity** with a prompt that names the shape you want.
 5. **Spot-check it.** Scan the transcript for numbers, product names and hedges. Those are the first things a summary flattens.
 
 <div class="cta-box">
-<strong>Start with the transcript.</strong> Paste any public TikTok link and get the full spoken text in seconds — two free every day, no signup, no card. <a href="https://transcribetok.com">→ Get a TikTok transcript at TranscribeTok.com</a>
+<strong>Start with the transcript.</strong> Paste any public TikTok link and get the full spoken text in seconds — one free a day with no signup, or two a day with a free account. No card. <a href="https://transcribetok.com">→ Get a TikTok transcript at TranscribeTok.com</a>
 </div>
 
 ### Prompts that produce something usable

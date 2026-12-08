@@ -2,7 +2,7 @@
 title: "Download TikTok Subtitles & Captions as Text, Free"
 description: "TikTok has no subtitles download button. Get any public video's captions as text (TXT, DOC or PDF) for free, plus which tools make an SRT subtitle file."
 date: "2026-07-18"
-updated: "2026-11-16"
+updated: "2026-12-08"
 author: "TranscribeTok Team"
 category: "How-To"
 readingTime: "6 min read"
@@ -19,7 +19,7 @@ howToSteps:
   - name: "Copy the TikTok video link"
     text: "Tap Share on the video and choose Copy link."
   - name: "Open TranscribeTok"
-    text: "Go to transcribetok.com — no extension or account needed for two a day."
+    text: "Go to transcribetok.com — no extension needed, and no account for one a day (two a day with a free account)."
   - name: "Generate the transcript"
     text: "Paste the link and click Get Transcript. The spoken audio is transcribed in seconds."
   - name: "Copy or download the text"
@@ -61,7 +61,7 @@ So the only route to a caption file is to regenerate the text from the audio.
 
 **Step 1: Copy the TikTok link.** Share arrow → **Copy link**.
 
-**Step 2: Open [TranscribeTok](https://transcribetok.com).** No extension, and no account to read two a day; downloading the text needs a free account.
+**Step 2: Open [TranscribeTok](https://transcribetok.com).** No extension, and no account to read one a day; a free account gives you two a day and lets you download the text.
 
 **Step 3: Paste and click Get Transcript.** The audio is transcribed in seconds.
 
@@ -74,7 +74,7 @@ So the only route to a caption file is to regenerate the text from the audio.
 **If you need an SRT, TranscribeTok is not the tool.** It does not make SRT, VTT or any other subtitle file. VexaScribe exports SRT, VTT and JSON, with a one-time 30-minute free trial and no card; WayinVideo exports SRT and VTT on credits, with signup; TokScribe exports TXT, SRT, VTT and JSON and is free at the time of writing.
 
 <div class="cta-box">
-<strong>Get the caption text free:</strong> Paste any TikTok link, then copy the transcript or download it as TXT, DOC or PDF in seconds. Two free every day. <a href="https://transcribetok.com">→ Download TikTok captions at TranscribeTok.com</a>
+<strong>Get the caption text free:</strong> Paste any TikTok link, then copy the transcript or download it as TXT, DOC or PDF in seconds. One free a day with no signup, or two a day with a free account. <a href="https://transcribetok.com">→ Download TikTok captions at TranscribeTok.com</a>
 </div>
 
 ## What an SRT file is, and where to use it

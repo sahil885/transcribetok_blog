@@ -2,6 +2,7 @@
 title: "TeacherTok: Turn Teacher TikToks Into Lesson Plans"
 description: "Turn TeacherTok ideas into lesson plans: transcribe each teacher TikTok, adapt it with ChatGPT or Claude, use it where TikTok is blocked, and what it costs."
 date: "2026-12-07"
+updated: "2026-12-08"
 author: "TranscribeTok Team"
 category: "Use Cases"
 readingTime: "8 min read"
@@ -33,7 +34,7 @@ faqItems:
   - question: "Can I use a TikTok in class if my school blocks TikTok?"
     answer: "A transcript lets you bring a TikTok's spoken content into a lesson as text, without playing the video on a school network. Florida's 2023 law, for example, requires school districts to prohibit TikTok on district-provided internet access. Credit the creator and check your school's policy on sharing third-party content."
   - question: "How much does it cost to transcribe teacher TikToks?"
-    answer: "TranscribeTok lets anyone read two TikTok transcripts a day free, no signup, which is about 14 a week. For summer planning or a department idea bank, 100 transcripts cost $9 and 500 cost $16 as one-time packs; credits never expire and any pack saves transcripts to a library."
+    answer: "TranscribeTok lets anyone read one TikTok transcript a day free with no signup, or two a day with a free account, which is up to 14 a week. For summer planning or a department idea bank, 100 transcripts cost $9 and 500 cost $16 as one-time packs; credits never expire and any pack saves transcripts to a library."
 ---
 
 TeacherTok is one of the best free sources of classroom ideas there is, and one of the worst places to plan from. A teacher explains a brilliant exit-ticket routine in 45 seconds, you like the video, and three weeks later, at 9pm on a Sunday, you cannot find it or remember the exact wording that made it work.
@@ -58,7 +59,7 @@ Both samples were recruited through social media, so they lean toward enthusiast
 | TikTok auto-captions | No; display only | No copy or export | No | No | Free |
 | Pausing and typing notes | Yes | Error-prone | Yes | Yes, slowly | Free, slowest |
 | AI chatbot given the link | Rarely | No; it cannot reliably watch TikToks | Varies | Partly | Free to paid |
-| Transcript tool (TranscribeTok) | Yes | Yes | Yes; transcribes the audio | Yes | 2 a day free, $9 per 100 |
+| Transcript tool (TranscribeTok) | Yes | Yes | Yes; transcribes the audio | Yes | 1/day free, no signup; 2/day with free account; $9 per 100 |
 
 The exact wording is often the point. A behaviour-management phrase, a call-and-response or the way a teacher frames a hard question only works if you say it the way they did.
 
@@ -73,7 +74,7 @@ The exact wording is often the point. A behaviour-management phrase, a call-and-
 5. **Credit and file it.** Keep the creator's handle and the video link with the plan. Next year, the transcript is still there to search even if the video is gone.
 
 <div class="cta-box">
-<strong>Start with the idea you saved this week.</strong> Read up to two TikTok transcripts a day free, no signup. Create a free account to copy or download as TXT, DOC or PDF. <a href="https://transcribetok.com">→ Transcribe a teacher TikTok at TranscribeTok.com</a>
+<strong>Start with the idea you saved this week.</strong> Read one TikTok transcript a day free, no signup. Create a free account for two a day and to copy or download as TXT, DOC or PDF. <a href="https://transcribetok.com">→ Transcribe a teacher TikTok at TranscribeTok.com</a>
 </div>
 
 ## Adapting an idea with ChatGPT or Claude
@@ -104,11 +105,11 @@ Always credit the creator and link the original. Quoting a few lines for classro
 
 ## What an idea bank costs
 
-**Most teachers never need to pay; summer planning or a shared department bank is when a pack makes sense.** TranscribeTok's free tier allows two transcripts a day, every day, which is about 14 a week.
+**Most teachers never need to pay; summer planning or a shared department bank is when a pack makes sense.** TranscribeTok's free tier allows one transcript a day with no signup, or two a day with a free account, which is up to 14 a week.
 
 | Your use | Transcripts | Cost on TranscribeTok |
 |---|---|---|
-| A couple of ideas a week during term | Up to ~14 a week | Free |
+| A couple of ideas a week during term | Up to ~14 a week with a free account | Free |
 | Summer planning for one course | ~100 | $9 one-time |
 | A year's idea bank across several classes | ~500 | $16 one-time |
 | A department or instructional coach building a shared bank | 1,500 | $34 one-time |
@@ -155,7 +156,7 @@ Paste the TikTok's link into a transcript tool such as TranscribeTok to get the 
 A transcript brings a TikTok's spoken content into a lesson as text, without playing the video on the school network. Florida's 2023 law requires districts to prohibit TikTok on district-provided internet access. Credit the creator and follow your school's policy.
 
 **How much does it cost to transcribe teacher TikToks?**
-Two transcripts a day are free on TranscribeTok, no signup to read. For summer planning or a department bank, 100 cost $9 and 500 cost $16 as one-time packs; credits never expire and any pack includes a saved transcript library.
+One transcript a day is free on TranscribeTok with no signup, or two a day with a free account. For summer planning or a department bank, 100 cost $9 and 500 cost $16 as one-time packs; credits never expire and any pack includes a saved transcript library.
 
 ---
 

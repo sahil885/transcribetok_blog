@@ -2,7 +2,7 @@
 title: "Transcript24 Review 2026: Is It Really Free? Limits Checked"
 description: "Is Transcript24 really free? We checked its TikTok tool, file uploads, SRT extension and unpublished API credit prices, and where a TikTok-only tool fits best."
 date: "2026-10-09"
-updated: "2026-12-07"
+updated: "2026-12-08"
 author: "TranscribeTok Team"
 category: "Comparisons"
 readingTime: "7 min read"
@@ -80,7 +80,7 @@ Neither point is a reason to avoid it. They are reasons to expect that "free" ha
 
 ## Where TranscribeTok is different
 
-**TranscribeTok's pricing is fully published.** Two transcripts a day are free with no account. Beyond that, one-time credit packs cost $9 for 100, $16 for 500, $34 for 1,500 and $59 for 4,000, one credit per transcript whatever the length, and credits never expire. There is a 30-day money-back guarantee if you have used fewer than 20, and no credit is charged when a video has no spoken audio.
+**TranscribeTok's pricing is fully published.** One transcript a day is free with no account, or two a day with a free account. Beyond that, one-time credit packs cost $9 for 100, $16 for 500, $34 for 1,500 and $59 for 4,000, one credit per transcript whatever the length, and credits never expire. There is a 30-day money-back guarantee if you have used fewer than 20, and no credit is charged when a video has no spoken audio.
 
 **Downloads are documents, not subtitles.** TranscribeTok lets you copy the transcript in one tap or download it as **TXT, DOC or PDF**, with or without timestamps. It makes no SRT or VTT file. If you need subtitles, Transcript24's extension is the better choice.
 
@@ -89,7 +89,7 @@ Neither point is a reason to avoid it. They are reasons to expect that "free" ha
 **Where we lose:** platforms, file uploads, SRT export, an API and, on Transcript24's own description, price. If your work touches YouTube, Reels or files on your computer, Transcript24 covers it and we do not.
 
 <div class="cta-box">
-<strong>Only need TikTok text, with prices you can see?</strong> Paste any public TikTok link and get the full spoken transcript in seconds. Copy it, or download TXT, DOC or PDF. Read two free every day with no signup; a free account lets you copy or download. <a href="https://transcribetok.com">→ Get a free TikTok transcript at TranscribeTok.com</a>
+<strong>Only need TikTok text, with prices you can see?</strong> Paste any public TikTok link and get the full spoken transcript in seconds. Copy it, or download TXT, DOC or PDF. Read one free a day with no signup; a free account gives you two a day and lets you copy or download. <a href="https://transcribetok.com">→ Get a free TikTok transcript at TranscribeTok.com</a>
 </div>
 
 ## Side by side
@@ -98,7 +98,7 @@ Neither point is a reason to avoid it. They are reasons to expect that "free" ha
 |---|---|---|
 | **Platforms** | TikTok, YouTube, Instagram, Facebook, X, LinkedIn, Pinterest | TikTok only |
 | **Input** | Link, video file or audio file | TikTok link only |
-| **Free use** | Described as completely free, no signup, no stated cap | 2 transcripts a day, no signup |
+| **Free use** | Described as completely free, no signup, no stated cap | 1/day, no signup; 2/day with free account |
 | **Video length** | Up to about 10 minutes | Standard TikTok lengths, including 10-minute videos |
 | **Paid model** | Credits for API and translation; price not published | One-time packs from $9 / 100 |
 | **Exports** | Copy; SRT via the extension | Copy, or TXT, DOC, PDF |
@@ -153,4 +153,4 @@ Yes, through its browser extension: Transcript24's setup page says you can copy 
 
 Transcript24 is the broader tool. If you only came for the words from a TikTok, with every price published up front, you do not need more.
 
-**[Get a free TikTok transcript at TranscribeTok.com](https://transcribetok.com)** — two a day, no signup, no card.
+**[Get a free TikTok transcript at TranscribeTok.com](https://transcribetok.com)** — one a day with no signup, or two a day with a free account. No card.

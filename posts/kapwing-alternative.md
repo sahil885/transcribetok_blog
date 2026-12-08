@@ -1,8 +1,8 @@
 ---
 title: "Kapwing Alternative for TikTok Transcripts (2026)"
-description: "Kapwing's free plan gives 10 minutes of transcription a month inside a video editor. A Kapwing alternative for TikTok transcripts: 2 free a day, $9 per 100."
+description: "Kapwing's free plan gives 10 minutes of transcription a month inside a video editor. A Kapwing alternative for TikTok text: free daily transcripts, $9 per 100."
 date: "2026-11-09"
-updated: "2026-11-30"
+updated: "2026-12-08"
 author: "TranscribeTok Team"
 category: "Comparisons"
 readingTime: "7 min read"
@@ -19,7 +19,7 @@ howToSteps:
   - name: "Check the output you need"
     text: "Kapwing exports edited videos and, on paid plans, SRT or VTT subtitle files. TranscribeTok gives plain text you can copy or download as TXT, DOC or PDF."
   - name: "Count your transcripts per month"
-    text: "Kapwing's free plan covers 10 minutes of auto-subtitling, roughly a dozen short TikToks. TranscribeTok's free tier is two transcripts a day, every day."
+    text: "Kapwing's free plan covers 10 minutes of auto-subtitling, roughly a dozen short TikToks. TranscribeTok's free tier is one transcript a day with no signup, or two a day with a free account, every day."
   - name: "Match the price to how you work"
     text: "Kapwing Pro is a subscription. TranscribeTok sells one-time credit packs from $9 for 100 transcripts that never expire."
 faqItems:
@@ -32,7 +32,7 @@ faqItems:
   - question: "Can Kapwing download a TikTok transcript as SRT?"
     answer: "Kapwing's pricing table lists SRT and VTT subtitle downloads on its Pro, Business and Enterprise plans, not on Free. TranscribeTok does not make SRT or VTT files at all; it downloads TikTok transcripts as TXT, DOC or PDF, with or without timestamps."
   - question: "How many TikToks can Kapwing transcribe for free?"
-    answer: "Kapwing's free plan includes 10 minutes of auto-subtitling, which is about 13 TikToks of 45 seconds. TranscribeTok's free tier allows two TikTok transcripts every day, or up to about 60 a month."
+    answer: "Kapwing's free plan includes 10 minutes of auto-subtitling, which is about 13 TikToks of 45 seconds. TranscribeTok's free tier allows one TikTok transcript a day with no signup, or two a day (up to about 60 a month) with a free account."
 ---
 
 Most people searching "Kapwing alternative" fall into one of two groups. Some want a cheaper online video editor. Others typed "TikTok transcript", landed on Kapwing's transcript tool, and found a full video editor, a sign-in screen and a 10-minute monthly allowance standing between them and a block of text.
@@ -47,8 +47,8 @@ This comparison is for the second group. Kapwing is an excellent browser-based e
 |---|---|---|
 | What it is | Online video editor with AI subtitles, dubbing and clipping | TikTok link-to-text tool |
 | Input | Paste a TikTok, YouTube or X link, or upload a file | Paste one public TikTok link at a time |
-| Account to start | Yes; the tool's Start Editing button goes to sign-in | No account to read; free account to copy or download |
-| Free allowance | 10 minutes of auto-subtitling a month | 2 transcripts a day, resets daily |
+| Account to start | Yes; the tool's Start Editing button goes to sign-in | No account to read 1 a day; free account for 2 a day and to copy or download |
+| Free allowance | 10 minutes of auto-subtitling a month | 1/day, no signup; 2/day with free account; resets daily |
 | Free plan limits | Watermarked exports, 4-minute export cap, 720p, files kept 3 days | No watermark; plain text |
 | Cheapest paid | Pro: $24/month, or $16/month billed annually | $9 one-time for 100 transcripts; credits never expire |
 | Paid allowance | 1,000 minutes of auto-subtitling a month on Pro | 100, 500, 1,500 or 4,000 transcripts per pack |
@@ -86,7 +86,7 @@ For TikTok-length videos, 10 minutes goes further than it sounds: about 13 video
 It transcribes the audio track, so it works whether or not the creator turned captions on. It does not capture text typed on screen, and private or deleted videos are out of reach. [How to get a TikTok transcript](/how-to-get-a-tiktok-transcript) walks through each step, and the [TikTok captions download guide](/download-tiktok-captions) explains why TikTok's own captions can't be exported.
 
 <div class="cta-box">
-<strong>Need the words from a TikTok, not an editor?</strong> Read up to two TikTok transcripts a day free, no signup. Create a free account to copy or download as TXT, DOC or PDF. <a href="https://transcribetok.com">→ Get a TikTok transcript at TranscribeTok.com</a>
+<strong>Need the words from a TikTok, not an editor?</strong> Read one TikTok transcript a day free, no signup. Create a free account for two a day and to copy or download as TXT, DOC or PDF. <a href="https://transcribetok.com">→ Get a TikTok transcript at TranscribeTok.com</a>
 </div>
 
 ## Cost if you need many TikTok transcripts
@@ -96,7 +96,7 @@ It transcribes the audio track, so it works whether or not the creator turned ca
 | Monthly need | Kapwing | TranscribeTok |
 |---|---|---|
 | 10 TikToks | Free plan (about 7.5 of your 10 minutes) | Free over 5 days |
-| 60 TikToks | Pro, $24/month or $16/month annually | Free at two a day, or $9 once |
+| 60 TikToks | Pro, $24/month or $16/month annually | Free at two a day with a free account, or $9 once |
 | 100 TikToks | Pro, $24/month | $9 once, credits never expire |
 | 500 TikToks | Pro (about 375 of 1,000 minutes) | $16 once |
 | 1,500 TikToks | Pro or Business, depending on length | $34 once |
@@ -120,7 +120,7 @@ If you need whole profiles or hundreds of videos in one go, neither tool fits: T
 
 **Choose Kapwing** if you edit video. It is the better product for subtitling, dubbing, resizing and exporting finished clips, and its Pro plan includes SRT and VTT files. TranscribeTok does not compete there.
 
-**Choose TranscribeTok** if you want the words from public TikToks as plain text. It needs no account to read, gives two free transcripts every day, and costs $9 for 100 after that, with no subscription.
+**Choose TranscribeTok** if you want the words from public TikToks as plain text. It needs no account to read one transcript a day, gives two a day with a free account, and costs $9 for 100 after that, with no subscription.
 
 ## Related guides
 
@@ -145,10 +145,10 @@ For pulling the spoken text out of a public TikTok, TranscribeTok is a simpler a
 Kapwing's pricing table lists SRT and VTT subtitle downloads on its Pro, Business and Enterprise plans, not on Free. TranscribeTok does not make SRT or VTT files at all; it downloads TikTok transcripts as TXT, DOC or PDF, with or without timestamps.
 
 **How many TikToks can Kapwing transcribe for free?**
-Kapwing's free plan includes 10 minutes of auto-subtitling, which is about 13 TikToks of 45 seconds. TranscribeTok's free tier allows two TikTok transcripts every day, or up to about 60 a month.
+Kapwing's free plan includes 10 minutes of auto-subtitling, which is about 13 TikToks of 45 seconds. TranscribeTok's free tier allows one TikTok transcript a day with no signup, or two a day (up to about 60 a month) with a free account.
 
 ## Get the words without the editor
 
 If you came for a transcript, you don't need a timeline, a watermark or a monthly minute count.
 
-**[Get a TikTok transcript at TranscribeTok.com](https://transcribetok.com)** — read two a day free with no signup; a free account lets you copy or download; $9 covers 100 more.
+**[Get a TikTok transcript at TranscribeTok.com](https://transcribetok.com)** — read one a day free with no signup; a free account gives you two a day and lets you copy or download; $9 covers 100 more.

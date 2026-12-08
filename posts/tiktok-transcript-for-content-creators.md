@@ -2,7 +2,7 @@
 title: "Repurpose TikTok Videos Into Posts, Newsletters and Blogs"
 description: "Turn one TikTok script into a LinkedIn post, newsletter section, thread and blog draft. The repurposing workflow creators use to get five pieces from one video."
 date: "2026-07-12"
-updated: "2026-10-30"
+updated: "2026-12-08"
 author: "TranscribeTok Team"
 category: "Use Cases"
 readingTime: "7 min read"
@@ -50,7 +50,7 @@ There is also a quality argument that gets overlooked. A TikTok script is writte
 
 ## The workflow
 
-**Step 1: Transcribe.** Paste the TikTok link into [TranscribeTok](https://transcribetok.com) and get the script as text. Two free every day.
+**Step 1: Transcribe.** Paste the TikTok link into [TranscribeTok](https://transcribetok.com) and get the script as text. One free a day with no signup, or two a day with a free account.
 
 **Step 2: Strip the platform layer.** Delete "follow for more", "link in bio", "wait for it", and the verbal filler that exists to hold attention rather than carry meaning. Usually 20–30% of the words. What remains is the argument.
 
@@ -67,7 +67,7 @@ There is also a quality argument that gets overlooked. A TikTok script is writte
 **Step 4: Archive it.** Every transcript goes in one searchable place. Six months in, your back catalogue becomes an idea bank you can search instead of a folder you scroll.
 
 <div class="cta-box">
-<strong>Start with one video:</strong> Paste a TikTok link, get the script, and see how much of a LinkedIn post is already written. Two free every day. <a href="https://transcribetok.com">→ Transcribe a TikTok at TranscribeTok.com</a>
+<strong>Start with one video:</strong> Paste a TikTok link, get the script, and see how much of a LinkedIn post is already written. One free a day with no signup, or two a day with a free account. <a href="https://transcribetok.com">→ Transcribe a TikTok at TranscribeTok.com</a>
 </div>
 
 ## Do your back catalogue first

@@ -309,7 +309,7 @@ export default async function PostPage({ params }: Props) {
             </p>
             <p className="text-xs text-gray-500 mt-0.5">
               {post.altCta?.text ??
-                "2 free transcripts a day · No signup to read · Free account to copy or download as TXT, DOC or PDF"}
+                "1 free transcript a day with no signup · 2 a day with a free account · Free account to copy or download as TXT, DOC or PDF"}
             </p>
           </div>
           <a
@@ -338,7 +338,7 @@ export default async function PostPage({ params }: Props) {
           </p>
           <p className="text-sm text-gray-500 mb-5">
             {post.altCta?.bottomText ??
-              "Paste any TikTok link and get the full text in seconds — two free transcripts every day, no account required."}
+              "Paste any TikTok link and get the full text in seconds — one free transcript a day with no signup, or two a day with a free account."}
           </p>
           <a
             href={post.altCta?.href ?? "https://transcribetok.com"}

@@ -2,6 +2,7 @@
 title: "TikTok OSINT: Verify Videos and Claims With Transcripts"
 description: "A TikTok OSINT workflow for journalists and fact-checkers: transcribe the spoken claims, trace the source account, check reuploads and quote the audio exactly."
 date: "2026-11-16"
+updated: "2026-12-08"
 author: "TranscribeTok Team"
 category: "Use Cases"
 readingTime: "8 min read"
@@ -33,7 +34,7 @@ faqItems:
   - question: "Does TikTok fact-check videos itself?"
     answer: "TikTok works with IFCN-accredited fact-checking organisations through its Global Fact-Checking Program. If a claim cannot be verified, TikTok says it may label the video 'unverified' and make it ineligible for the For You feed. In the US it also runs Footnotes, a crowd-sourced context feature launched in July 2025."
   - question: "How much does it cost to transcribe TikToks for an investigation?"
-    answer: "TranscribeTok gives two TikTok transcripts a day free, with no account needed to read them. A one-time $9 pack adds 100 transcripts that never expire, enough to review the last 20 videos from five accounts, and saves every transcript to a library."
+    answer: "TranscribeTok gives one TikTok transcript a day free with no account needed, or two a day with a free account. A one-time $9 pack adds 100 transcripts that never expire, enough to review the last 20 videos from five accounts, and saves every transcript to a library."
 ---
 
 A TikTok claim goes viral, and you have a deadline. The video is 70 seconds of fast speech over music, the captions vanish when you pause, and you need the exact words before you can check a single one of them.
@@ -87,7 +88,7 @@ This is where transcripts scale. Transcribe the poster's last 10 to 20 videos an
 A transcript proves what was said, not what was filmed. For the footage, use keyframes and reverse image search. The free InVID-WeVerify browser plugin extracts keyframes, reads metadata, runs OCR on images and searches across networks including TikTok, with some features limited to registered users with a professional email address.
 
 <div class="cta-box">
-<strong>Quote the claim exactly, then check it.</strong> Read up to two TikTok transcripts a day free, no signup. Create a free account to copy or download as TXT, DOC or PDF. <a href="https://transcribetok.com">→ Transcribe a TikTok at TranscribeTok.com</a>
+<strong>Quote the claim exactly, then check it.</strong> Read one TikTok transcript a day free, no signup. Create a free account for two a day and to copy or download as TXT, DOC or PDF. <a href="https://transcribetok.com">→ Transcribe a TikTok at TranscribeTok.com</a>
 </div>
 
 ## What a TikTok transcript can and cannot prove
@@ -136,7 +137,7 @@ Neither gives you the text of a video. A label tells you a claim was disputed; a
 
 ## Verdict: who this workflow is for
 
-- **Fact-checkers and verification desks:** transcribe every TikTok you check. It turns a viewing task into a reading task and gives you exact quotes. Two free a day covers a light week; a $9 pack covers a busy one.
+- **Fact-checkers and verification desks:** transcribe every TikTok you check. It turns a viewing task into a reading task and gives you exact quotes. One free a day with no signup, or two with a free account, covers a light week; a $9 pack covers a busy one.
 - **Investigative and OSINT researchers:** use transcripts to search a creator's history and trace a sound to its earliest use, alongside visual tools.
 - **Anyone needing whole profiles at once:** use a bulk scraper, not TranscribeTok.
 
@@ -163,8 +164,8 @@ TikTok OSINT is open-source intelligence gathered from public TikTok content: vi
 TikTok works with IFCN-accredited fact-checking organisations through its Global Fact-Checking Program. If a claim cannot be verified, TikTok says it may label the video "unverified" and make it ineligible for the For You feed. In the US it also runs Footnotes, a crowd-sourced context feature launched in July 2025.
 
 **How much does it cost to transcribe TikToks for an investigation?**
-TranscribeTok gives two TikTok transcripts a day free, with no account needed to read them. A one-time $9 pack adds 100 transcripts that never expire, enough to review the last 20 videos from five accounts, and saves every transcript to a library.
+TranscribeTok gives one TikTok transcript a day free with no account needed, or two a day with a free account. A one-time $9 pack adds 100 transcripts that never expire, enough to review the last 20 videos from five accounts, and saves every transcript to a library.
 
 ## Start with the words
 
-Every TikTok fact-check begins with knowing exactly what was said. Paste the link at [TranscribeTok.com](https://transcribetok.com) and read the transcript in seconds: two a day free, no signup to read, a free account to copy or download, and $9 for 100 when the story grows.
+Every TikTok fact-check begins with knowing exactly what was said. Paste the link at [TranscribeTok.com](https://transcribetok.com) and read the transcript in seconds: one a day free with no signup, two a day with a free account (which also lets you copy or download), and $9 for 100 when the story grows.

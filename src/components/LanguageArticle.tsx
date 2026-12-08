@@ -53,8 +53,8 @@ export default function LanguageArticle({ lang }: { lang: Language }) {
             Get any {lang.name} TikTok transcript instantly
           </p>
           <p className="text-xs text-gray-500 mt-0.5">
-            2 free transcripts a day · No signup to read · Free account to copy or
-            download TXT, DOC or PDF
+            1 free transcript a day with no signup · 2 a day with a free account ·
+            Free account to copy or download TXT, DOC or PDF
           </p>
         </div>
         <a
@@ -103,8 +103,9 @@ export default function LanguageArticle({ lang }: { lang: Language }) {
 
         <div className="cta-box">
           <strong>Try it free:</strong> Paste any {lang.name} TikTok link and get
-          the full transcript in seconds. Read up to two a day free, no signup;
-          create a free account to copy or download as TXT, DOC or PDF.{" "}
+          the full transcript in seconds. Read one TikTok transcript a day free, no
+          signup. Create a free account for two a day and to copy or download as
+          TXT, DOC or PDF.{" "}
           <a href="https://transcribetok.com">→ Try TranscribeTok.com</a>
         </div>
 
@@ -173,7 +174,7 @@ export default function LanguageArticle({ lang }: { lang: Language }) {
             <tr>
               <td>TranscribeTok</td>
               <td>A few seconds</td>
-              <td>2 free daily, no signup</td>
+              <td>1/day, no signup; 2/day with free account</td>
               <td>Yes (TXT, DOC, PDF)</td>
             </tr>
             <tr>
@@ -264,8 +265,8 @@ export default function LanguageArticle({ lang }: { lang: Language }) {
           Ready to get your {lang.name} transcript?
         </p>
         <p className="text-sm text-gray-500 mb-5">
-          Paste any TikTok link and get the full text in seconds. Two free
-          transcripts every day, no account required.
+          Paste any TikTok link and get the full text in seconds. One free
+          transcript a day with no signup, or two a day with a free account.
         </p>
         <a
           href="https://transcribetok.com"

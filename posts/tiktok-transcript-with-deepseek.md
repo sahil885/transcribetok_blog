@@ -2,7 +2,7 @@
 title: "Can DeepSeek Watch Videos? How to Summarize a TikTok"
 description: "No: DeepSeek can't watch videos or hear audio, but it reads transcripts well. The free TikTok workflow, what a pasted link gets you, privacy caveats, prompts."
 date: "2026-10-26"
-updated: "2026-11-30"
+updated: "2026-12-08"
 author: "TranscribeTok Team"
 category: "AI Tools"
 readingTime: "7 min read"
@@ -17,7 +17,7 @@ howToSteps:
   - name: "Copy the TikTok link"
     text: "Tap Share on the video, then Copy link. Only public videos can be transcribed."
   - name: "Get the transcript"
-    text: "Paste the link into transcribetok.com and click Get Transcript. Reading two transcripts a day is free with no signup."
+    text: "Paste the link into transcribetok.com and click Get Transcript. Reading one transcript a day is free with no signup, or two a day with a free account."
   - name: "Copy or download the text"
     text: "Create a free TranscribeTok account to copy the transcript or download it as TXT, DOC or PDF."
   - name: "Paste it into DeepSeek"
@@ -34,7 +34,7 @@ faqItems:
   - question: "Is it safe to put TikTok transcripts into DeepSeek?"
     answer: "Public TikTok transcripts carry little risk, but DeepSeek's privacy policy says it stores personal data in the People's Republic of China and may use inputs, including uploaded files, to train its models. Several governments ban DeepSeek on official devices, so check your employer's or client's policy before uploading anything sensitive."
   - question: "Is it free to use DeepSeek with TikTok transcripts?"
-    answer: "Yes. DeepSeek's web chat and app are free to use, and TranscribeTok lets you read two TikTok transcripts a day free with no signup. Copying or downloading the transcript needs a free TranscribeTok account."
+    answer: "Yes. DeepSeek's web chat and app are free to use, and TranscribeTok lets you read one TikTok transcript a day free with no signup, or two a day with a free account. Copying or downloading the transcript needs a free TranscribeTok account."
 ---
 
 DeepSeek cannot watch a TikTok. It does not play video, it does not listen to audio, and a pasted TikTok link gives it nothing more than the text around the video. Ask it to summarize one and you get either a refusal or a confident guess built from the caption.
@@ -62,13 +62,13 @@ The reliable input is a transcript of the audio.
 **The workflow is: link, transcript, paste, one precise question.** It takes under a minute per video.
 
 1. **Copy the TikTok link.** Tap **Share**, then **Copy link**. Only public videos work; private and friends-only videos cannot be transcribed by any tool.
-2. **Get the transcript.** Paste the link into [TranscribeTok](https://transcribetok.com) and click **Get Transcript**. It transcribes the audio itself, so it works even when the creator never turned on captions. You can read two transcripts a day free, with no signup.
+2. **Get the transcript.** Paste the link into [TranscribeTok](https://transcribetok.com) and click **Get Transcript**. It transcribes the audio itself, so it works even when the creator never turned on captions. You can read one transcript a day free with no signup, or two a day with a free account.
 3. **Copy or download it.** A free TranscribeTok account lets you copy the text in one tap or download TXT, DOC or PDF. Plain TXT is the best format for an AI chat.
 4. **Give it to DeepSeek.** Paste the text into a chat, or upload the TXT file. Start with one line of context: who the creator is and what the video is about.
 5. **Ask one specific question.** "Summarize this" works. "List every factual claim in this TikTok and mark which need a source" works better.
 
 <div class="cta-box">
-<strong>Get the text DeepSeek needs.</strong> Read up to two TikTok transcripts a day free, no signup. Create a free account to copy or download as TXT, DOC or PDF. <a href="https://transcribetok.com">→ Get a TikTok transcript at TranscribeTok.com</a>
+<strong>Get the text DeepSeek needs.</strong> Read one TikTok transcript a day free, no signup. Create a free account for two a day and to copy or download as TXT, DOC or PDF. <a href="https://transcribetok.com">→ Get a TikTok transcript at TranscribeTok.com</a>
 </div>
 
 ## DeepSeek's limits for TikTok work
@@ -154,10 +154,10 @@ Yes. Summarizing, translating and restructuring text are core strengths of DeepS
 Public TikTok transcripts carry little risk, but DeepSeek's privacy policy says it stores personal data in the People's Republic of China and may use inputs, including uploaded files, to train its models. Several governments ban DeepSeek on official devices, so check your employer's or client's policy before uploading anything sensitive.
 
 **Is it free to use DeepSeek with TikTok transcripts?**
-Yes. DeepSeek's web chat and app are free to use, and TranscribeTok lets you read two TikTok transcripts a day free with no signup. Copying or downloading the transcript needs a free TranscribeTok account.
+Yes. DeepSeek's web chat and app are free to use, and TranscribeTok lets you read one TikTok transcript a day free with no signup, or two a day with a free account. Copying or downloading the transcript needs a free TranscribeTok account.
 
 ## Give DeepSeek the words
 
 DeepSeek reads far better than it guesses. One step turns any public TikTok into text it can work with.
 
-**[Get a TikTok transcript at TranscribeTok.com](https://transcribetok.com)** — read two a day free with no signup; a free account lets you copy or download.
+**[Get a TikTok transcript at TranscribeTok.com](https://transcribetok.com)** — read one a day free with no signup; a free account gives you two a day and lets you copy or download.

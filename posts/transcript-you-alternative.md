@@ -2,6 +2,7 @@
 title: "Transcript.you Alternative for TikTok: Pricing & Limits"
 description: "Transcript.you does YouTube, TikTok, files, SRT and bulk on a monthly plan. How its free tier and credits compare with TranscribeTok's one-time packs."
 date: "2026-11-02"
+updated: "2026-12-08"
 author: "TranscribeTok Team"
 category: "Comparisons"
 readingTime: "7 min read"
@@ -31,7 +32,7 @@ faqItems:
   - question: "How much does Transcript.you cost?"
     answer: "When checked on 2 November 2026, Transcript.you's Creator plan was $9.99 a month, Pro was $79.99 a year, and Pro+ was $29.99 a month, each with a 7-day free trial that requires a card. Plans include monthly AI credits (200, 250 and 1,250), and the pricing page says one transcription costs 1 credit."
   - question: "Is Transcript.you better than TranscribeTok?"
-    answer: "For many people, yes. Transcript.you covers YouTube, files and TikTok, exports SRT and VTT subtitles, translates into more than 130 languages and accepts 50 links at once. TranscribeTok is the better fit if you only transcribe TikToks, want two free transcripts a day instead of one, or prefer one-time credit packs that never expire over a subscription."
+    answer: "For many people, yes. Transcript.you covers YouTube, files and TikTok, exports SRT and VTT subtitles, translates into more than 130 languages and accepts 50 links at once. TranscribeTok is the better fit if you only transcribe TikToks, want two free transcripts a day with a free account instead of one, or prefer one-time credit packs that never expire over a subscription."
   - question: "Does TranscribeTok export SRT like Transcript.you?"
     answer: "No. TranscribeTok gives you the transcript to copy or download as TXT, DOC or PDF, with or without timestamps, and makes no SRT or VTT subtitle files. If you need a subtitle file to load into an editor such as CapCut or Premiere, Transcript.you's paid plans export SRT and VTT."
 ---
@@ -80,14 +81,14 @@ Two details on Transcript.you's own pages don't line up, and they are worth chec
 
 **TranscribeTok does one thing: it turns a public TikTok link into text, and it charges once rather than monthly.**
 
-- **Free tier:** two TikTok transcripts a day, resetting daily, readable with no account. Transcript.you's free TikTok allowance is one a day.
-- **Account rule:** reading needs no account; copying or downloading as TXT, DOC or PDF needs a free account. A free account does not raise the two-a-day limit.
+- **Free tier:** one TikTok transcript a day readable with no account, or two a day with a free account, resetting daily. Transcript.you's free TikTok allowance is one a day.
+- **Account rule:** reading needs no account; copying or downloading as TXT, DOC or PDF needs a free account. A free account also raises the limit from one to two a day.
 - **Paid:** one-time credit packs, not a subscription: $9 for 100 transcripts, $16 for 500, $34 for 1,500, $59 for 4,000. Credits never expire. Every pack saves transcripts to a library. There is a 30-day money-back guarantee if you have used fewer than 20 transcripts.
 - **Exports:** TXT, DOC and PDF, with or without timestamps, plus one-tap copy. No SRT, no VTT, no translation.
 - **Volume:** one link at a time. There is no bulk import.
 
 <div class="cta-box">
-<strong>Only need TikTok text?</strong> Read up to two TikTok transcripts a day free, no signup. Create a free account to copy or download as TXT, DOC or PDF. Packs start at $9 for 100, one-time, and never expire. <a href="https://transcribetok.com">→ Get a TikTok transcript at TranscribeTok.com</a>
+<strong>Only need TikTok text?</strong> Read one TikTok transcript a day free, no signup. Create a free account for two a day and to copy or download as TXT, DOC or PDF. Packs start at $9 for 100, one-time, and never expire. <a href="https://transcribetok.com">→ Get a TikTok transcript at TranscribeTok.com</a>
 </div>
 
 ## Side by side
@@ -97,7 +98,7 @@ Two details on Transcript.you's own pages don't line up, and they are worth chec
 | | Transcript.you | TranscribeTok |
 |---|---|---|
 | Platforms | YouTube, TikTok, files, several others | TikTok only |
-| Free TikTok transcripts | 1 a day | 2 a day |
+| Free TikTok transcripts | 1 a day | 1/day, no signup; 2/day with free account |
 | Account to read | No | No |
 | Account to download | Yes (free) | Yes (free) |
 | Paid model | Subscription: $9.99/mo, $79.99/yr or $29.99/mo | One-time packs: $9/100, $16/500, $34/1,500, $59/4,000 |
@@ -115,7 +116,7 @@ Two details on Transcript.you's own pages don't line up, and they are worth chec
 
 **Choose Transcript.you if you need subtitles, translation, YouTube or file transcription, or batches of 50.** It is a wider tool, and its bulk TikTok queue saves real time for agencies and researchers working through long lists.
 
-**Choose TranscribeTok if you only transcribe TikToks and your volume comes in bursts.** You get two free a day instead of one, and when you pay, you pay once: no trial card, no renewal, no credits that reset at the end of the month.
+**Choose TranscribeTok if you only transcribe TikToks and your volume comes in bursts.** With a free account you get two free a day instead of one, and when you pay, you pay once: no trial card, no renewal, no credits that reset at the end of the month.
 
 If bulk is the deciding factor, also look at [TokScript](/transcribetok-vs-tokscript), which imports 50 links or a whole public collection, and [Apify](/apify-alternative) for lists of URLs at scale.
 
@@ -145,13 +146,13 @@ Partly. Transcript.you's TikTok page says you can read and copy a transcript fre
 When checked on 2 November 2026, Transcript.you's Creator plan was $9.99 a month, Pro was $79.99 a year, and Pro+ was $29.99 a month, each with a 7-day free trial that requires a card. Plans include monthly AI credits (200, 250 and 1,250), and the pricing page says one transcription costs 1 credit.
 
 **Is Transcript.you better than TranscribeTok?**
-For many people, yes. Transcript.you covers YouTube, files and TikTok, exports SRT and VTT subtitles, translates into more than 130 languages and accepts 50 links at once. TranscribeTok is the better fit if you only transcribe TikToks, want two free transcripts a day instead of one, or prefer one-time credit packs that never expire over a subscription.
+For many people, yes. Transcript.you covers YouTube, files and TikTok, exports SRT and VTT subtitles, translates into more than 130 languages and accepts 50 links at once. TranscribeTok is the better fit if you only transcribe TikToks, want two free transcripts a day with a free account instead of one, or prefer one-time credit packs that never expire over a subscription.
 
 **Does TranscribeTok export SRT like Transcript.you?**
 No. TranscribeTok gives you the transcript to copy or download as TXT, DOC or PDF, with or without timestamps, and makes no SRT or VTT subtitle files. If you need a subtitle file to load into an editor such as CapCut or Premiere, Transcript.you's paid plans export SRT and VTT.
 
 ## If TikTok text is all you need
 
-Paste the link, read the transcript, and pay nothing for the first two each day.
+Paste the link, read the transcript, and pay nothing for the first one each day, or the first two with a free account.
 
-**[Get a TikTok transcript at TranscribeTok.com](https://transcribetok.com)**: no signup to read; a free account to copy or download; one-time packs from $9 for 100.
+**[Get a TikTok transcript at TranscribeTok.com](https://transcribetok.com)**: no signup to read one a day; a free account for two a day and to copy or download; one-time packs from $9 for 100.

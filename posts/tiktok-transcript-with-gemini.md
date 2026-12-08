@@ -2,7 +2,7 @@
 title: "Can Gemini Watch TikTok Videos? The Free Workaround (2026)"
 description: "No: Gemini can't open a TikTok link the way it opens YouTube. Get the transcript free, paste it in, and Gemini summarizes it. Steps and prompts that work."
 date: "2026-09-30"
-updated: "2026-11-30"
+updated: "2026-12-08"
 author: "TranscribeTok Team"
 category: "AI Tools"
 readingTime: "7 min read"
@@ -17,7 +17,7 @@ howToSteps:
   - name: "Copy the TikTok link"
     text: "Tap Share on the video, then Copy link. The video must be public."
   - name: "Get the transcript"
-    text: "Paste the link into transcribetok.com and click Get Transcript. Two a day are free with no signup."
+    text: "Paste the link into transcribetok.com and click Get Transcript. One a day is free with no signup, or two a day with a free account."
   - name: "Copy the plain text"
     text: "Use the version without timestamps unless you want Gemini to reference timings."
   - name: "Paste it into Gemini with one specific instruction"
@@ -32,7 +32,7 @@ faqItems:
   - question: "Why use a transcript instead of uploading the video to Gemini?"
     answer: "A transcript is faster, works on any public TikTok without downloading it, and does not count against Gemini's video upload limit. It also gives Gemini the exact words spoken, which is what matters for summaries, quotes and rewrites. Upload the video only when you need Gemini to describe what is shown on screen."
   - question: "Is it free to summarize a TikTok with Gemini?"
-    answer: "Yes. Gemini's free tier handles pasted text, and TranscribeTok gives two free TikTok transcripts every day with no account. The whole workflow costs nothing for occasional use."
+    answer: "Yes. Gemini's free tier handles pasted text, and TranscribeTok gives one free TikTok transcript a day with no account, or two a day with a free account. The whole workflow costs nothing for occasional use."
   - question: "Does Gemini see the on-screen text in a TikTok?"
     answer: "Not from a transcript. A transcript contains only the spoken audio, so text overlays, stickers and burned-in captions are not included. If the on-screen text matters, upload the video file to Gemini as well, within its video length limits."
 ---
@@ -53,7 +53,7 @@ A transcript removes the guesswork: Gemini works from exactly what was said.
 
 **Step 1: Copy the TikTok link.** Tap **Share**, then **Copy link**. The video has to be public; private and friends-only videos cannot be transcribed by any tool.
 
-**Step 2: Get the transcript.** Paste the link into [TranscribeTok](https://transcribetok.com) and click **Get Transcript**. It transcribes the audio track itself, so it works whether or not the creator turned on TikTok's captions. Two transcripts a day are free, with no account.
+**Step 2: Get the transcript.** Paste the link into [TranscribeTok](https://transcribetok.com) and click **Get Transcript**. It transcribes the audio track itself, so it works whether or not the creator turned on TikTok's captions. One transcript a day is free with no account, or two a day with a free account.
 
 **Step 3: Copy the plain text.** Skip the timestamped version unless you want Gemini to point at specific moments. Timestamps add noise to a summary.
 
@@ -62,7 +62,7 @@ A transcript removes the guesswork: Gemini works from exactly what was said.
 **Step 5: Keep asking.** The transcript stays in the conversation, so you can ask for a summary, then the hook, then a rewrite, without pasting again.
 
 <div class="cta-box">
-<strong>Get the text Gemini needs:</strong> paste any public TikTok link and get the full spoken transcript in seconds. Two free every day, no signup, no card. <a href="https://transcribetok.com">→ Get a free TikTok transcript at TranscribeTok.com</a>
+<strong>Get the text Gemini needs:</strong> paste any public TikTok link and get the full spoken transcript in seconds. One free a day with no signup, or two a day with a free account. No card. <a href="https://transcribetok.com">→ Get a free TikTok transcript at TranscribeTok.com</a>
 </div>
 
 ## When uploading the video to Gemini is better
@@ -84,7 +84,7 @@ The practical rule: **transcript for what was said, video upload for what was sh
 |---|---|---|---|---|
 | Paste the TikTok link | No | No | No | — |
 | Upload the video file | Only if you can download it | Yes | Yes | 5 minutes of video total |
-| Paste the transcript | Yes | Yes | No | Two free transcripts a day |
+| Paste the transcript | Yes | Yes | No | 1/day free, no signup; 2/day with free account |
 
 ## Gemini prompts that work on TikTok transcripts
 
@@ -154,7 +154,7 @@ Yes, if you have the file. The Gemini app accepts video uploads of up to 2 GB ea
 A transcript is faster, works on any public TikTok without downloading it, and does not count against Gemini's video upload limit. It also gives Gemini the exact words spoken, which is what matters for summaries, quotes and rewrites. Upload the video only when you need Gemini to describe what is shown on screen.
 
 **Is it free to summarize a TikTok with Gemini?**
-Yes. Gemini's free tier handles pasted text, and TranscribeTok gives two free TikTok transcripts every day with no account. The whole workflow costs nothing for occasional use.
+Yes. Gemini's free tier handles pasted text, and TranscribeTok gives one free TikTok transcript a day with no account, or two a day with a free account. The whole workflow costs nothing for occasional use.
 
 **Does Gemini see the on-screen text in a TikTok?**
 Not from a transcript. A transcript contains only the spoken audio, so text overlays, stickers and burned-in captions are not included. If the on-screen text matters, upload the video file to Gemini as well, within its video length limits.
@@ -163,4 +163,4 @@ Not from a transcript. A transcript contains only the spoken audio, so text over
 
 Gemini is excellent with text and cannot open TikTok. One step fixes that.
 
-**[Get a free TikTok transcript at TranscribeTok.com](https://transcribetok.com)** — two a day, no signup, no card.
+**[Get a free TikTok transcript at TranscribeTok.com](https://transcribetok.com)** — one a day with no signup, or two a day with a free account. No card.

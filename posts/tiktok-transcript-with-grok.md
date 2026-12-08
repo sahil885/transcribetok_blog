@@ -2,7 +2,7 @@
 title: "TikTok Transcript with Grok: Summarize Any TikTok"
 description: "Grok can search X for reactions to a TikTok but can't hear it from a link. Here's the free way to give Grok the transcript, plus prompts that use its X search."
 date: "2026-09-30"
-updated: "2026-10-30"
+updated: "2026-12-08"
 author: "TranscribeTok Team"
 category: "AI Tools"
 readingTime: "7 min read"
@@ -17,7 +17,7 @@ howToSteps:
   - name: "Copy the TikTok link"
     text: "Tap Share on the video, then Copy link. The video must be public."
   - name: "Get the transcript"
-    text: "Paste the link into transcribetok.com and click Get Transcript. Two a day are free with no signup."
+    text: "Paste the link into transcribetok.com and click Get Transcript. One a day is free with no signup, or two a day with a free account."
   - name: "Paste the transcript into Grok"
     text: "Paste the plain text, not the link, and say what the video is about."
   - name: "Ask Grok to analyse what was said"
@@ -32,7 +32,7 @@ faqItems:
   - question: "What is Grok good for with TikTok transcripts?"
     answer: "Grok's distinctive strength is real-time search of X. Paste a TikTok transcript, get Grok's analysis of what was said, then ask what people on X are saying about the same topic or creator. That combination of the video's actual words and live public reaction is something other assistants do not offer as directly."
   - question: "Is it free to use Grok with TikTok transcripts?"
-    answer: "Grok is available with usage limits on a free tier, and TranscribeTok gives two free TikTok transcripts every day with no account. Occasional use costs nothing; heavy use may run into Grok's free-tier limits."
+    answer: "Grok is available with usage limits on a free tier, and TranscribeTok gives one free TikTok transcript a day with no account, or two a day with a free account. Occasional use costs nothing; heavy use may run into Grok's free-tier limits."
   - question: "Why not just ask Grok to summarize a TikTok from its link?"
     answer: "Because the summary will be built from the caption, hashtags and comments, not the video. Captions and comments often misrepresent what a creator actually said. A transcript gives Grok the exact words, so the summary reflects the video rather than the reaction to it."
 ---
@@ -53,7 +53,7 @@ A TikTok page is a poor source for that approach. The caption is often a joke or
 
 **Step 1: Copy the TikTok link.** **Share**, then **Copy link**. Only public videos can be transcribed by any tool.
 
-**Step 2: Get the transcript.** Paste the link into [TranscribeTok](https://transcribetok.com) and click **Get Transcript**. It transcribes the audio track itself, so it works even when the creator never turned on TikTok's captions. Two free every day, no account.
+**Step 2: Get the transcript.** Paste the link into [TranscribeTok](https://transcribetok.com) and click **Get Transcript**. It transcribes the audio track itself, so it works even when the creator never turned on TikTok's captions. One free a day with no signup, or two a day with a free account.
 
 **Step 3: Paste the text into Grok.** Paste the transcript, not the link, and add one line of context: who the creator is and what the video is about.
 
@@ -62,7 +62,7 @@ A TikTok page is a poor source for that approach. The caption is often a joke or
 **Step 5: Then bring in X.** Once you know what the video actually says, ask Grok what people on X are saying about it.
 
 <div class="cta-box">
-<strong>Get the text Grok needs:</strong> paste any public TikTok link and get the full spoken transcript in seconds. Two free every day, no signup, no card. <a href="https://transcribetok.com">→ Get a free TikTok transcript at TranscribeTok.com</a>
+<strong>Get the text Grok needs:</strong> paste any public TikTok link and get the full spoken transcript in seconds. One free a day with no signup, or two a day with a free account. No card. <a href="https://transcribetok.com">→ Get a free TikTok transcript at TranscribeTok.com</a>
 </div>
 
 ## TikTok in Grok: every input compared
@@ -133,7 +133,7 @@ Grok's chat accepts some video uploads, but third-party testing published in Aug
 Grok's distinctive strength is real-time search of X. Paste a TikTok transcript, get Grok's analysis of what was said, then ask what people on X are saying about the same topic or creator. That combination of the video's actual words and live public reaction is something other assistants do not offer as directly.
 
 **Is it free to use Grok with TikTok transcripts?**
-Grok is available with usage limits on a free tier, and TranscribeTok gives two free TikTok transcripts every day with no account. Occasional use costs nothing; heavy use may run into Grok's free-tier limits.
+Grok is available with usage limits on a free tier, and TranscribeTok gives one free TikTok transcript a day with no account, or two a day with a free account. Occasional use costs nothing; heavy use may run into Grok's free-tier limits.
 
 **Why not just ask Grok to summarize a TikTok from its link?**
 Because the summary will be built from the caption, hashtags and comments, not the video. Captions and comments often misrepresent what a creator actually said. A transcript gives Grok the exact words, so the summary reflects the video rather than the reaction to it.
@@ -142,4 +142,4 @@ Because the summary will be built from the caption, hashtags and comments, not t
 
 Grok is at its best when it knows what the video actually said. One step gets it there.
 
-**[Get a free TikTok transcript at TranscribeTok.com](https://transcribetok.com)** — two a day, no signup, no card.
+**[Get a free TikTok transcript at TranscribeTok.com](https://transcribetok.com)** — one a day with no signup, or two a day with a free account. No card.

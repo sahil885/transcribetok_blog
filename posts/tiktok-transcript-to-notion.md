@@ -2,7 +2,7 @@
 title: "TikTok Transcript to Notion: Build a Searchable Library"
 description: "Get any TikTok's transcript into Notion in under a minute — copy-paste, file import, or a database that makes every video you've saved actually searchable."
 date: "2026-08-08"
-updated: "2026-10-30"
+updated: "2026-12-08"
 author: "TranscribeTok Team"
 category: "Productivity"
 readingTime: "8 min read"
@@ -17,7 +17,7 @@ howToSteps:
   - name: "Copy the TikTok video link"
     text: "Tap the Share arrow on the video and choose Copy link."
   - name: "Transcribe the video"
-    text: "Paste the link into transcribetok.com and click Get Transcript. Two free every day, no account needed."
+    text: "Paste the link into transcribetok.com and click Get Transcript. One free a day with no signup, or two a day with a free account."
   - name: "Copy the transcript text"
     text: "Use the copy button to take the plain text, or download the TXT file if you plan to import rather than paste."
   - name: "Create a Notion database row for the video"
@@ -54,14 +54,14 @@ So the shape of the workflow is fixed: transcribe first, then bring text into No
 For one video, do not overthink it.
 
 1. Tap **Share → Copy link** on the TikTok.
-2. Paste it into [TranscribeTok](https://transcribetok.com) and click **Get Transcript**. Two free every day, no account.
+2. Paste it into [TranscribeTok](https://transcribetok.com) and click **Get Transcript**. One free a day with no signup, or two a day with a free account.
 3. Copy the text.
 4. In Notion, create a page (or a row in your database) and paste it in.
 
 That is it. The text is indexed by Notion search the moment it lands. If the video was worth saving, it is now worth finding.
 
 <div class="cta-box">
-<strong>Get the transcript first:</strong> Paste any TikTok link and get the full spoken text in seconds — two free every day, no signup. <a href="https://transcribetok.com">→ Get a TikTok transcript at TranscribeTok.com</a>
+<strong>Get the transcript first:</strong> Paste any TikTok link and get the full spoken text in seconds — one free a day with no signup, or two a day with a free account. <a href="https://transcribetok.com">→ Get a TikTok transcript at TranscribeTok.com</a>
 </div>
 
 ## Importing a file instead of pasting
@@ -108,7 +108,7 @@ It stops being fine somewhere around a few dozen videos a week, or the moment yo
 
 | What you need | Use this | Trade-off |
 |---|---|---|
-| A handful of videos, saved deliberately | TranscribeTok + manual paste | Free at 2/day, no account, no setup |
+| A handful of videos, saved deliberately | TranscribeTok + manual paste | Free: 1/day with no account, 2/day with a free account; no setup |
 | Many videos in one sitting | TokScript, GetTranscribe | Batch import; account required |
 | Automatic pipeline into Notion | Supadata or Apify + Make, Zapier or n8n | Real automation; needs building and paying for |
 | A whole creator's back catalogue | TokScript collection import | One link pulls a full playlist |

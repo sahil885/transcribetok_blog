@@ -2,7 +2,7 @@
 title: "TikTok Script Extractor: Get Any Video's Script Free"
 description: "A TikTok script extractor pulls the spoken words out of a video as text. How to extract any public TikTok script free in seconds, and what it cannot capture."
 date: "2026-08-17"
-updated: "2026-12-02"
+updated: "2026-12-08"
 author: "TranscribeTok Team"
 category: "How-To"
 readingTime: "7 min read"
@@ -26,7 +26,7 @@ faqItems:
   - question: "What is a TikTok script extractor?"
     answer: "A TikTok script extractor is a tool that takes a public TikTok video link and returns the words spoken in the video as plain text. It works by transcribing the audio track, which means it returns a script whether or not the creator ever turned on TikTok's captions. TikTok itself provides no way to copy, export or download a video's script."
   - question: "Can I get the script of a TikTok video for free?"
-    answer: "Yes. TranscribeTok shows two full scripts a day free with no account and no card (a free account lets you copy or download them), and several competing tools have free tiers of their own. Paste the video link, wait a few seconds, copy the text. The main limits across every tool are that the video must be public and that only spoken audio is captured."
+    answer: "Yes. TranscribeTok shows one full script a day free with no account and no card (a free account gives you two a day and lets you copy or download them), and several competing tools have free tiers of their own. Paste the video link, wait a few seconds, copy the text. The main limits across every tool are that the video must be public and that only spoken audio is captured."
   - question: "Does a script extractor capture the text written on the screen?"
     answer: "No. Text a creator types onto a video is a rendered graphic, not data, so transcription never picks it up. Extraction reads the audio track only. If a TikTok carries its message in typed overlays with music underneath and no voiceover, the extracted script will come back empty or near-empty, and you will have to watch the video."
   - question: "Is it legal to extract a script from someone else's TikTok?"
@@ -43,12 +43,12 @@ A TikTok script extractor takes a public video link and returns the spoken words
 
 Copy the video link — tap **Share**, then **Copy link**, or grab the URL from the address bar on desktop. Paste it into [TranscribeTok](https://transcribetok.com) and the tool transcribes the audio and returns the script in a few seconds.
 
-Two scripts a day are free, with no account, no email and no card. Beyond that, one-time credit packs start at $9 for 100 scripts; credits never expire, there is no subscription, and no credit is charged when a video turns out to have no spoken audio.
+One script a day is free with no account, no email and no card, or two a day with a free account. Beyond that, one-time credit packs start at $9 for 100 scripts; credits never expire, there is no subscription, and no credit is charged when a video turns out to have no spoken audio.
 
 You can copy the script in one tap or download it as TXT, DOC or PDF, with or without timestamps. Pick TXT if you are pasting the script somewhere, DOC or PDF if it needs to look like a document, and turn timestamps on if you want to see when each line is said. TranscribeTok does not produce subtitle files (no SRT or VTT). [Which export format to choose](/how-to-get-a-tiktok-transcript) covers the trade-offs, and [scripts with timestamps](/tiktok-transcript-with-timestamps) covers what the timing actually looks like.
 
 <div class="cta-box">
-<strong>Extract a TikTok script right now.</strong> Paste any public TikTok link and get the full spoken script in seconds. Two free every day, no signup, no card. <a href="https://transcribetok.com">→ Extract a TikTok script at TranscribeTok.com</a>
+<strong>Extract a TikTok script right now.</strong> Paste any public TikTok link and get the full spoken script in seconds. One free a day with no signup, or two a day with a free account. No card. <a href="https://transcribetok.com">→ Extract a TikTok script at TranscribeTok.com</a>
 </div>
 
 ## What "script" means here, precisely
@@ -114,7 +114,7 @@ TikTok's largest markets are not English-speaking, so this matters more than it 
 A tool that takes a public TikTok link and returns the words spoken in the video as text, by transcribing the audio track. It works whether or not the creator enabled TikTok's captions.
 
 **Can I get a TikTok script for free?**
-Yes — TranscribeTok gives two full scripts a day with no account and no card, and other tools have free tiers. The video must be public.
+Yes — TranscribeTok gives one full script a day with no account and no card, or two a day with a free account, and other tools have free tiers. The video must be public.
 
 **Does it capture on-screen text?**
 No. Typed overlays are rendered graphics, not data. Extraction reads audio only, so a text-led video with no voiceover returns an empty script.

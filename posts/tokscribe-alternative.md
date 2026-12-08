@@ -2,7 +2,7 @@
 title: "TokScribe Review 2026: Free TikTok Transcripts, Public Archive"
 description: "TokScribe.com transcribes TikToks free, even in bulk, but free transcripts go into a public archive. What it does well, its limits, and a private option."
 date: "2026-09-07"
-updated: "2026-11-30"
+updated: "2026-12-08"
 author: "TranscribeTok Team"
 category: "Comparisons"
 readingTime: "7 min read"
@@ -32,7 +32,7 @@ faqItems:
   - question: "Does TokScribe do bulk TikTok transcription?"
     answer: "Yes. Signed-in TokScribe users can paste up to 50 URLs at once on its bulk import page and export the results as a ZIP. TranscribeTok has no bulk mode and processes one video at a time."
   - question: "What is the best TokScribe alternative?"
-    answer: "For private, one-at-a-time transcripts with published pricing, TranscribeTok is the closest alternative: two free transcripts a day with no account, then one-time credit packs from $9 for 100 transcripts. For bulk and JSON output, TokScribe itself is currently the stronger free tool."
+    answer: "For private, one-at-a-time transcripts with published pricing, TranscribeTok is the closest alternative: one free transcript a day with no account or two with a free account, then one-time credit packs from $9 for 100 transcripts. For bulk and JSON output, TokScribe itself is currently the stronger free tool."
   - question: "Which is more accurate, TokScribe or TranscribeTok?"
     answer: "Both transcribe the audio track rather than TikTok's caption data, and both land in the mid-to-high 90s on clear speech. Accuracy differences between speech-to-text tools are far smaller than the differences in what happens to your transcript afterwards."
 ---
@@ -58,7 +58,7 @@ That is a deliberate product decision, not a bug — the archive is what makes T
 TranscribeTok does not publish transcripts. Paid accounts keep them in a personal library; free transcripts are simply returned to you.
 
 <div class="cta-box">
-<strong>Try the free tier right now.</strong> Paste any public TikTok link and get the full spoken transcript in seconds. Two free every day, resets daily, no signup and no card. <a href="https://transcribetok.com">→ Get a free TikTok transcript at TranscribeTok.com</a>
+<strong>Try the free tier right now.</strong> Paste any public TikTok link and get the full spoken transcript in seconds. One free a day with no signup, or two a day with a free account. Resets daily, no card. <a href="https://transcribetok.com">→ Get a free TikTok transcript at TranscribeTok.com</a>
 </div>
 
 ## Where TokScribe is clearly better
@@ -87,10 +87,10 @@ TranscribeTok does not publish transcripts. Paid accounts keep them in a persona
 
 | | TokScribe | TranscribeTok |
 |---|---|---|
-| **Price** | Free, all features, "limited time offer" | Free 2/day; packs $9–$59 one-time |
+| **Price** | Free, all features, "limited time offer" | Free 1/day, no signup; 2/day with free account; packs $9–$59 one-time |
 | **Pricing page** | None published | Published, fixed |
 | **Account needed** | No for basic; yes for AI, bulk, HD | No, ever |
-| **Free allowance shape** | Unlimited while the offer lasts | 2 per day, resets daily |
+| **Free allowance shape** | Unlimited while the offer lasts | 1/day, no signup; 2/day with free account; resets daily |
 | **Transcripts public?** | **Yes — public searchable archive** | No |
 | **Bulk** | Up to 50 URLs per batch | One video at a time |
 | **Export formats** | TXT, SRT, VTT, JSON (+ ZIP) | TXT, DOC, PDF |
@@ -109,7 +109,7 @@ Read that honestly and TokScribe wins most rows. The two rows it loses are the t
 
 **Use TokScribe if** you are researching competitors at volume, you need JSON, SRT or VTT, you want the video file as well as the text, or you want AI hook and script tooling without paying for it. Nothing about transcribing public viral content requires privacy, and for that job TokScribe is the better free tool today.
 
-**Use TranscribeTok if** the transcript must not appear on a public page, if you need a Word document (DOC) or PDF, or if you are picking a tool you want to still cost the same in twelve months. Also use it if you simply want two transcripts today without creating an account — that path stays open indefinitely.
+**Use TranscribeTok if** the transcript must not appear on a public page, if you need a Word document (DOC) or PDF, or if you are picking a tool you want to still cost the same in twelve months. Also use it if you simply want a transcript today without creating an account — one a day stays open indefinitely, and a free account makes it two.
 
 **Use both** if you are doing competitor research in bulk and client work privately. They are not really the same product.
 
@@ -139,7 +139,7 @@ TokScribe operates a public archive. Its homepage lists recent transcriptions wi
 Yes. Signed-in TokScribe users can paste up to 50 URLs at once on its bulk import page and export the results as a ZIP. TranscribeTok has no bulk mode and processes one video at a time.
 
 **What is the best TokScribe alternative?**
-For private, one-at-a-time transcripts with published pricing, TranscribeTok is the closest alternative: two free transcripts a day with no account, then one-time credit packs from $9 for 100 transcripts. For bulk and JSON output, TokScribe itself is currently the stronger free tool.
+For private, one-at-a-time transcripts with published pricing, TranscribeTok is the closest alternative: one free transcript a day with no account or two with a free account, then one-time credit packs from $9 for 100 transcripts. For bulk and JSON output, TokScribe itself is currently the stronger free tool.
 
 **Which is more accurate, TokScribe or TranscribeTok?**
 Both transcribe the audio track rather than TikTok's caption data, and both land in the mid-to-high 90s on clear speech. Accuracy differences between speech-to-text tools are far smaller than the differences in what happens to your transcript afterwards.
@@ -148,4 +148,4 @@ Both transcribe the audio track rather than TikTok's caption data, and both land
 
 Take a TikTok you would transcribe anyway and run it through both. TokScribe will show you more features; TranscribeTok will show you a transcript and then get out of the way.
 
-**[Get a free TikTok transcript at TranscribeTok.com](https://transcribetok.com)** — two a day, no signup, no card.
+**[Get a free TikTok transcript at TranscribeTok.com](https://transcribetok.com)** — one a day with no signup, or two a day with a free account. No card.

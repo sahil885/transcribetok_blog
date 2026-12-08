@@ -2,7 +2,7 @@
 title: "TikTok Hooks Swipe File: Competitor Research From Transcripts"
 description: "Build a TikTok hooks swipe file from competitor transcripts: the research workflow marketers use, what it costs per video, and where transcripts fall short."
 date: "2026-10-17"
-updated: "2026-12-02"
+updated: "2026-12-08"
 author: "TranscribeTok Team"
 category: "Use Cases"
 readingTime: "8 min read"
@@ -30,7 +30,7 @@ faqItems:
   - question: "How many TikTok videos should a marketer transcribe for competitor research?"
     answer: "Ten to thirty per competitor or per theme is enough for TikTok competitor research. Fewer than ten and you mistake noise for a pattern; beyond thirty the returns drop because short-form scripts in one category converge quickly. Reading depth matters more than volume."
   - question: "How much does it cost to transcribe 100 TikTok videos?"
-    answer: "On TranscribeTok, 100 TikTok transcripts cost $9 as a one-time credit pack, with credits that never expire and a saved transcript library included. The free tier covers two transcripts a day, so a ten-video audit can also be done free over five days. TranscribeTok processes one link at a time and has no bulk import."
+    answer: "On TranscribeTok, 100 TikTok transcripts cost $9 as a one-time credit pack, with credits that never expire and a saved transcript library included. The free tier covers one transcript a day with no signup, or two a day with a free account, so a ten-video audit can also be done free over five days with an account. TranscribeTok processes one link at a time and has no bulk import."
   - question: "Does a TikTok transcript include the on-screen text hook?"
     answer: "No. A TikTok transcript captures only the spoken audio. Text typed onto the video is a rendered graphic, so a text-only hook never appears in the transcript, and videos with music and captions but no voice return little or nothing. Those videos still have to be watched."
   - question: "Is it legal to transcribe a competitor's TikTok videos for research?"
@@ -74,7 +74,7 @@ Transcribe ten to thirty videos per competitor, not a hundred. Ten read closely 
 If you want the archive to stay useful past this quarter, [moving transcripts into Notion](/tiktok-transcript-to-notion) shows a database structure with one row per video and the hook in its own field.
 
 <div class="cta-box">
-<strong>Start your hooks swipe file with one video.</strong> Read up to two TikTok transcripts a day free, no signup. Create a free account to copy or download as TXT, DOC or PDF. <a href="https://transcribetok.com">→ Get a TikTok transcript at TranscribeTok.com</a>
+<strong>Start your hooks swipe file with one video.</strong> Read one TikTok transcript a day free, no signup. Create a free account for two a day and to copy or download as TXT, DOC or PDF. <a href="https://transcribetok.com">→ Get a TikTok transcript at TranscribeTok.com</a>
 </div>
 
 ## What competitor research costs, by tool
@@ -83,7 +83,7 @@ A 30-video audit costs nothing if you spread it over fifteen days, or $9 if you 
 
 | Tool | How you add videos | Free allowance | Paid price | Best for |
 |---|---|---|---|---|
-| **TranscribeTok** | One public link at a time | 2 a day, resets daily; reading needs no account, copying or downloading needs a free account | $9 / 100, $16 / 500, $34 / 1,500, $59 / 4,000, one-time, credits never expire, library included | One marketer auditing 10–30 videos per competitor |
+| **TranscribeTok** | One public link at a time | 1/day, no signup; 2/day with free account; resets daily; copying or downloading needs a free account | $9 / 100, $16 / 500, $34 / 1,500, $59 / 4,000, one-time, credits never expire, library included | One marketer auditing 10–30 videos per competitor |
 | **TokScript** | Bulk import across TikTok, Reels and Shorts | 5 a day with an account | $10 / month, $39 / year or $199 lifetime | Teams researching many creators at once |
 | **TokCaption** | Bulk import of 50 videos on paid plans | 5 a day | $9 / month or $69 / year, "unlimited transcripts" | Caption-track extraction at volume; returns nothing when a video has no captions |
 | **Apify TikTok Transcript Extractor** | Lists of URLs via a console or API | $5 of usage a month | Per 1,000 videos, from $3.70 on the free plan | Hundreds or thousands of videos into a spreadsheet |
@@ -132,7 +132,7 @@ A document of the opening lines from high-performing TikTok videos, collected so
 Ten to thirty per competitor or per theme. Fewer than ten and you mistake noise for a pattern; beyond thirty the returns drop because short-form scripts in one category converge quickly.
 
 **How much does it cost to transcribe 100 TikTok videos?**
-On TranscribeTok, $9 as a one-time credit pack, with credits that never expire and a saved transcript library included. The free tier covers two a day, so a ten-video audit can be done free over five days. TranscribeTok processes one link at a time and has no bulk import.
+On TranscribeTok, $9 as a one-time credit pack, with credits that never expire and a saved transcript library included. The free tier covers one a day with no signup, or two a day with a free account, so a ten-video audit can be done free over five days with an account. TranscribeTok processes one link at a time and has no bulk import.
 
 **Does a TikTok transcript include the on-screen text hook?**
 No. A transcript captures only the spoken audio. Text typed onto the video is a rendered graphic, so a text-only hook never appears, and videos with music but no voice return little or nothing.

@@ -2,7 +2,7 @@
 title: "TikTok Content Audit: Transcribe Your Top and Bottom Videos"
 description: "Run a TikTok content audit on what your videos actually said: transcribe your top and bottom performers, compare hooks, claims and CTAs. Cost: $9 per 100."
 date: "2026-10-26"
-updated: "2026-11-02"
+updated: "2026-12-08"
 author: "TranscribeTok Team"
 category: "Use Cases"
 readingTime: "8 min read"
@@ -30,7 +30,7 @@ faqItems:
   - question: "How many videos should a TikTok audit include?"
     answer: "A common approach is to review your top 50 and bottom 50 videos for the period, 100 in total. Smaller accounts can audit fewer, but keep an even mix of high and low performers, because the comparison between the two groups is where the findings come from."
   - question: "How much does it cost to transcribe 100 TikTok videos for an audit?"
-    answer: "On TranscribeTok, 100 TikTok transcripts cost $9 as a one-time credit pack. Credits never expire and the pack includes a library that saves every transcript. The free tier allows two transcripts a day, which suits spot checks rather than a full audit."
+    answer: "On TranscribeTok, 100 TikTok transcripts cost $9 as a one-time credit pack. Credits never expire and the pack includes a library that saves every transcript. The free tier allows one transcript a day with no signup, or two a day with a free account, which suits spot checks rather than a full audit."
   - question: "Does TikTok analytics show what was said in each video?"
     answer: "No. TikTok Studio analytics reports performance numbers such as views, average watch time, watched-full-video rate and traffic sources, but it has no transcript, script or spoken-word data. TikTok's auto-captions can be watched but cannot be copied, exported or downloaded, so the spoken content has to be transcribed separately."
   - question: "Can I transcribe a whole TikTok profile at once for an audit?"
@@ -62,7 +62,7 @@ So the most actionable part of short-form video, the script, is the one part a s
 On a credit pack, every transcript is also saved to your TranscribeTok library, so next quarter's audit starts with this quarter's scripts already filed.
 
 <div class="cta-box">
-<strong>Start the audit with your best video.</strong> Read up to two TikTok transcripts a day free, no signup. Create a free account to copy or download as TXT, DOC or PDF. A full 100-video audit is $9, one-time. <a href="https://transcribetok.com">→ Get a TikTok transcript at TranscribeTok.com</a>
+<strong>Start the audit with your best video.</strong> Read one TikTok transcript a day free, no signup. Create a free account for two a day and to copy or download as TXT, DOC or PDF. A full 100-video audit is $9, one-time. <a href="https://transcribetok.com">→ Get a TikTok transcript at TranscribeTok.com</a>
 </div>
 
 ## What to look for in the transcripts
@@ -86,7 +86,7 @@ For a deeper method on hooks specifically, our [TikTok hooks swipe file guide](/
 | Method | 100-video audit cost | How videos go in | Best for |
 |---|---|---|---|
 | **Watch and take notes** | Free, roughly a full working day | Manually | One-off reviews of under 20 videos |
-| **TranscribeTok free tier** | Free, but 2 a day means 50 days | One link at a time | Spot-checking a few videos a week |
+| **TranscribeTok free tier** | Free, but 2 a day with a free account means 50 days | One link at a time | Spot-checking a few videos a week |
 | **TranscribeTok credit pack** | $9 one-time for 100 ($16 for 500); credits never expire; library included | One link at a time | One social media manager auditing one to a few brand accounts per quarter |
 | **TokScript** | $10 a month, $39 a year or $199 lifetime | Bulk import across TikTok, Reels and Shorts | Teams auditing several profiles at once |
 | **Apify TikTok transcript actors** | Usage-based, priced per 1,000 videos | Lists of URLs via console or API | Agencies pulling hundreds of videos into spreadsheets |
@@ -131,7 +131,7 @@ A TikTok content audit is a structured review of a brand's published TikTok vide
 A common approach is to review your top 50 and bottom 50 videos for the period, 100 in total. Smaller accounts can audit fewer, but keep an even mix of high and low performers, because the comparison between the two groups is where the findings come from.
 
 **How much does it cost to transcribe 100 TikTok videos for an audit?**
-On TranscribeTok, 100 TikTok transcripts cost $9 as a one-time credit pack. Credits never expire and the pack includes a library that saves every transcript. The free tier allows two transcripts a day, which suits spot checks rather than a full audit.
+On TranscribeTok, 100 TikTok transcripts cost $9 as a one-time credit pack. Credits never expire and the pack includes a library that saves every transcript. The free tier allows one transcript a day with no signup, or two a day with a free account, which suits spot checks rather than a full audit.
 
 **Does TikTok analytics show what was said in each video?**
 No. TikTok Studio analytics reports performance numbers such as views, average watch time, watched-full-video rate and traffic sources, but it has no transcript, script or spoken-word data. TikTok's auto-captions can be watched but cannot be copied, exported or downloaded, so the spoken content has to be transcribed separately.
@@ -143,4 +143,4 @@ Not with TranscribeTok, which processes one public video link at a time and has 
 
 The numbers tell you which videos worked. The transcripts tell you why.
 
-**[Get a TikTok transcript at TranscribeTok.com](https://transcribetok.com)** — read two a day free with no signup; a free account lets you copy or download; $9 covers a 100-video audit.
+**[Get a TikTok transcript at TranscribeTok.com](https://transcribetok.com)** — read one a day free with no signup; a free account gives you two a day and lets you copy or download; $9 covers a 100-video audit.

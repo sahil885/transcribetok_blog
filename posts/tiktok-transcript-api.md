@@ -2,7 +2,7 @@
 title: "TikTok Transcript API: The 2026 Options, Priced"
 description: "TikTok has no official transcript endpoint and TranscribeTok has no API. Here is what Supadata, Apify and GetTranscribe actually cost, and which one to pick."
 date: "2026-08-24"
-updated: "2026-10-30"
+updated: "2026-12-08"
 author: "TranscribeTok Team"
 category: "Developer Guides"
 readingTime: "8 min read"
@@ -116,7 +116,7 @@ GetTranscribe is a product first and an API second. API access ships with the Pr
 The reason to choose it: the same account gives you a browser interface, a Chrome extension, an iOS app and a searchable library, so a non-technical colleague can use the thing your pipeline is built on. We cover the product side in [TranscribeTok vs GetTranscribe](/transcribetok-vs-gettranscribe). Its free tier is the weakest of the three: **2 video analyses in total, not per month.**
 
 <div class="cta-box">
-<strong>Only need a few transcripts?</strong> Paste any public TikTok link and read the full text in seconds. Two free every day, no signup, no card, no integration work. <a href="https://transcribetok.com">→ Get a TikTok transcript at TranscribeTok.com</a>
+<strong>Only need a few transcripts?</strong> Paste any public TikTok link and read the full text in seconds. One free a day with no signup, or two a day with a free account. No card, no integration work. <a href="https://transcribetok.com">→ Get a TikTok transcript at TranscribeTok.com</a>
 </div>
 
 ## The cost nobody prices in: caption coverage
@@ -176,4 +176,4 @@ Because TikTok never generated captions for them. Auto-caption coverage averages
 
 ---
 
-**Not building anything?** If you just need to read what a TikTok video says, skip the API entirely. [TranscribeTok](https://transcribetok.com) turns any public TikTok link into text in seconds — two free every day, no signup, no card.
+**Not building anything?** If you just need to read what a TikTok video says, skip the API entirely. [TranscribeTok](https://transcribetok.com) turns any public TikTok link into text in seconds — one free a day with no signup, or two a day with a free account. No card.

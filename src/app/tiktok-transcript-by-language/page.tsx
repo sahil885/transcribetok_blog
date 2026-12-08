@@ -211,8 +211,8 @@ export default function ByLanguagePage() {
               Get a TikTok transcript in any language
             </p>
             <p className="text-xs text-gray-500 mt-0.5">
-              2 free transcripts a day · No signup · Copy or download as TXT,
-              DOC or PDF
+              1 free transcript a day with no signup · 2 a day with a free account ·
+              Free account to copy or download as TXT, DOC or PDF
             </p>
           </div>
           <a
@@ -238,8 +238,8 @@ export default function ByLanguagePage() {
           </p>
           <p>
             Every guide below covers the same workflow — paste a public TikTok
-            link, get the spoken text in seconds, two free every day with no
-            account — and then explains the failure modes particular to that
+            link, get the spoken text in seconds, one free a day with no
+            account or two a day with a free account — and then explains the failure modes particular to that
             language. If you are new to this, start with{" "}
             <Link href="/how-to-get-a-tiktok-transcript">
               how to get a TikTok transcript
@@ -360,7 +360,8 @@ export default function ByLanguagePage() {
           </p>
           <p className="text-sm text-gray-500 mb-5">
             Paste any public TikTok link and get the full spoken text in
-            seconds. Two free transcripts every day, no account required.
+            seconds. One free transcript a day with no signup, or two a day with a
+            free account.
           </p>
           <a
             href="https://transcribetok.com"

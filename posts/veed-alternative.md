@@ -1,7 +1,8 @@
 ---
 title: "VEED Alternative for TikTok Transcripts (2026)"
-description: "VEED transcribes TikToks inside a video editor, but TXT, SRT and VTT exports need a paid plan. A VEED alternative for TikTok text: 2 free a day, $9 per 100."
+description: "VEED transcribes TikToks inside a video editor, but TXT, SRT and VTT exports need a paid plan. A VEED alternative for TikTok text: free daily, $9 per 100."
 date: "2026-11-30"
+updated: "2026-12-08"
 author: "TranscribeTok Team"
 category: "Comparisons"
 readingTime: "7 min read"
@@ -18,7 +19,7 @@ howToSteps:
   - name: "Check which file you need"
     text: "VEED exports TXT, SRT and VTT on paid plans only. TranscribeTok downloads TXT, DOC or PDF with a free account and makes no subtitle files."
   - name: "Count your TikToks per month"
-    text: "A few a day fits TranscribeTok's free tier of two transcripts a day. Hundreds a month with subtitle files favours a VEED subscription."
+    text: "One or two a day fits TranscribeTok's free tier: one transcript a day with no signup, or two with a free account. Hundreds a month with subtitle files favours a VEED subscription."
   - name: "Pick the payment model"
     text: "VEED charges per user per month. TranscribeTok sells one-time credit packs from $9 for 100 transcripts that never expire."
 faqItems:
@@ -29,7 +30,7 @@ faqItems:
   - question: "How much does VEED cost?"
     answer: "VEED charges per user per month and shows prices in local currency. Checked from Australia on 30 November 2026, Creator cost AU$35 a month, or AU$17 a month billed yearly, with 10 hours of subtitles a month; Pro cost AU$70 a month, or AU$35 billed yearly, with unlimited subtitles under a 50-hour fair-use limit. The Free plan exports at 720p with a watermark."
   - question: "What is the best VEED alternative for TikTok transcripts?"
-    answer: "For reading or saving the words from public TikToks, TranscribeTok is a simpler VEED alternative: paste a link, read the transcript with no account, and use a free account to copy or download it as TXT, DOC or PDF. It allows two transcripts a day free and sells one-time packs from $9 for 100. VEED remains the better choice for subtitled video and SRT files."
+    answer: "For reading or saving the words from public TikToks, TranscribeTok is a simpler VEED alternative: paste a link, read the transcript with no account, and use a free account to copy or download it as TXT, DOC or PDF. It allows one transcript a day free with no signup, or two a day with a free account, and sells one-time packs from $9 for 100. VEED remains the better choice for subtitled video and SRT files."
   - question: "Does TranscribeTok export SRT files like VEED?"
     answer: "No. TranscribeTok downloads TikTok transcripts as TXT, DOC or PDF, with or without timestamps, and makes no SRT or VTT subtitle files. If you need a subtitle file, VEED's paid plans or another subtitle tool is the right choice."
 ---
@@ -46,7 +47,7 @@ This comparison is for the second group. VEED is a capable editor with good subt
 |---|---|---|
 | What it is | Online video editor with AI subtitles, translation and avatars | TikTok link-to-text tool |
 | Input | Paste a TikTok link or upload a video file | Paste one public TikTok link at a time |
-| Free allowance | "Limited monthly quota" (not quantified on the tool page) | 2 transcripts a day, resets daily |
+| Free allowance | "Limited monthly quota" (not quantified on the tool page) | 1/day, no signup; 2/day with free account; resets daily |
 | Free text download | No; TXT, SRT and VTT need a paid plan | Yes, TXT, DOC or PDF with a free account |
 | Free video export | Up to 10 minutes, 720p, watermarked | Not applicable; no video output |
 | Account | Sign-up for saving and paid plans | None to read; free account to copy or download |
@@ -83,10 +84,10 @@ Credits and translation minutes on VEED's plans do not roll over, according to t
 2. Paste it into [TranscribeTok](https://transcribetok.com) and read the transcript, no account needed.
 3. Create a free account to copy it or download it as TXT, DOC or PDF, with or without timestamps.
 
-You can read two transcripts a day free, and the allowance resets every day rather than running out for good. A free account unlocks copying and downloading but does not raise the two-a-day limit. Our full [guide to getting a TikTok transcript](/how-to-get-a-tiktok-transcript) covers mobile, accuracy and what a transcript leaves out.
+You can read one transcript a day free with no signup, and the allowance resets every day rather than running out for good. A free account raises it to two a day and unlocks copying and downloading. Our full [guide to getting a TikTok transcript](/how-to-get-a-tiktok-transcript) covers mobile, accuracy and what a transcript leaves out.
 
 <div class="cta-box">
-<strong>Need the words, not the editor?</strong> Read up to two TikTok transcripts a day free, no signup. Create a free account to copy or download as TXT, DOC or PDF. <a href="https://transcribetok.com">→ Paste a TikTok link at TranscribeTok.com</a>
+<strong>Need the words, not the editor?</strong> Read one TikTok transcript a day free, no signup. Create a free account for two a day and to copy or download as TXT, DOC or PDF. <a href="https://transcribetok.com">→ Paste a TikTok link at TranscribeTok.com</a>
 </div>
 
 ## Cost if you need many TikTok transcripts
@@ -95,7 +96,7 @@ You can read two transcripts a day free, and the allowance resets every day rath
 
 | Your need | VEED | TranscribeTok |
 |---|---|---|
-| Read a few TikToks a week | Free plan, but no text download | Free, two a day |
+| Read a few TikToks a week | Free plan, but no text download | Free: 1 a day, or 2 with a free account |
 | 100 transcripts, once | Creator for a month (AU$35) | $9 once |
 | 500 transcripts over a semester | Creator for several months | $16 once |
 | Several hundred every month, with SRT | Creator or Pro, ongoing | Not suitable: no SRT |
@@ -114,7 +115,7 @@ TranscribeTok processes one link at a time. For true bulk, such as a creator's w
 
 ## Verdict
 
-**Choose VEED if you are making video; choose TranscribeTok if you are collecting words.** VEED is the stronger product for subtitling, translating and exporting finished clips, and for teams that need SRT or VTT files every month. TranscribeTok is the better fit for marketers, researchers, students and anyone who needs the text of many TikToks without a subscription: two free a day, $9 for 100 when the work grows, credits that never expire, and a saved transcript library with any pack.
+**Choose VEED if you are making video; choose TranscribeTok if you are collecting words.** VEED is the stronger product for subtitling, translating and exporting finished clips, and for teams that need SRT or VTT files every month. TranscribeTok is the better fit for marketers, researchers, students and anyone who needs the text of many TikToks without a subscription: one free a day with no signup or two with a free account, $9 for 100 when the work grows, credits that never expire, and a saved transcript library with any pack.
 
 TranscribeTok handles any spoken language TikTok carries. See the [TikTok transcript by language hub](/tiktok-transcript-by-language), or go straight to [Spanish](/spanish-tiktok-transcript) or [Indonesian](/indonesian-tiktok-transcript) TikTok transcripts.
 
@@ -137,7 +138,7 @@ Yes. VEED accepts a pasted TikTok link or an uploaded file, generates subtitles 
 VEED charges per user per month in local currency. From Australia on 30 November 2026, Creator was AU$35 a month (AU$17 billed yearly) and Pro AU$70 a month (AU$35 billed yearly). The Free plan exports at 720p with a watermark.
 
 **What is the best VEED alternative for TikTok transcripts?**
-For the words from public TikToks, TranscribeTok: read two transcripts a day free with no account, copy or download as TXT, DOC or PDF with a free account, and buy one-time packs from $9 for 100. For subtitled video and SRT files, VEED remains the better tool.
+For the words from public TikToks, TranscribeTok: read one transcript a day free with no account, or two a day and copy or download as TXT, DOC or PDF with a free account, and buy one-time packs from $9 for 100. For subtitled video and SRT files, VEED remains the better tool.
 
 **Does TranscribeTok export SRT files like VEED?**
 No. TranscribeTok downloads TXT, DOC or PDF, with or without timestamps, and makes no SRT or VTT files.

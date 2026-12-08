@@ -86,7 +86,7 @@ export default function Home() {
           className="inline-flex items-center gap-2 mt-6 text-white font-semibold px-6 py-3 rounded-full transition-opacity hover:opacity-90 text-sm"
           style={{ backgroundColor: "var(--brand)" }}
         >
-          Try TranscribeTok — 2 Free Transcripts Daily →
+          Try TranscribeTok — Free Transcripts Daily →
         </a>
       </div>
 
@@ -174,8 +174,8 @@ export default function Home() {
             Transcribing more than a couple a day?
           </h2>
           <p className="text-sm text-cyan-800/90 max-w-xl">
-            Reading two free transcripts a day needs no account; a free account
-            lets you copy or download them. Paid plans keep
+            Reading one free transcript a day needs no account; a free account
+            gives you two a day and lets you copy or download them. Paid plans keep
             every transcript saved in your library, so you can come back to a
             script weeks later instead of transcribing the same video twice.
           </p>
@@ -196,8 +196,8 @@ export default function Home() {
           Ready to get your transcript?
         </h2>
         <p className="text-gray-500 mb-6 text-sm">
-          Paste any TikTok link and get the full transcript in seconds. Two free
-          every day, no account required.
+          Paste any TikTok link and get the full transcript in seconds. One free
+          a day with no signup, or two a day with a free account.
         </p>
         <a
           href="https://transcribetok.com"

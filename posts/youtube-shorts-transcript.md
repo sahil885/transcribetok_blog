@@ -2,7 +2,7 @@
 title: "YouTube Shorts Transcript: How to Get One in 2026"
 description: "YouTube captions nearly every Short but hides the transcript panel in the Shorts player. Here are four ways to get the text out, and which one to use."
 date: "2026-09-21"
-updated: "2026-11-08"
+updated: "2026-12-08"
 author: "TranscribeTok Team"
 altCta:
   title: "Get a YouTube Shorts transcript in one paste"
@@ -10,7 +10,7 @@ altCta:
   label: "Open YTTranscript →"
   href: "https://yttranscript.app/?utm_source=transcribetok-blog&utm_medium=referral&utm_campaign=youtube-shorts-transcript"
   bottomTitle: "Need the transcript of a Short?"
-  bottomText: "Paste the Short's link into YTTranscript, the YouTube tool from the team behind TranscribeTok. For TikToks, TranscribeTok gives two free transcripts a day."
+  bottomText: "Paste the Short's link into YTTranscript, the YouTube tool from the team behind TranscribeTok. For TikToks, TranscribeTok gives one free transcript a day with no signup, or two with a free account."
 category: "Guide"
 readingTime: "8 min read"
 keywords:
@@ -104,7 +104,7 @@ If the Short genuinely has no caption track — music-led, no speech, or caption
 The fallback is speech recognition on the audio: download the video and run it through Whisper locally, or through any general transcription service. Slower to set up, works regardless of caption status.
 
 <div class="cta-box">
-<strong>It is a TikTok you need, not a Short?</strong> Paste any public TikTok link and get the full spoken transcript in seconds. Two free every day, resets daily, no signup and no card. <a href="https://transcribetok.com">→ Get a free TikTok transcript at TranscribeTok.com</a>
+<strong>It is a TikTok you need, not a Short?</strong> Paste any public TikTok link and get the full spoken transcript in seconds. One free a day with no signup, or two a day with a free account. Resets daily, no card. <a href="https://transcribetok.com">→ Get a free TikTok transcript at TranscribeTok.com</a>
 </div>
 
 ## Method comparison
@@ -170,4 +170,4 @@ No. TranscribeTok accepts TikTok URLs only and will reject a youtube.com link. I
 
 TranscribeTok does one thing: turns a public TikTok link into clean text, one video at a time, without an account. It does not do Shorts, which is why this guide sent you elsewhere.
 
-**[Get a free TikTok transcript at TranscribeTok.com](https://transcribetok.com)** — two a day, no signup, no card.
+**[Get a free TikTok transcript at TranscribeTok.com](https://transcribetok.com)** — one a day with no signup, or two a day with a free account. No card.

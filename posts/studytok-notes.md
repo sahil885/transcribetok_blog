@@ -2,7 +2,7 @@
 title: "StudyTok Notes: Turn Study TikToks Into Notes and Flashcards"
 description: "Turn StudyTok videos into revision notes: transcribe each TikTok, fact-check it, build flashcards, cite it in APA 7, and what a semester of transcripts costs."
 date: "2026-11-30"
-updated: "2026-12-07"
+updated: "2026-12-08"
 author: "TranscribeTok Team"
 category: "Use Cases"
 readingTime: "8 min read"
@@ -34,7 +34,7 @@ faqItems:
   - question: "Are TikTok study videos accurate?"
     answer: "Not reliably. A 2024 University of Chicago study of TikTok sinusitis videos found about 44% contained non-factual information, and nearly 60% of videos from nonmedical influencers did, compared with 15% from medical professionals. Check any TikTok fact against a textbook or primary source before you revise from it."
   - question: "How much does it cost to transcribe TikToks for studying?"
-    answer: "TranscribeTok lets you read two TikTok transcripts a day free, which covers most weekly revision. For exam season, 100 transcripts cost $9 and 500 cost $16 as one-time packs with credits that never expire, and any pack saves transcripts to a searchable library."
+    answer: "TranscribeTok lets you read one TikTok transcript a day free with no signup, or two a day with a free account, which covers most weekly revision. For exam season, 100 transcripts cost $9 and 500 cost $16 as one-time packs with credits that never expire, and any pack saves transcripts to a searchable library."
 ---
 
 A good StudyTok video explains a topic in ninety seconds better than a chapter did. The trouble starts the night before the exam, when you need that explanation again and all you have is a liked video somewhere in a feed of thousands, no way to search what was said, and no way to copy it out.
@@ -53,7 +53,7 @@ That matters for revision. Rewatching a 90-second video to find one formula cost
 | TikTok auto-captions | No; display only | No copy or export | No | Free |
 | Typing notes by hand | Yes | Error-prone | Yes | Free, slowest |
 | AI summary of a link | Partly | No; it paraphrases | Varies | Free to paid |
-| Transcript tool (TranscribeTok) | Yes | Yes | Yes; transcribes the audio | 2 a day free, $9 per 100 |
+| Transcript tool (TranscribeTok) | Yes | Yes | Yes; transcribes the audio | 1/day free, no signup; 2/day with free account; $9 per 100 |
 
 ## The StudyTok-to-notes workflow
 
@@ -66,7 +66,7 @@ That matters for revision. Rewatching a 90-second video to find one formula cost
 5. **Make flashcards.** Turn each key fact into a question and answer. Anki is free on desktop and Android, with a paid iPhone app, and suits spaced repetition well.
 
 <div class="cta-box">
-<strong>Start with tonight's revision.</strong> Read up to two TikTok transcripts a day free, no signup. Create a free account to copy or download as TXT, DOC or PDF. <a href="https://transcribetok.com">→ Transcribe a study TikTok at TranscribeTok.com</a>
+<strong>Start with tonight's revision.</strong> Read one TikTok transcript a day free, no signup. Create a free account for two a day and to copy or download as TXT, DOC or PDF. <a href="https://transcribetok.com">→ Transcribe a study TikTok at TranscribeTok.com</a>
 </div>
 
 To let an AI assistant quiz you, paste a checked transcript into ChatGPT, Claude or NotebookLM and ask for ten exam-style questions. Our guides to [summarizing a TikTok video free](/summarize-tiktok-video-free) and building a [NotebookLM notebook from TikTok transcripts](/tiktok-transcript-for-notebooklm) cover the prompts and limits.
@@ -95,11 +95,11 @@ When you quote what a creator said, a transcript lets you quote it word for word
 
 ## What a semester of StudyTok transcripts costs
 
-**Most students never need to pay; exam season is when a pack makes sense.** TranscribeTok's free tier allows two transcripts a day, every day, which is about 14 a week.
+**Most students never need to pay; exam season is when a pack makes sense.** TranscribeTok's free tier allows one transcript a day with no signup, or two a day with a free account, which is up to 14 a week.
 
 | Your use | Transcripts | Cost on TranscribeTok |
 |---|---|---|
-| A few videos a week alongside lectures | Up to ~14 a week | Free |
+| A few videos a week alongside lectures | Up to ~14 a week with a free account | Free |
 | Exam revision for one module | ~100 | $9 one-time |
 | Every module across a semester | ~500 | $16 one-time |
 | Study group or tutor building a shared bank | 1,500 | $34 one-time |
@@ -147,7 +147,7 @@ Creator last name, initial. [@handle]. (Year, Month Day). Caption, up to the fir
 Not reliably. A 2024 University of Chicago study found about 44% of popular TikTok sinusitis videos contained non-factual information, nearly 60% from nonmedical influencers versus 15% from medical professionals. Check every fact before you revise from it.
 
 **How much does it cost to transcribe TikToks for studying?**
-Two transcripts a day are free on TranscribeTok. For exam season, 100 cost $9 and 500 cost $16 as one-time packs; credits never expire and any pack includes a saved transcript library.
+One transcript a day is free on TranscribeTok with no signup, or two a day with a free account. For exam season, 100 cost $9 and 500 cost $16 as one-time packs; credits never expire and any pack includes a saved transcript library.
 
 ---
 

@@ -2,7 +2,7 @@
 title: "TikTok Transcript With Timestamps: How to Get One Free"
 description: "Need a TikTok transcript with timestamps? Download it as TXT, DOC or PDF with timestamps included, using a free account. Plus how to read SRT and VTT timecodes."
 date: "2026-08-03"
-updated: "2026-10-30"
+updated: "2026-12-08"
 author: "TranscribeTok Team"
 category: "How-To"
 readingTime: "7 min read"
@@ -17,7 +17,7 @@ howToSteps:
   - name: "Copy the TikTok video link"
     text: "Tap the Share arrow on the video and choose Copy link."
   - name: "Open TranscribeTok and paste the link"
-    text: "Go to transcribetok.com and paste the link into the box — no account needed for two videos a day."
+    text: "Go to transcribetok.com and paste the link into the box — no account needed for one video a day, or two a day with a free account."
   - name: "Generate the transcript"
     text: "Click Get Transcript. The spoken audio is transcribed in a few seconds."
   - name: "Download it with timestamps"
@@ -53,7 +53,7 @@ TikTok itself is no help here. Its auto-captions are timed internally — that's
 
 **Step 1: Copy the TikTok link.** Share arrow → **Copy link**.
 
-**Step 2: Open [TranscribeTok](https://transcribetok.com).** Paste the link. No account for two videos a day.
+**Step 2: Open [TranscribeTok](https://transcribetok.com).** Paste the link. No account for one video a day; two a day with a free account.
 
 **Step 3: Click Get Transcript.** The audio is transcribed in a few seconds.
 
@@ -64,7 +64,7 @@ TikTok itself is no help here. Its auto-captions are timed internally — that's
 One thing this is not: a subtitle file. TranscribeTok does not make SRT, VTT or any other caption file, and a timestamped TXT renamed to `.srt` will not load as subtitles. If you need a real subtitle track, the tool comparison further down shows who makes one.
 
 <div class="cta-box">
-<strong>Get a timestamped transcript free:</strong> Paste any public TikTok link and download the transcript with timestamps as TXT, DOC or PDF. Read two free every day with no signup; a free account lets you copy or download. <a href="https://transcribetok.com">→ Get a TikTok transcript at TranscribeTok.com</a>
+<strong>Get a timestamped transcript free:</strong> Paste any public TikTok link and download the transcript with timestamps as TXT, DOC or PDF. Read one free a day with no signup; a free account gives you two a day and lets you copy or download. <a href="https://transcribetok.com">→ Get a TikTok transcript at TranscribeTok.com</a>
 </div>
 
 ## Reading SRT timecodes
@@ -110,7 +110,7 @@ Being straight about this: TranscribeTok gives you a timestamped transcript, **n
 
 | Tool | Timestamp granularity | Timed export formats | Free tier |
 |---|---|---|---|
-| TranscribeTok | Timestamped transcript, not word-level | TXT, DOC, PDF (no SRT or VTT) | 2 videos/day, no signup |
+| TranscribeTok | Timestamped transcript, not word-level | TXT, DOC, PDF (no SRT or VTT) | 1/day, no signup; 2/day with free account |
 | VexaScribe | Word-level, millisecond | SRT, VTT, JSON, CSV | 30 free minutes once, no card |
 | WayinVideo | Per line, plus timestamped TXT | SRT, VTT | Credit-based, signup required |
 | GetTranscribe | Per line | SRT | Free tier, then $0.06/minute |
@@ -120,7 +120,7 @@ Pick by the job, not by loyalty:
 
 - **Word-level timing, or you need JSON to feed a script** → VexaScribe.
 - **An SRT or VTT subtitle file** → VexaScribe or WayinVideo.
-- **A timestamped transcript of one video, right now, with no account** → TranscribeTok. The two-a-day free tier with no signup is the thing we're actually best at.
+- **A timestamped transcript of one video, right now, with no account** → TranscribeTok. The free tier (one a day with no signup, two a day with a free account) is the thing we're actually best at.
 - **A hundred videos in one pass** → none of ours. TranscribeTok does one video at a time, full stop. [The tools comparison](/best-tiktok-transcript-tools-2026) covers which batch tools are worth it.
 
 ## Two limits worth knowing before you start

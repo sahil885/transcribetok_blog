@@ -2,7 +2,7 @@
 title: "TikTok Transcript with Claude: Summarize and Analyze"
 description: "Claude can't open TikTok links or read video files, but it is excellent with transcripts. The free workflow, Claude's file limits, and prompts that work."
 date: "2026-09-30"
-updated: "2026-10-30"
+updated: "2026-12-08"
 author: "TranscribeTok Team"
 category: "AI Tools"
 readingTime: "7 min read"
@@ -17,7 +17,7 @@ howToSteps:
   - name: "Copy the TikTok link"
     text: "Tap Share on the video, then Copy link. Only public videos can be transcribed."
   - name: "Get the transcript"
-    text: "Paste the link into transcribetok.com and click Get Transcript. Two a day are free with no signup."
+    text: "Paste the link into transcribetok.com and click Get Transcript. One a day is free with no signup, or two a day with a free account."
   - name: "Paste the text into Claude, or upload it as a .txt file"
     text: "Short transcripts can be pasted. For several videos, save each transcript as a .txt file and upload them together."
   - name: "Give Claude one specific task"
@@ -34,7 +34,7 @@ faqItems:
   - question: "What is Claude best at with TikTok transcripts?"
     answer: "Careful analysis of what was said: separating claims from opinions, spotting contradictions between videos, checking whether a script's argument holds together, and rewriting in a specific voice. Clear, labelled transcripts and a precise instruction get the best results."
   - question: "Is it free to use Claude with TikTok transcripts?"
-    answer: "Yes for occasional use. Claude has a free plan that accepts pasted text and file uploads, and TranscribeTok gives two free TikTok transcripts per day with no account. Heavy use may hit the free plan's usage limits."
+    answer: "Yes for occasional use. Claude has a free plan that accepts pasted text and file uploads, and TranscribeTok gives one free TikTok transcript per day with no account, or two per day with a free account. Heavy use may hit the free plan's usage limits."
 ---
 
 Claude cannot watch a TikTok. It does not play video or listen to audio, and a pasted TikTok link gives it nothing but the text around the video. Ask it to summarize one anyway and the best case is a polite refusal.
@@ -53,14 +53,14 @@ So there are only two ways a TikTok's content can reach Claude: as pasted text, 
 
 **Step 1: Copy the TikTok link.** **Share**, then **Copy link**. The video must be public; private and friends-only videos cannot be transcribed by any tool.
 
-**Step 2: Get the transcript.** Paste the link into [TranscribeTok](https://transcribetok.com) and click **Get Transcript**. It transcribes the audio itself, so it works even if the creator never enabled TikTok's captions. Two free a day, no account.
+**Step 2: Get the transcript.** Paste the link into [TranscribeTok](https://transcribetok.com) and click **Get Transcript**. It transcribes the audio itself, so it works even if the creator never enabled TikTok's captions. One free a day with no signup, or two a day with a free account.
 
 **Step 3: Give it to Claude.** For one video, paste the text straight into the chat. For several, save each transcript as a `.txt` file named after the video and upload them together. File names become labels Claude can refer to.
 
 **Step 4: Ask one precise question.** Tell Claude what the video is and what you want back. "Summarize this" works. "List every factual claim in this TikTok and mark which ones need a source" works much better.
 
 <div class="cta-box">
-<strong>Get the text Claude needs:</strong> paste any public TikTok link and get the full spoken transcript in seconds. Two free every day, no signup, no card. <a href="https://transcribetok.com">→ Get a free TikTok transcript at TranscribeTok.com</a>
+<strong>Get the text Claude needs:</strong> paste any public TikTok link and get the full spoken transcript in seconds. One free a day with no signup, or two a day with a free account. No card. <a href="https://transcribetok.com">→ Get a free TikTok transcript at TranscribeTok.com</a>
 </div>
 
 ## Claude's limits for TikTok work
@@ -146,10 +146,10 @@ Claude accepts up to 20 files per chat, at up to 500 MB each, and a typical TikT
 Careful analysis of what was said: separating claims from opinions, spotting contradictions between videos, checking whether a script's argument holds together, and rewriting in a specific voice. Clear, labelled transcripts and a precise instruction get the best results.
 
 **Is it free to use Claude with TikTok transcripts?**
-Yes for occasional use. Claude has a free plan that accepts pasted text and file uploads, and TranscribeTok gives two free TikTok transcripts per day with no account. Heavy use may hit the free plan's usage limits.
+Yes for occasional use. Claude has a free plan that accepts pasted text and file uploads, and TranscribeTok gives one free TikTok transcript per day with no account, or two per day with a free account. Heavy use may hit the free plan's usage limits.
 
 ## Give Claude the words
 
 Claude reads better than it guesses. One step turns a TikTok into something it can work with.
 
-**[Get a free TikTok transcript at TranscribeTok.com](https://transcribetok.com)** — two a day, no signup, no card.
+**[Get a free TikTok transcript at TranscribeTok.com](https://transcribetok.com)** — one a day with no signup, or two a day with a free account. No card.

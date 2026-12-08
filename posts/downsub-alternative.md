@@ -2,6 +2,7 @@
 title: "DownSub Alternative for TikTok: When There Are No Captions"
 description: "DownSub downloads a TikTok's existing captions free as SRT, VTT or TXT, but finds nothing without them. We tested it, and where a DownSub alternative helps."
 date: "2026-11-16"
+updated: "2026-12-08"
 author: "TranscribeTok Team"
 category: "Comparisons"
 readingTime: "7 min read"
@@ -29,7 +30,7 @@ faqItems:
   - question: "Why does DownSub say 'Subtitles not found' for a TikTok?"
     answer: "DownSub's free tool downloads caption tracks that already exist on a video. If the TikTok has no caption track, there is nothing to download, and DownSub offers its paid Pro plan to generate subtitles from the audio instead. A transcript tool that transcribes the audio, such as TranscribeTok, works on those videos for free."
   - question: "What is the best DownSub alternative for TikTok?"
-    answer: "For TikToks without captions, TranscribeTok is a free DownSub alternative: it transcribes the spoken audio of any public TikTok, two a day free with no account needed to read, and $9 for 100 after that. For TikToks that already have captions and when you need an SRT or VTT file, DownSub's free tool is the better choice."
+    answer: "For TikToks without captions, TranscribeTok is a free DownSub alternative: it transcribes the spoken audio of any public TikTok, one a day free with no account, two a day with a free account, and $9 for 100 after that. For TikToks that already have captions and when you need an SRT or VTT file, DownSub's free tool is the better choice."
   - question: "Can TranscribeTok download TikTok subtitles as SRT like DownSub?"
     answer: "No. TranscribeTok downloads TikTok transcripts as TXT, DOC or PDF, with or without timestamps, and makes no SRT, VTT or other subtitle file. If you need a timed subtitle file and the TikTok already has captions, DownSub can download it as SRT or VTT."
 ---
@@ -52,7 +53,7 @@ The catch shows up on the videos that matter most often: the ones with no captio
 | Platforms | 50+ sites, incl. YouTube, TikTok, Instagram, X | Same | TikTok only |
 | Translation | No | AI translation, 100+ languages | No |
 | Playlists / bulk | No | Playlist downloads, API | **No**, one link at a time |
-| Price | $0 | $5/month (annual saves 17%), or $99 lifetime | 2 free a day; $9 / 100, $16 / 500, $34 / 1,500, $59 / 4,000 one-time |
+| Price | $0 | $5/month (annual saves 17%), or $99 lifetime | Free: 1/day, no signup; 2/day with free account. $9 / 100, $16 / 500, $34 / 1,500, $59 / 4,000 one-time |
 
 DownSub details are from downsub.com and app.downsub.com, checked and tested 16 November 2026.
 
@@ -92,7 +93,7 @@ We did not test DownSub Pro's audio transcription, and DownSub does not publish 
 It does not capture on-screen text, and private or deleted videos are out of reach. [How to get a TikTok transcript](/how-to-get-a-tiktok-transcript) covers every step and the accuracy limits.
 
 <div class="cta-box">
-<strong>DownSub said "Subtitles not found"?</strong> Read up to two TikTok transcripts a day free, no signup. Create a free account to copy or download as TXT, DOC or PDF. <a href="https://transcribetok.com">→ Transcribe the audio at TranscribeTok.com</a>
+<strong>DownSub said "Subtitles not found"?</strong> Read one TikTok transcript a day free, no signup. Create a free account for two a day and to copy or download as TXT, DOC or PDF. <a href="https://transcribetok.com">→ Transcribe the audio at TranscribeTok.com</a>
 </div>
 
 ## Pricing compared for TikTok volume
@@ -101,8 +102,8 @@ It does not capture on-screen text, and private or deleted videos are out of rea
 
 | Need | DownSub | TranscribeTok |
 |---|---|---|
-| A few TikToks that have captions | Free | Free, 2 a day |
-| A few TikToks without captions | Pro trial, then $5/month | Free, 2 a day |
+| A few TikToks that have captions | Free | Free: 1 a day, or 2 with a free account |
+| A few TikToks without captions | Pro trial, then $5/month | Free: 1 a day, or 2 with a free account |
 | 100 TikToks, mixed captions | $5/month Pro | $9 once, credits never expire |
 | Occasional use over a year | $99 lifetime, or $5 for each month you use it | $9 to $16 once |
 | SRT/VTT files | Free (if captions exist) | Not available |
@@ -125,7 +126,7 @@ Neither tool imports a whole TikTok profile at once. For that, see [the best Tik
 
 **Use DownSub** when the TikTok already has captions and you want a subtitle file, or when you also download subtitles from YouTube and other sites. Free, no account, SRT and VTT included.
 
-**Use TranscribeTok** when DownSub says "Subtitles not found", or when you want the spoken words as readable text, TXT, DOC or PDF. Two a day free, $9 for 100 after that, no subscription.
+**Use TranscribeTok** when DownSub says "Subtitles not found", or when you want the spoken words as readable text, TXT, DOC or PDF. One a day free with no signup, two with a free account, $9 for 100 after that, no subscription.
 
 Many people will use both: DownSub for the subtitle file, TranscribeTok for the videos it can't read.
 
@@ -148,11 +149,11 @@ DownSub's free plan downloads existing subtitles and transcripts with no account
 DownSub's free tool downloads caption tracks that already exist on a video. If the TikTok has no caption track, there is nothing to download, and DownSub offers its paid Pro plan to generate subtitles from the audio instead. A transcript tool that transcribes the audio, such as TranscribeTok, works on those videos for free.
 
 **What is the best DownSub alternative for TikTok?**
-For TikToks without captions, TranscribeTok is a free DownSub alternative: it transcribes the spoken audio of any public TikTok, two a day free with no account needed to read, and $9 for 100 after that. For TikToks that already have captions and when you need an SRT or VTT file, DownSub's free tool is the better choice.
+For TikToks without captions, TranscribeTok is a free DownSub alternative: it transcribes the spoken audio of any public TikTok, one a day free with no account, two a day with a free account, and $9 for 100 after that. For TikToks that already have captions and when you need an SRT or VTT file, DownSub's free tool is the better choice.
 
 **Can TranscribeTok download TikTok subtitles as SRT like DownSub?**
 No. TranscribeTok downloads TikTok transcripts as TXT, DOC or PDF, with or without timestamps, and makes no SRT, VTT or other subtitle file. If you need a timed subtitle file and the TikTok already has captions, DownSub can download it as SRT or VTT.
 
 ## When the captions aren't there
 
-A caption downloader can only hand you captions that exist. For every TikTok where DownSub comes back empty, paste the link at [TranscribeTok.com](https://transcribetok.com): the transcript is free to read, two a day, no signup, and $9 for 100 when you need more.
+A caption downloader can only hand you captions that exist. For every TikTok where DownSub comes back empty, paste the link at [TranscribeTok.com](https://transcribetok.com): the transcript is free to read, one a day with no signup or two with a free account, and $9 for 100 when you need more.

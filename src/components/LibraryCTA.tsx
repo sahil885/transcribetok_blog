@@ -13,7 +13,8 @@ export default function LibraryCTA() {
             Doing this more than occasionally?
           </p>
           <p className="text-sm text-cyan-800/90 mt-1 max-w-xl">
-            The free tier gives you two transcripts a day with no account. Paid
+            The free tier gives you one transcript a day with no account, or two
+            a day with a free account. Paid
             plans on <strong>TranscribeTok</strong> keep every transcript saved
             in your library, so you can come back to a script weeks later
             instead of transcribing the same video twice.

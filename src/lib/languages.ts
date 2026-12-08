@@ -322,7 +322,7 @@ export function languageSteps(l: Language): HowToStep[] {
     },
     {
       name: `Copy or download the ${l.name} text`,
-      text: `Copy the text or download it as TXT, DOC or PDF — then translate or summarize it however you like.`,
+      text: `With a free account, copy the text or download it as TXT, DOC or PDF — then translate or summarize it however you like.`,
     },
   ];
 }
@@ -337,7 +337,7 @@ export function languageFaq(l: Language): FaqItem[] {
     },
     {
       question: `Is the ${l.name} TikTok transcript free?`,
-      answer: `Yes, for up to two transcripts a day: reading them needs no signup, and copying or downloading needs a free account. One-time credit packs from $9 for 100 add more transcripts and save every one to a library.`,
+      answer: `Yes: one transcript a day with no signup, or two a day with a free account, which you also need to copy or download. One-time credit packs from $9 for 100 add more transcripts and save every one to a library.`,
     },
     {
       question: `Can I translate the ${l.name} transcript to English?`,

@@ -2,7 +2,7 @@
 title: "Facebook Reels Transcript: How to Get One in 2026"
 description: "Facebook captions reels automatically but gives viewers no way to copy the text. Here is how to get a Facebook Reels transcript, and what each option costs."
 date: "2026-09-28"
-updated: "2026-10-30"
+updated: "2026-12-08"
 author: "TranscribeTok Team"
 category: "Guide"
 readingTime: "7 min read"
@@ -78,7 +78,7 @@ If the video is yours, or you have it as a file, skip the URL entirely. Use your
 For scripted volume, **Supadata's API** accepts Facebook URLs on the same endpoint as TikTok and Instagram, and **Apify** lists community actors for Facebook transcripts. Our [Apify review](/apify-alternative) explains how its per-minute billing works.
 
 <div class="cta-box">
-<strong>Cross-posting to TikTok too?</strong> Paste any public TikTok link and get the full spoken transcript in seconds, from the audio, whether or not captions were enabled. Two free every day, no signup, no card. <a href="https://transcribetok.com">→ Get a free TikTok transcript at TranscribeTok.com</a>
+<strong>Cross-posting to TikTok too?</strong> Paste any public TikTok link and get the full spoken transcript in seconds, from the audio, whether or not captions were enabled. One free a day with no signup, or two a day with a free account. No card. <a href="https://transcribetok.com">→ Get a free TikTok transcript at TranscribeTok.com</a>
 </div>
 
 ## Facebook Reels transcript tools compared
@@ -146,4 +146,4 @@ No. Facebook transcript tools fetch the video from its public URL, so friends-on
 
 TranscribeTok does one thing: turn a public TikTok link into clean text, without an account and without a subscription. It does not do Facebook, and this guide is the honest version of why we are pointing you elsewhere for that.
 
-**[Get a free TikTok transcript at TranscribeTok.com](https://transcribetok.com)** — two a day, no signup, no card.
+**[Get a free TikTok transcript at TranscribeTok.com](https://transcribetok.com)** — one a day with no signup, or two a day with a free account. No card.

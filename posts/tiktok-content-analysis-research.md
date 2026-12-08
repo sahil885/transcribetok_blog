@@ -2,7 +2,7 @@
 title: "TikTok Content Analysis for Research: Transcribing a Sample"
 description: "How researchers transcribe a TikTok sample for content analysis: Research API vs transcript tools, what each costs, coding the text, and what transcripts miss."
 date: "2026-10-19"
-updated: "2026-11-30"
+updated: "2026-12-08"
 author: "TranscribeTok Team"
 category: "Use Cases"
 readingTime: "8 min read"
@@ -59,7 +59,7 @@ Access is slow and not guaranteed. The Kempelen Institute, a European non-profit
 | Videos with no captions | No transcript returned | Transcribed if there is speech |
 | Engagement metadata | Yes | No |
 | Volume | Programmatic queries | One link at a time |
-| Cost | Free to approved researchers | 2 a day free; $9 / 100, $16 / 500, $34 / 1,500, $59 / 4,000 one-time |
+| Cost | Free to approved researchers | Free: 1/day, no signup; 2/day with free account. $9 / 100, $16 / 500, $34 / 1,500, $59 / 4,000 one-time |
 
 The verdict: **if you already have Research API access and your sample is mostly captioned, use it.** If you do not have access, are not eligible, or need transcripts for uncaptioned videos, transcribe the audio. Many studies end up doing both: metadata from the API or a capture tool, transcripts from the audio.
 
@@ -76,7 +76,7 @@ Log the sample first, transcribe second. Reviewers ask how a sample was built an
 Transcribe early. Videos get deleted or made private, and a deleted video cannot be transcribed by any tool. Credit packs include a saved transcript library, so the text survives even if the video does not.
 
 <div class="cta-box">
-<strong>Pilot your codebook on two videos today.</strong> Read up to two TikTok transcripts a day free, no signup. Create a free account to copy or download as TXT, DOC or PDF. <a href="https://transcribetok.com">→ Transcribe a TikTok at TranscribeTok.com</a>
+<strong>Pilot your codebook on two videos today with a free account.</strong> Read one TikTok transcript a day free, no signup. Create a free account for two a day and to copy or download as TXT, DOC or PDF. <a href="https://transcribetok.com">→ Transcribe a TikTok at TranscribeTok.com</a>
 </div>
 
 ## What a TikTok study costs to transcribe
@@ -85,7 +85,7 @@ A 500-video sample costs $16 on TranscribeTok; a 30-video pilot costs nothing if
 
 | Sample size | TranscribeTok cost | Time at ~10 s per paste | Better-shaped alternative |
 |---|---|---|---|
-| 2–30 videos (pilot) | Free at 2 a day, or $9 | Under 10 minutes | None needed |
+| 2–30 videos (pilot) | Free at 2 a day with a free account, or $9 | Under 10 minutes | None needed |
 | 100 videos | $9 | About 20 minutes | None needed |
 | 500 videos | $16 | 1.5–2 hours | Apify if you can script it |
 | 1,500 videos | $34 | 4–5 hours | Apify or a bulk tool |

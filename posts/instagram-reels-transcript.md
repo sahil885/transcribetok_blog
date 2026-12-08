@@ -2,7 +2,7 @@
 title: "Instagram Reels Transcript: How to Get One in 2026"
 description: "Instagram generates captions for reels but gives you no way to export them. Here is how to get an Instagram Reels transcript as text, and what each one costs."
 date: "2026-09-14"
-updated: "2026-12-07"
+updated: "2026-12-08"
 author: "TranscribeTok Team"
 category: "Guide"
 readingTime: "7 min read"
@@ -70,7 +70,7 @@ Worth knowing before you build: Instagram reels frequently have no existing tran
 If the reel is yours, or you have it as a file, you can skip the URL step entirely. Any general transcription tool — or a local Whisper model — takes an MP4 and returns text. This is slower to set up and the only method that works on a reel you cannot reach by public link.
 
 <div class="cta-box">
-<strong>Working on TikTok instead?</strong> Paste any public TikTok link and get the full spoken transcript in seconds. Two free every day, resets daily, no signup and no card. <a href="https://transcribetok.com">→ Get a free TikTok transcript at TranscribeTok.com</a>
+<strong>Working on TikTok instead?</strong> Paste any public TikTok link and get the full spoken transcript in seconds. One free a day with no signup, or two a day with a free account. Resets daily, no card. <a href="https://transcribetok.com">→ Get a free TikTok transcript at TranscribeTok.com</a>
 </div>
 
 ## Method comparison
@@ -144,4 +144,4 @@ It depends on the tool. Tools that scrape Instagram's existing caption data retu
 
 We built TranscribeTok to do one thing: turn a public TikTok link into clean text, without an account and without a subscription. It does not do Reels, and this guide is the honest version of why we are pointing you elsewhere for that.
 
-**[Get a free TikTok transcript at TranscribeTok.com](https://transcribetok.com)** — two a day, no signup, no card.
+**[Get a free TikTok transcript at TranscribeTok.com](https://transcribetok.com)** — one a day with no signup, or two a day with a free account. No card.
