@@ -2,7 +2,7 @@
 title: "TikTok Scripts: Build a Library From Videos That Worked"
 description: "Real TikTok scripts beat templates. Build a library of 50 transcribed scripts from videos that performed, measure their structure, then write your own. From $0."
 date: "2026-12-02"
-updated: "2026-12-08"
+updated: "2026-12-14"
 author: "TranscribeTok Team"
 category: "Content Creation"
 readingTime: "8 min read"
@@ -126,6 +126,7 @@ That makes script libraries useful for brands entering a new market: study 20 lo
 - [TikTok content audit](/tiktok-content-audit) — turning the same method on your own top and bottom videos
 - [Repurpose TikTok videos into posts and newsletters](/tiktok-transcript-for-content-creators) — what to do with your own scripts after they run
 - [Free vs paid TikTok transcript tools](/free-vs-paid-tiktok-transcript-tools) — daily free allowances versus lifetime totals
+- [TikTok Shop affiliate scripts](/tiktok-shop-affiliate-scripts) — the library method for product videos: hook, problem, demo, proof, offer
 
 ## Frequently asked questions
 

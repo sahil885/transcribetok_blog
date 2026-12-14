@@ -122,6 +122,7 @@ Most people asking for a Facebook Reels transcript are cross-posting the same ve
 - [Supadata alternative](/supadata-alternative) — the API behind the free Facebook page, with verified credit costs
 - [Apify TikTok transcript alternative](/apify-alternative) — the scraping-platform route, priced per started minute
 - [How to get a TikTok transcript](/how-to-get-a-tiktok-transcript) — the complete guide: the fast method, download formats and accuracy limits
+- [Free vs paid TikTok transcript tools](/free-vs-paid-tiktok-transcript-tools) — every free tier's real daily or lifetime limit
 
 Reels are not English-only, and every language brings its own accuracy quirks. The [TikTok transcript by language hub](/tiktok-transcript-by-language) covers what changes per language, with [Spanish](/spanish-tiktok-transcript), [Portuguese](/portuguese-tiktok-transcript) and [Filipino](/filipino-tiktok-transcript) as the closest matches.
 

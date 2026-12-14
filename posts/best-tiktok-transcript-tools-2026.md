@@ -2,7 +2,7 @@
 title: "Best Free TikTok Transcript Tools in 2026 (Compared)"
 description: "Free TikTok transcript tools compared on daily limits, signup, SRT/VTT and whether they work on videos with no captions. All checked on 8 November 2026."
 date: "2026-07-10"
-updated: "2026-12-08"
+updated: "2026-12-14"
 author: "TranscribeTok Team"
 category: "Comparisons"
 readingTime: "10 min read"
@@ -88,7 +88,7 @@ Good for: competitor research, content audits, transcribing a back catalogue.
 
 **TokScript** (tokscript.com) — Free accounts get five transcripts a day, copied or exported as TXT, XML, JSON or CSV. Paid plans ($10 a month or $39 a year) remove the daily limit, take up to 50 links at once and import a creator's profile or a collection of up to 3,000 videos. Covers TikTok, Reels and Shorts. Full head-to-head: [TranscribeTok vs TokScript](/transcribetok-vs-tokscript).
 
-**TokCaption** — Five transcripts a day on a free plan (no card), exported as TXT, SRT, VTT or CSV with timestamps. Batches of up to five links, and profile or collection imports of up to five videos, are free; paid plans ($9 a month or $69 a year) raise both to 50 and add JSON and PDF exports, and the annual plan includes an API. It reads captions only, so videos without them return nothing.
+**TokCaption** — Five transcripts a day on a free plan (no card), exported as TXT, SRT, VTT or CSV with timestamps. Batches of up to five links are free; paid plans ($9 a month or $69 a year) raise that to 50 and add unlimited transcripts, profile and collection imports, JSON and PDF exports, AI agents, MCP and API access (checked 14 December 2026). It reads captions only, so videos without them return nothing. Full comparison: [TokCaption alternative](/tokcaption-alternative).
 
 **TransClipper** — Bulk import of 50 videos on paid plans across TikTok, Reels and Shorts, plus AI agents that break down hooks and virality, weekly creator tracking and an API. Its no-account free tier is 3 a day but only for videos up to 60 seconds. See our [TransClipper alternative comparison](/transclipper-alternative) for verified pricing.
 
@@ -187,6 +187,7 @@ Caption readers inherit the accuracy of TikTok's own captions, which are auto-ge
 - [Summarize a TikTok video free](/summarize-tiktok-video-free) — three methods, and when a summarizer is the wrong tool
 - [TikTok script extractor](/tiktok-script-extractor) — what a script extractor returns, and the three things it cannot capture
 - [Supadata alternative](/supadata-alternative) — the developer API in this list, priced, and when it is overkill
+- [TokCaption alternative](/tokcaption-alternative) — five free caption reads a day and $9-a-month bulk, versus an audio transcriber
 - [Instagram Reels transcript](/instagram-reels-transcript) — which of these tools cross over to Reels, and which do not
 - [Apify TikTok transcript alternative](/apify-alternative) — the scraping-platform option in this list, priced per Apify plan
 - [Facebook Reels transcript](/facebook-reels-transcript) — the tools in this list that also handle Facebook video

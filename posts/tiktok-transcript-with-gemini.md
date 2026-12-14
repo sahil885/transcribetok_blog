@@ -2,7 +2,7 @@
 title: "Can Gemini Watch TikTok Videos? The Free Workaround (2026)"
 description: "No: Gemini can't open a TikTok link the way it opens YouTube. Get the transcript free, paste it in, and Gemini summarizes it. Steps and prompts that work."
 date: "2026-09-30"
-updated: "2026-12-08"
+updated: "2026-12-14"
 author: "TranscribeTok Team"
 category: "AI Tools"
 readingTime: "7 min read"
@@ -116,7 +116,7 @@ Label each transcript clearly. Gemini handles long inputs well, so several trans
 
 **Don't ask about visuals from a transcript.** The transcript is audio only. Ask Gemini what the video showed and it will invent something.
 
-**Say what language you want back.** If the TikTok is in Spanish and you want an English summary, say so. Gemini translates well, but it defaults to answering in the language of the input. For language-specific quirks, see the [TikTok transcript by language hub](/tiktok-transcript-by-language), including the [Spanish](/spanish-tiktok-transcript) and [Indonesian](/indonesian-tiktok-transcript) guides.
+**Say what language you want back.** If the TikTok is in Spanish and you want an English summary, say so. Gemini translates well, but it defaults to answering in the language of the input. For language-specific quirks, see the [TikTok transcript by language hub](/tiktok-transcript-by-language), including the [Spanish](/spanish-tiktok-transcript), [Indonesian](/indonesian-tiktok-transcript), [French](/french-tiktok-transcript), [Korean](/korean-tiktok-transcript) and [Tamil](/tamil-tiktok-transcript) guides.
 
 ## Gemini, ChatGPT, Claude, Copilot or Grok?
 

@@ -19,6 +19,10 @@ TranscribeTok's free tier changed on 8 December 2026 (verified on transcribetok.
 - **With a free account: 2 free transcripts a day**, plus copying or downloading as TXT, DOC or PDF.
 - Resets daily; no card for either. Paid packs unchanged ($9 / 100, $16 / 500, $34 / 1,500, $59 / 4,000, one-time, never expire, library included).
 
+**GA4 2026-12-08:** `cta_click` is now a key event in the "TranscribeTok Blog" GA4 property (548083467; it was already being received). Blog → app clicks can now be reported as key events. **App property 547959116:** `purchase` is already a key event but has never been received, and no `sign_up` event exists. The app (Base44) sends only automatic GA4 events (click, first_visit, form_start, page_view, scroll, session_start, user_engagement); no success page exists to key off (paths: /, /login, /register, /pricing, /library, landing pages). Fix is in the app: send `sign_up` after registration and `purchase` (value, currency, transaction_id) after payment. **Next run: if `sign_up` appears under Recent events in 547959116, star it as a key event.**
+
+**PUBLISHED 2026-12-08:** Sahil ran `publish.ps1` (commit c4e633a, Vercel READY). All 85 sitemap URLs return 200 with no old free-tier wording; homepage, language pages, comparisons and llms.txt show the new wording.
+
 The old "2 a day, no account" wording was replaced across all posts, the templates, `llms.txt` and `CONTENT-PLAYBOOK.md` on 2026-12-08. **Use the new wording in every post from now on.** Never write "2 a day" or "two a day" without "with a free account". CTA box: "Read one TikTok transcript a day free, no signup. Create a free account for two a day and to copy or download as TXT, DOC or PDF." Comparison-table cell: "1/day, no signup; 2/day with free account". Sums: ~365 a year without an account, ~730 with one; "up to 14 a week with a free account". Older run notes below still quote the old model; they are history, not guidance. The scheduled task's stored prompt still quotes the old CTA wording; this note overrides it.
 
 ---
@@ -100,6 +104,39 @@ Sahil asked for YTTranscript's winning patterns to be applied here. In priority 
 - **`youtube-shorts-transcript`:** new `altCta` front matter (template support in `src/lib/posts.ts` + `src/app/[slug]/page.tsx`) points the top banner and closing button at YTTranscript (UTM `utm_source=transcribetok-blog`), plus an in-post YTTranscript cta-box. YTTranscript's URL parser accepts `/shorts/` links (checked in its JS, 8 Nov). Do not revert to the TranscribeTok CTA on this post.
 - **Template:** default top banner now says "No signup to read · Free account to copy or download", matching the free-tier rule in the playbook.
 - **When transcribetok.com ships SRT/VTT downloads** (Base44 prompt pending with Sahil): update the playbook export fact, `llms.txt`, the best-tools table/FAQ, `tiktok-transcript-with-timestamps`, `tiktok-subtitle-generator`, `srt-to-vtt-converter` and every comparison post that says "no SRT". Confirm on the live site first.
+
+---
+
+## Run 2026-12-14 (scheduled) — written and built, NOT PUSHED (push still blocked)
+
+**Sahil: run `publish.ps1`** (commit message and URLs updated for this run). `git push --dry-run` from the desktop VM still returns `remote: Cowork blocked this request: only git clone, git fetch and plain downloads from GitHub work here, not git push` (403, not a token problem). Changed files: 2 new posts, 9 edited posts, `public/llms.txt`, this file, `publish.ps1`. No src files changed this run. Mounted repo's posts/, public/ and src/ were identical to GitHub `main` (c4e633a, CRLF ignored) before this run.
+
+- `posts/tiktok-shop-affiliate-scripts.md` (new — **heavy-user slot: TikTok Shop affiliates and UGC creators**). Keyword Planner 14 Dec (All locations, Google, Dec 2025–Nov 2026): `tiktok shop affiliate` **10k–100k** (Low), `ugc scripts` / `ugc script` 100–1k (Low), `tiktok ads library` 10k–100k, `tiktok creative center` 10k–100k; no data for `tiktok shop scripts`, `tiktok shop video ideas`, `tiktok ugc`, `tiktok video analysis`, `tokcaption`, `hausa tiktok`, `tiktok hausa`, `tiktok ad scripts`, `tiktok top ads`. Angle: study 15–20 product videos per product → five beats (hook, problem, demo, proof, offer) with word counts → write an original script; cost table (free / $9 / $16 / TokCaption $9 mo / TokScript $10 mo or $39 yr from the 8 Nov note); UGC brief section; what transcripts miss. Verified on TikTok Shop Academy US Creator Eligibility Policy (updated 25 Sep 2026): Affiliate Creators 1,000+ followers, 18+, US-based, identity verification; under 5,000 followers → Creator Pilot Program ≥30 days: 3 shoppable videos/day, 3 shoppable LIVEs/week, only products with Shop Performance Score ≥95%, no campaigns; graduate at 5,000 followers + 30 days. Kalodata and FastMoss named as paid TikTok Shop analytics tools that rank videos by sales (no prices — sources conflict). **Left out:** commission rates, non-US thresholds (UK reportedly 500 in a Sept 2026 policy — conflicting sources), Extended Pilot rules, any claim that a specific structure converts.
+- `posts/tokcaption-alternative.md` (new — **comparison**). Brand term `tokcaption` no Keyword Planner data (comparison exemption; ChatGPT/Perplexity named it 6 Nov). Facts from tokcaption.com 14 Dec (homepage, pricing cards screenshot, FAQ): caption-track reader with "no-captions result"; Free 5/day, batches of 5 links, TXT/SRT/VTT/CSV, history & folders, no card; **free card shows ✗ for MCP, AI agents, collections & profiles, media download, API**; Monthly $9 / Annual $69: unlimited, 50-link batches, collections & profiles, JSON+PDF, 4 agents 30/mo, MCP, API (both paid plans); built by Volods Ltd (UK). **Not tested end to end** (no transcription run). Honest: TokCaption wins on free volume, bulk, SRT/VTT, API/MCP and $9/mo unlimited at high volume.
+- **Accuracy fix:** `best-tiktok-transcript-tools-2026` TokCaption paragraph said profile/collection imports of 5 were free and only the annual plan had an API — both wrong as of 14 Dec; corrected, linked to the new comparison.
+- **Spare rewrite:** `vexascribe-alternative` title → "VexaScribe Pricing, Free Trial and a No-Signup Alternative" + new description (242 imp @ 7.7, 1 click; query `vexascribe` 200 @ 6.0, 0 clicks).
+- Backlinks to new posts: tiktok-shop-affiliate-scripts ← tiktok-scripts, tiktok-hooks-swipe-file; tokcaption-alternative ← best-tiktok-transcript-tools-2026 (paragraph + related), tiktok-hooks-swipe-file, tiktok-subtitle-generator (+ the two new posts link each other).
+- **0d links:** French (6.4), Korean (5.0), Tamil (6.4) ← transcript24-alternative (1,230 imp) and tiktok-transcript-with-gemini (526 imp). New posts link hub + Indonesian, Vietnamese, Thai, Malay, Filipino, Spanish (shop) and Arabic, Bengali, Urdu (tokcaption).
+- **0e links:** free-vs-paid ← tiktok-subtitle-generator (71 imp), facebook-reels-transcript (97 imp), both new posts.
+- `updated: 2026-12-14` on best-tools, hooks-swipe-file, tiktok-scripts, transcript24, with-gemini, subtitle-generator, vexascribe (facebook-reels link-only, no bump).
+- `llms.txt`: TokCaption fact line refreshed (14 Dec), TikTok Shop affiliate rules fact, both new URLs.
+- Build: `npx next build` on a cloud clone of GitHub `main` (c4e633a) + this run's files → passes, 91 static pages, 89 HTML pages, 0 broken internal links; categories Use Cases / Comparisons valid; 5 FAQs each; descriptions 159 / 160 chars; bodies ~1,800 / ~1,670 words incl. tables.
+
+### Standing checks — 2026-12-14
+
+- **0a. Still resolved.** WebFetch /pricing meta/og/twitter "One-time credit packs from $9 for 100 transcripts. No subscription, credits never expire, 30-day money-back guarantee." Free tier on /pricing: "1 free transcript a day with no signup, 2 with a free account". Four landing pages correct ($9/100 … $59/4,000; TXT/DOC/PDF; 1/day no signup, 2/day with free account; copy/download needs free account). No "$5", "150", "$12", "$29", "100+ videos", SRT, VTT, DOCX. Nit unchanged: heading "Pay once, only when you need bulk"; struck "was" prices $18/$32/$68/$118.
+- **0b.** Key file 200, body `b86aab1f741ddb317cccfa448f5c2210`, matches filename.
+- **0c.** Done; no stray old free-tier wording found in files touched this run.
+- **0d.** Blog GSC last 28 days (15 Nov–12 Dec): **64 clicks, 4.27k imp, CTR 1.5%, avg pos 23.4** (vs 69 / 4.87k / 16.9 on 12-02). Bengali 23 (53 @ 3.3), transcript24 9 (1,230 @ 6.7), with-gemini 5 (526 @ 4.8), Arabic 5 (54 @ 8.0), Urdu 5 (28 @ 6.2), Filipino 2 (25 @ 11.3), for-chatgpt 2 (24 @ 13.9), Thai 2 (16 @ 7.4), vexascribe 1 (242 @ 7.7), subtitle-generator 1 (71 @ 52.5), claptools 1 (41 @ 24.8), Spanish/German/Malay/notebooklm/Romanian/Tamil/Korean/Turkish 1 each. Near top 5: Korean 5.0, Urdu 6.2, French 6.4 (18 imp), Tamil 6.4, Romanian 6.5. Queries: `transcript24` 968 @ 6.4 (9 clicks), `vexascribe` 200 @ 6.0, `transcript 24` 90 @ 6.6, `wayin free alternative` 63 @ 46.3, `tiktok transcript api` 59 @ 56.2, `wayin alternatives` 51 @ 42.6, `tokscribe` 47 @ 6.3, `can gemini watch tiktok videos` 30 @ 3.9. ≤10 / 50+ imp / 0–2 clicks: vexascribe (rewritten), tokscribe 83 @ 8.4 (rewritten 11-30 — leave one more cycle).
+- **0e.** **1** "Discovered – currently not indexed": `free-vs-paid-tiktok-transcript-tools`. download-tiktok-captions is now indexed. 87 indexed. No language pages unindexed.
+- **0f.** GA4 547959116, last 7 days (7–13 Dec): **75 sessions — chatgpt.com 4** (2 engaged, avg 1m 37s); AI Assistant channel 4. Direct 21, blog 19, yttranscript 11, bing 9, accounts.google.com 3, google 3, duckduckgo 2, yahoo 2. 0 key events. (`sign_up` recent-events check not completed — Events report redirected.)
+
+### Candidates spotted 2026-12-14
+
+- `tiktok ads library` 10k–100k and `tiktok creative center` 10k–100k: Creative Center now redirects into "TikTok One Creative Suite" (ads.tiktok.com/creative/creativeCenter/trends/...), with Hashtag / Video tabs and "Creator: coming soon". The Video tab page would not finish loading in Chrome — still need to confirm it yields public tiktok.com links before writing.
+- Hausa language page: dropped for now — TranscribeTok publishes no language list (llms.txt: "output is in the language spoken"), and Hausa speech recognition quality is unverified. Revisit only if Sahil confirms Hausa output quality.
+- Heavy-user queue: TikTok Shop affiliates done → next: podcasters/clip editors, or agencies (`tiktok agency` slot partly covered by influencer-vetting).
+- Comparisons still open: TubeText, Ziztu, TokConnect, Vook.ai, Kalodata/FastMoss are not transcript tools (skip).
 
 ---
 
@@ -1239,6 +1276,8 @@ Each of these should be titled and keyworded at `<competitor> alternative` / `<c
 - [x] ~~`studytok-notes`~~ — **WRITTEN 2026-11-30 (heavy-user: students).** `studytok` 1k–10k.
 - [x] ~~`tiktok-scripts`~~ — **WRITTEN 2026-12-02 (heavy-user: script library for creators / social media managers).** `tiktok scripts` 10k–100k, +900% YoY.
 - [x] ~~`greek-tiktok-transcript`~~ — **ADDED 2026-12-02 (language page + languageDeep entry).** Keyword Planner no data for `greek tiktok` / `tiktok greek`; justified by the language-page click share.
+- [x] ~~`tiktok-shop-affiliate-scripts`~~ — **WRITTEN 2026-12-14 (heavy-user: TikTok Shop affiliates / UGC creators).** `tiktok shop affiliate` 10k–100k, `ugc scripts` 100–1k.
+- [x] ~~`tokcaption-alternative`~~ — **WRITTEN 2026-12-14 (comparison).** Brand term no data; comparison exemption.
 
 ### TIER 3 — measured ZERO volume, do NOT write as standalone posts
 

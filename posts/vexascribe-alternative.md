@@ -1,8 +1,8 @@
 ---
-title: "VexaScribe Review: Pricing, Free Trial and Limits (2026)"
-description: "VexaScribe plans cost $2 to $20 a month for 200 to 6,000 minutes, the free trial is 30 minutes once, and files round up to whole minutes. Our tested review."
+title: "VexaScribe Pricing, Free Trial and a No-Signup Alternative"
+description: "Is VexaScribe worth it? Plans run $2 to $20 a month for 200 to 6,000 minutes and the free trial is 30 minutes once. What we found testing it, and a free option."
 date: "2026-09-21"
-updated: "2026-12-08"
+updated: "2026-12-14"
 author: "TranscribeTok Team"
 category: "Comparisons"
 readingTime: "8 min read"
